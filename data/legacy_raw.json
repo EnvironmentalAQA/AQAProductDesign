@@ -1,0 +1,4383 @@
+[
+ {
+  "unit": "PROD1",
+  "series": "JAN10",
+  "qp": "LEG-PROD1-QP-JAN10.pdf",
+  "ms": "LEG-PROD1-MS-JAN10.pdf",
+  "ins": "LEG-PROD1-INS-JAN10.pdf",
+  "total": 98,
+  "items": [
+   {
+    "id": "L-PROD1-JAN10-01",
+    "q": 1,
+    "marks": 5,
+    "stem": "",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 2,
+      "text": "Name a compliant material used in food packaging. (ii) State one reason why this compliant material is used in food packaging."
+     },
+     {
+      "part": "b",
+      "marks": 3,
+      "text": "Name a composite material you are familiar with. (ii) Name a specific product made from this material and give one reason why this composite material is used. Product ....................................................................................................................... Reason ......................................................................................................................."
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "L-PROD1-JAN10-01.png",
+    "size": [
+     794,
+     470
+    ],
+    "ms_page": 5,
+    "ms_img": "L-PROD1-JAN10-01-ms.png",
+    "ms_size": [
+     689,
+     598
+    ]
+   },
+   {
+    "id": "L-PROD1-JAN10-02",
+    "q": 2,
+    "marks": 10,
+    "stem": "",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 4,
+      "text": "Match each of the following components to the correct application in the table below. z Self-tapping screws z Dowels z Corner plates z Pop rivets You must only use each component once. Securing square Securing sheet Joining the sides Securing a battery wooden legs to a Application aluminium of an MDF box compartment on a ﬂ at pack dining together together plastic toy table Component 2"
+     },
+     {
+      "part": "b",
+      "marks": 2,
+      "text": "Briefly explain two benefits of using knock-down fittings. 3"
+     },
+     {
+      "part": "a",
+      "marks": 4,
+      "text": "Name two hardwoods and two softwoods. Hardwoods Softwoods"
+     }
+    ],
+    "shared": false,
+    "page": 3,
+    "pages": [
+     3,
+     4
+    ],
+    "img": "L-PROD1-JAN10-02.png",
+    "size": [
+     794,
+     858
+    ],
+    "ms_page": 6,
+    "ms_img": "L-PROD1-JAN10-02-ms.png",
+    "ms_size": [
+     689,
+     737
+    ]
+   },
+   {
+    "id": "L-PROD1-JAN10-03",
+    "q": 3,
+    "marks": 1,
+    "stem": "",
+    "subs": [
+     {
+      "part": "b",
+      "marks": 1,
+      "text": "Give a suitable use for one of the hardwoods you have named in part (a)."
+     }
+    ],
+    "shared": false,
+    "page": 4,
+    "pages": [
+     4
+    ],
+    "img": "L-PROD1-JAN10-03.png",
+    "size": [
+     794,
+     128
+    ],
+    "ms_page": 7,
+    "ms_img": "L-PROD1-JAN10-03-ms.png",
+    "ms_size": [
+     689,
+     313
+    ]
+   },
+   {
+    "id": "L-PROD1-JAN10-04",
+    "q": 4,
+    "marks": 2,
+    "stem": "Give a use for each of the following smart materials and a reason why it is suitable for that use.",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 2,
+      "text": "Nickel-titanium alloy (Nitonol) Use ...................................................................................................................................... Reason for use ....................................................................................................................."
+     },
+     {
+      "part": "b",
+      "marks": 2,
+      "text": "Photochromatic pigment Use ...................................................................................................................................... Reason for use ..................................................................................................................... SECTION B Answer either Question 5 or Question 6"
+     }
+    ],
+    "shared": false,
+    "page": 4,
+    "pages": [
+     4,
+     5
+    ],
+    "img": "L-PROD1-JAN10-04.png",
+    "size": [
+     794,
+     525
+    ],
+    "ms_page": 8,
+    "ms_img": "L-PROD1-JAN10-04-ms.png",
+    "ms_size": [
+     689,
+     330
+    ]
+   },
+   {
+    "id": "L-PROD1-JAN10-05",
+    "q": 5,
+    "marks": 20,
+    "stem": "For each of the following materials, describe two relevant properties and in each case give a reason why it is useful for the product listed. Your answer should make reference to: z product function z product aesthetics z product manufacture. Material Product",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 0,
+      "text": "Biodegradable Polymer Detergent bottles"
+     },
+     {
+      "part": "b",
+      "marks": 0,
+      "text": "Flexible Plywood Laminated furniture"
+     },
+     {
+      "part": "c",
+      "marks": 0,
+      "text": "Tungsten Carbide Cutting tools"
+     },
+     {
+      "part": "d",
+      "marks": 0,
+      "text": "Melamine Formaldehyde Laminate Work surfaces (Formica®)"
+     },
+     {
+      "part": "e",
+      "marks": 0,
+      "text": "Metal effects card Gift boxes"
+     },
+     {
+      "part": "a",
+      "marks": 4,
+      "text": "Biodegradable Polymer (Detergent bottles) Property: ............................................................................................................................. Relevance to product: ........................................................................................................ Property: ............................................................................................................................. Relevance to product: ........................................................................................................"
+     },
+     {
+      "part": "b",
+      "marks": 4,
+      "text": "Flexible Plywood (Laminated furniture) Property: ............................................................................................................................. Relevance to product: ........................................................................................................ Property: ............................................................................................................................. Relevance to product: ........................................................................................................"
+     },
+     {
+      "part": "c",
+      "marks": 4,
+      "text": "Tungsten Carbide (Cutting tools) Property: ............................................................................................................................. Relevance to product: ........................................................................................................ Property: ............................................................................................................................. Relevance to product: ........................................................................................................ Question 5 continues on the next page"
+     },
+     {
+      "part": "d",
+      "marks": 4,
+      "text": "Melamine Formaldehyde Laminate (Work surfaces) Property: ............................................................................................................................. Relevance to product: ........................................................................................................ Property: ............................................................................................................................. Relevance to product: ........................................................................................................ 5"
+     },
+     {
+      "part": "e",
+      "marks": 4,
+      "text": "Metal effects card (Gift boxes) Property: ............................................................................................................................. Relevance to product: ........................................................................................................ Property: ............................................................................................................................. Relevance to product: ........................................................................................................ Do not answer this question if you have answered Question 5 6 Study the photographs of the coffee percolator ( Figures 1 and 2 on the Insert Sheet). It is made from die cast aluminium."
+     }
+    ],
+    "shared": false,
+    "page": 5,
+    "pages": [
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "img": "L-PROD1-JAN10-05.png",
+    "size": [
+     794,
+     1983
+    ],
+    "ms_page": 9,
+    "ms_img": "L-PROD1-JAN10-05-ms.png",
+    "ms_size": [
+     689,
+     1448
+    ]
+   },
+   {
+    "id": "L-PROD1-JAN10-06",
+    "q": 6,
+    "marks": 20,
+    "stem": "",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 6,
+      "text": "Briefly explain three reasons why aluminium is a suitable material for this product. 6"
+     },
+     {
+      "part": "b",
+      "marks": 10,
+      "text": "Use notes and diagrams to describe a die casting process. You may use the space opposite for diagrams. Question 6 continues on the next page"
+     },
+     {
+      "part": "c",
+      "marks": 4,
+      "text": "Explain why die casting is a suitable process for making the percolator. You should give two reasons in your answer. SECTION C You must answer this question."
+     }
+    ],
+    "shared": false,
+    "page": 10,
+    "pages": [
+     10,
+     11,
+     12,
+     13
+    ],
+    "img": "L-PROD1-JAN10-06.png",
+    "size": [
+     794,
+     580
+    ],
+    "ms_page": 11,
+    "ms_img": "L-PROD1-JAN10-06-ms.png",
+    "ms_size": [
+     689,
+     1699
+    ]
+   },
+   {
+    "id": "L-PROD1-JAN10-07",
+    "q": 7,
+    "marks": 40,
+    "stem": "Study the photographs of the hairdryer ( Figures 3 to 7 on the Insert Sheet) and answer the following questions.",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 22,
+      "text": "Name a suitable specific polymer for Part A of the hairdryer. (ii) Briefly explain three reasons why this polymer is suitable. Question 7 continues on the next page Use notes and diagrams to explain how Part A of the hairdryer could be manufactured. You may use the space opposite for diagrams. Question 7 continues on the next page Name a suitable specific metal for Part B of the hairdryer. 7 Give two reasons why this metal is suitable. 7"
+     },
+     {
+      "part": "b",
+      "marks": 6,
+      "text": "Explain how the hairdryer has been designed to be safe to use. Question 7 continues on the next page"
+     },
+     {
+      "part": "c",
+      "marks": 12,
+      "text": "Critically evaluate the ergonomic features of the hairdryer, making suggestions for modifications as necessary. Use diagrams to support your answer."
+     }
+    ],
+    "shared": false,
+    "page": 13,
+    "pages": [
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19
+    ],
+    "img": "L-PROD1-JAN10-07.png",
+    "size": [
+     794,
+     1145
+    ],
+    "ms_page": 15,
+    "ms_img": "L-PROD1-JAN10-07-ms.png",
+    "ms_size": [
+     689,
+     274
+    ]
+   }
+  ]
+ },
+ {
+  "unit": "PROD1",
+  "series": "JUN10",
+  "qp": "LEG-PROD1-QP-JUN10.pdf",
+  "ms": "LEG-PROD1-MS-JUN10.pdf",
+  "ins": "LEG-PROD1-INS-JUN10.pdf",
+  "total": 100,
+  "items": [
+   {
+    "id": "L-PROD1-JUN10-01",
+    "q": 1,
+    "marks": 9,
+    "stem": "",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 6,
+      "text": "Name three ferrous and three non-ferrous metals by completing the table below. Ferrous metals Non-ferrous metals"
+     },
+     {
+      "part": "b",
+      "marks": 3,
+      "text": "For one of the metals you have named in part (a) give a suitable use. Metal ................................................................................................................................. Use .......................................................................................................................... Give two reasons why this metal is suitable. Reason 1 ............................................................................................................................ Reason 2 ............................................................................................................................"
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "L-PROD1-JUN10-01.png",
+    "size": [
+     794,
+     564
+    ],
+    "ms_page": 3,
+    "ms_img": "L-PROD1-JUN10-01-ms.png",
+    "ms_size": [
+     690,
+     431
+    ]
+   },
+   {
+    "id": "L-PROD1-JUN10-02",
+    "q": 2,
+    "marks": 7,
+    "stem": "",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 2,
+      "text": "Name one man-made board and give a use for it. Name ................................................................................................................................. Use ......................................................................................................................................"
+     },
+     {
+      "part": "b",
+      "marks": 3,
+      "text": "Describe three advantages that man-made boards have over natural woods."
+     },
+     {
+      "part": "c",
+      "marks": 2,
+      "text": "The logo shown below is sometimes printed on timber. Explain the meaning of this logo."
+     }
+    ],
+    "shared": false,
+    "page": 3,
+    "pages": [
+     3
+    ],
+    "img": "L-PROD1-JUN10-02.png",
+    "size": [
+     794,
+     566
+    ]
+   },
+   {
+    "id": "L-PROD1-JUN10-03",
+    "q": 3,
+    "marks": 4,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 4,
+      "text": "Match each of the following compliant materials to the correct application in the table below. • Layout paper • Extruded polystyrene foam (styrofoam) • Acetate • Bleed proof paper You must only use each compliant material once. Retail Design Marker packaging with Application Modelling sketching rendering a clear window for display Compliant material Section B Answer either Question 4 or Question 5."
+     }
+    ],
+    "shared": false,
+    "page": 4,
+    "pages": [
+     4,
+     5
+    ],
+    "img": "L-PROD1-JUN10-03.png",
+    "size": [
+     794,
+     653
+    ]
+   },
+   {
+    "id": "L-PROD1-JUN10-04",
+    "q": 4,
+    "marks": 20,
+    "stem": "For each of the following materials, describe two relevant properties and, in each case, give a reason why it is useful for the product listed. Your answer should make reference to: • product function • product aesthetics • product manufacture. Material Product",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 0,
+      "text": "Carbon Fibre Reinforced Polymer Tennis racquet (CFRP)"
+     },
+     {
+      "part": "b",
+      "marks": 0,
+      "text": "Concrete Garden ornament"
+     },
+     {
+      "part": "c",
+      "marks": 0,
+      "text": "Liquid Silicon Rubber (LSR) Mobile phone cover/skin"
+     },
+     {
+      "part": "d",
+      "marks": 0,
+      "text": "Beech Chopping board"
+     },
+     {
+      "part": "e",
+      "marks": 0,
+      "text": "Titanium Wrist watch strap and casing"
+     },
+     {
+      "part": "a",
+      "marks": 4,
+      "text": "Carbon Fibre Reinforced Polymer (Tennis racquet) Property .................................................................................................................. Relevance to product ............................................................................................. Property .................................................................................................................. Relevance to product ............................................................................................. Question 4 continues on the next page"
+     },
+     {
+      "part": "b",
+      "marks": 4,
+      "text": "Concrete (Garden ornament) Property ............................................................................................................................. Relevance to product ......................................................................................................... Property ............................................................................................................................. Relevance to product ........................................................................................................."
+     },
+     {
+      "part": "c",
+      "marks": 4,
+      "text": "Liquid Silicon Rubber (Mobile phone cover/skin) Property ............................................................................................................................. Relevance to product ......................................................................................................... Property ............................................................................................................................. Relevance to product ......................................................................................................... Question 4 continues on the next page"
+     },
+     {
+      "part": "d",
+      "marks": 4,
+      "text": "Beech (Chopping board) Property ............................................................................................................................. Relevance to product ......................................................................................................... Property ............................................................................................................................. Relevance to product .........................................................................................................."
+     },
+     {
+      "part": "e",
+      "marks": 4,
+      "text": "Titanium (Wrist watch strap and casing) Property ............................................................................................................................. Relevance to product ......................................................................................................... Property .............................................................................................................................. Relevance to product ......................................................................................................... ANSWER IN THE SPACES PROVIDED Do not answer Question 5 if you have answered Question 4"
+     }
+    ],
+    "shared": false,
+    "page": 5,
+    "pages": [
+     5,
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ],
+    "img": "L-PROD1-JUN10-04.png",
+    "size": [
+     794,
+     2981
+    ]
+   },
+   {
+    "id": "L-PROD1-JUN10-05",
+    "q": 5,
+    "marks": 20,
+    "stem": "Study the photograph of the washing liquid bottle ( Figure 1 ) on the Insert Sheet. It is made from Low Density Polyethylene (LDPE) which has been extrusion blow moulded.",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 6,
+      "text": "Briefly explain three reasons why LDPE is a suitable material for this product. Question 5 continues on the next page"
+     },
+     {
+      "part": "b",
+      "marks": 10,
+      "text": "Use notes and diagrams to describe the extrusion blow moulding process. You may use the space opposite for diagrams. Question 5 continues on the next page"
+     },
+     {
+      "part": "c",
+      "marks": 4,
+      "text": "Explain why extrusion blow moulding is a suitable process for making the washing liquid bottle. You should give two reasons in your answer. Section C Answer this question."
+     }
+    ],
+    "shared": false,
+    "page": 11,
+    "pages": [
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "img": "L-PROD1-JUN10-05.png",
+    "size": [
+     794,
+     664
+    ]
+   },
+   {
+    "id": "L-PROD1-JUN10-06",
+    "q": 6,
+    "marks": 40,
+    "stem": "Study the photographs of the Thermos® cup ( Figures 2 to 5) on the Insert Sheet and answer the following questions.",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 24,
+      "text": "Name a suitable specific metal for part A of the cup. Briefly explain three reasons why this metal is suitable. Question 6 continues on the next page Use notes and diagrams to explain how the metal part A could be manufactured. There is space opposite which you may use for diagrams. Question 6 continues on the next page Name a suitable specific polymer for part B of the cup. Briefly explain three reasons why this polymer is suitable."
+     },
+     {
+      "part": "b",
+      "marks": 16,
+      "text": "Critically evaluate the ergonomic and safety features of the cup, making suggestions for modifications where necessary. Use diagrams to support your answer. You may use the space below and over the page for diagrams."
+     }
+    ],
+    "shared": false,
+    "page": 15,
+    "pages": [
+     15,
+     16,
+     17,
+     18,
+     19,
+     20
+    ],
+    "img": "L-PROD1-JUN10-06.png",
+    "size": [
+     794,
+     828
+    ]
+   }
+  ]
+ },
+ {
+  "unit": "PROD1",
+  "series": "JAN11",
+  "qp": "LEG-PROD1-QP-JAN11.pdf",
+  "ms": "LEG-PROD1-MS-JAN11.pdf",
+  "ins": "LEG-PROD1-INS-JAN11.pdf",
+  "total": 88,
+  "items": [
+   {
+    "id": "L-PROD1-JAN11-01",
+    "q": 1,
+    "marks": 2,
+    "stem": "",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 1,
+      "text": "Name a smart material. For the smart material you have named in part (a)(i) \u0002 name a product this is used in \u0002 give two reasons why the material is suitable for the product named. Product ................................................................................................................................ Reasons for use (2 × 2 marks)"
+     },
+     {
+      "part": "b",
+      "marks": 1,
+      "text": "Name a fibre re-inforced composite material. For the fibre re-inforced composite you have named in part (b)(i) \u0002 name a product that this material is used in \u0002 give two reasons why this material is suitable for the product named. Product ................................................................................................................................ Reason for use (2 × 2 marks)"
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2,
+     3,
+     4
+    ],
+    "img": "L-PROD1-JAN11-01.png",
+    "size": [
+     794,
+     709
+    ],
+    "ms_page": 4,
+    "ms_img": "L-PROD1-JAN11-01-ms.png",
+    "ms_size": [
+     689,
+     552
+    ]
+   },
+   {
+    "id": "L-PROD1-JAN11-02",
+    "q": 2,
+    "marks": 4,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 4,
+      "text": "Match the finishes listed below to the materials and applications given. A Galvanizing B Dip coating polymer C Chrome plating D Acrylic based paint In each case put the correct letter in the boxes on the right. You must only use each finish once. Material and application Finish Sheet mild steel waste bin for exterior use Cast brass bathroom taps Moulded polymer car bumper Forged steel pliers"
+     }
+    ],
+    "shared": false,
+    "page": 4,
+    "pages": [
+     4,
+     5
+    ],
+    "img": "L-PROD1-JAN11-02.png",
+    "size": [
+     794,
+     573
+    ],
+    "ms_page": 5,
+    "ms_img": "L-PROD1-JAN11-02-ms.png",
+    "ms_size": [
+     689,
+     227
+    ]
+   },
+   {
+    "id": "L-PROD1-JAN11-03",
+    "q": 3,
+    "marks": 6,
+    "stem": "",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 4,
+      "text": "Match the fabrication methods listed with the materials and applications given. A Mortice and tenon B Dovetail C Spot welding D Brazing In each case put the correct letter in the boxes on the right. You must only use each fabrication method once. Material and application Fabrication method Joining mild steel sheet to make a box Joining tubular mild steel to make a frame for a chair Joining 50 × 50 mm section timber to make a frame for a table Joining 100 × 15 mm timber planks together to make a drawer"
+     },
+     {
+      "part": "b",
+      "marks": 2,
+      "text": "For one of the fabrication methods given in part (a), explain why it is used in the application you have indicated. Fabrication method ............................................................................................................. Application .......................................................................................................................... Reason for use ................................................................................................................... Section B Answer either Question 4 or Question 5"
+     }
+    ],
+    "shared": false,
+    "page": 5,
+    "pages": [
+     5,
+     6
+    ],
+    "img": "L-PROD1-JAN11-03.png",
+    "size": [
+     794,
+     854
+    ],
+    "ms_page": 5,
+    "ms_img": "L-PROD1-JAN11-03-ms.png",
+    "ms_size": [
+     689,
+     266
+    ]
+   },
+   {
+    "id": "L-PROD1-JAN11-04",
+    "q": 4,
+    "marks": 20,
+    "stem": "",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 18,
+      "text": "For each of the following materials, explain in detail why it is suitable for the product listed. Your answer should make reference to: \u0002 product function \u0002 product aesthetics \u0002 product manufacture. Material Product Thermoplastic Elastomer (TPE) TV remote control (ii) Polylactide (PLA) Carrier bags (iii) Laminated card Drinks cartons Thermoplastic Elastomer (TV remote control) Question 4 continues on the next page Polylactide (carrier bags) Laminated card (drinks cartons) Question 4 continues on the next page"
+     },
+     {
+      "part": "b",
+      "marks": 2,
+      "text": "Polylactide (PLA) is one material used for carrier bags. Name an alternative material that could be used and state one reason why this material would be suitable. Material ............................................................................................................................... Reason ............................................................................................................................... Do not answer this question if you have answered Question 4."
+     }
+    ],
+    "shared": false,
+    "page": 6,
+    "pages": [
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ],
+    "img": "L-PROD1-JAN11-04.png",
+    "size": [
+     794,
+     994
+    ],
+    "ms_page": 6,
+    "ms_img": "L-PROD1-JAN11-04-ms.png",
+    "ms_size": [
+     689,
+     881
+    ]
+   },
+   {
+    "id": "L-PROD1-JAN11-05",
+    "q": 5,
+    "marks": 16,
+    "stem": "Study the photograph of the fruit packaging ( Figure 1 on the Insert Sheet).",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 1,
+      "text": "Name a suitable polymer for the fruit packaging."
+     },
+     {
+      "part": "b",
+      "marks": 0,
+      "text": "Give two reasons why this polymer is suitable. Reason 1 ............................................................................................................................ Reason 2 ............................................................................................................................ (2 × 2 marks) Question 5 continues on the next page"
+     },
+     {
+      "part": "c",
+      "marks": 9,
+      "text": "Use notes and diagrams to show how the fruit packaging would be vacuum formed."
+     },
+     {
+      "part": "d",
+      "marks": 6,
+      "text": "Food packaging can have a negative impact upon the environment. Explain how this can be minimised. You may use diagrams to support your answer. ANSWER IN THE SPACES PROVIDED Section C You must answer this question."
+     }
+    ],
+    "shared": false,
+    "page": 11,
+    "pages": [
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "img": "L-PROD1-JAN11-05.png",
+    "size": [
+     794,
+     1808
+    ],
+    "ms_page": 7,
+    "ms_img": "L-PROD1-JAN11-05-ms.png",
+    "ms_size": [
+     689,
+     2287
+    ]
+   },
+   {
+    "id": "L-PROD1-JAN11-06",
+    "q": 6,
+    "marks": 40,
+    "stem": "Study Figure 2 on the Insert Sheet. It shows pieces from a playset designed for the target market of girls aged 5 to 10. Answer the following questions.",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 24,
+      "text": "Name a suitable specific polymer for the playset pieces. Explain in detail why the polymer you have named in part (i) is suitable for the playset. Question 6 continues on the next page The playset pieces are manufactured using the injection moulding process. Use notes and diagrams to describe this manufacturing process. Explain why injection moulding is the process used to make these playset pieces. Explain how the designer has ensured that the playset will appeal to the intended target market. Question 6 continues on the next page"
+     },
+     {
+      "part": "b",
+      "marks": 16,
+      "text": "Study the CAD drawing of a basic package for the playset pieces shown below. Use notes and diagrams to show how the package could be developed to \u0002 appeal to the target market of girls aged 5 to 10 years \u0002 provide suitable retail packaging. In your answer you should make reference to \u0002 function \u0002 aesthetics \u0002 materials \u0002 manufacture. Where colour is used in any diagrams you should label which colours have been used."
+     }
+    ],
+    "shared": false,
+    "page": 15,
+    "pages": [
+     15,
+     16,
+     17,
+     18,
+     19
+    ],
+    "img": "L-PROD1-JAN11-06.png",
+    "size": [
+     794,
+     1337
+    ],
+    "ms_page": 10,
+    "ms_img": "L-PROD1-JAN11-06-ms.png",
+    "ms_size": [
+     689,
+     305
+    ]
+   }
+  ]
+ },
+ {
+  "unit": "PROD1",
+  "series": "JUN11",
+  "qp": "LEG-PROD1-QP-JUN11.pdf",
+  "ms": "LEG-PROD1-MS-JUN11.pdf",
+  "ins": "LEG-PROD1-INS-JUN11.pdf",
+  "total": 98,
+  "items": [
+   {
+    "id": "L-PROD1-JUN11-01",
+    "q": 1,
+    "marks": 4,
+    "stem": "",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 2,
+      "text": "Define what is meant by the term alloy ."
+     },
+     {
+      "part": "b",
+      "marks": 2,
+      "text": "Give an example of a specific alloy and an application for it. Alloy ................................................................................................................................... Application ........................................................................................................................."
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "L-PROD1-JUN11-01.png",
+    "size": [
+     794,
+     285
+    ],
+    "ms_page": 3,
+    "ms_img": "L-PROD1-JUN11-01-ms.png",
+    "ms_size": [
+     689,
+     137
+    ]
+   },
+   {
+    "id": "L-PROD1-JUN11-02",
+    "q": 2,
+    "marks": 3,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 3,
+      "text": "Match the following fabrication methods to the applications in the table below.  Soldering  Metal Inert Gas (MIG) Welding  Electric Arc Welding You should use each fabrication method once only. Application Fabrication method Joining aluminium tube to aluminium tube to make a cycle frame Joining copper to copper to make jewellery Joining mild steel angle to mild steel angle to make a workbench frame"
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "L-PROD1-JUN11-02.png",
+    "size": [
+     794,
+     454
+    ],
+    "ms_page": 3,
+    "ms_img": "L-PROD1-JUN11-02-ms.png",
+    "ms_size": [
+     689,
+     190
+    ]
+   },
+   {
+    "id": "L-PROD1-JUN11-03",
+    "q": 3,
+    "marks": 4,
+    "stem": "",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 0,
+      "text": "Name two different stock forms of timber. (2 x 1 mark)"
+     },
+     {
+      "part": "b",
+      "marks": 4,
+      "text": "Oak is a specific natural wood used in furniture making. Give two reasons why it is suitable."
+     }
+    ],
+    "shared": false,
+    "page": 3,
+    "pages": [
+     3
+    ],
+    "img": "L-PROD1-JUN11-03.png",
+    "size": [
+     794,
+     211
+    ],
+    "ms_page": 3,
+    "ms_img": "L-PROD1-JUN11-03-ms.png",
+    "ms_size": [
+     689,
+     246
+    ]
+   },
+   {
+    "id": "L-PROD1-JUN11-04",
+    "q": 4,
+    "marks": 4,
+    "stem": "",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 2,
+      "text": "Define what is meant by the term thermoplastic material."
+     },
+     {
+      "part": "b",
+      "marks": 2,
+      "text": "Name a thermoplastic material and an application it is used in. Thermoplastic material ...................................................................................................... Application ........................................................................................................................."
+     }
+    ],
+    "shared": false,
+    "page": 3,
+    "pages": [
+     3
+    ],
+    "img": "L-PROD1-JUN11-04.png",
+    "size": [
+     794,
+     305
+    ],
+    "ms_page": 3,
+    "ms_img": "L-PROD1-JUN11-04-ms.png",
+    "ms_size": [
+     689,
+     135
+    ]
+   },
+   {
+    "id": "L-PROD1-JUN11-05",
+    "q": 5,
+    "marks": 3,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 3,
+      "text": "Match the following Computer Numerical Control (CNC) equipment to the applications in the table below.  CNC Laser cutter  CNC Router  CNC Plotter-cutter You should use each piece of equipment once only. Application CNC equipment Cutting vinyl lettering 3-D machining of a block of MDF Cutting and engraving acrylic sheet ANSWER IN THE SPACES PROVIDED Section B Answer either Question 6 or Question 7."
+     }
+    ],
+    "shared": false,
+    "page": 4,
+    "pages": [
+     4,
+     5,
+     6
+    ],
+    "img": "L-PROD1-JUN11-05.png",
+    "size": [
+     794,
+     1648
+    ],
+    "ms_page": 3,
+    "ms_img": "L-PROD1-JUN11-05-ms.png",
+    "ms_size": [
+     689,
+     178
+    ]
+   },
+   {
+    "id": "L-PROD1-JUN11-06",
+    "q": 6,
+    "marks": 20,
+    "stem": "",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 18,
+      "text": "For each of the following materials, explain in detail why it is suitable for the product listed in the table below. Your answer should make reference to:  product function  product aesthetics  product manufacture. Material Product Shape memory alloy Dental braces Photo quality cartridge paper Point of sale display Polymorph Modelling a prototype toothbrush handle Shape Memory Alloy (dental braces) Photo quality cartridge paper (point of sale display) Polymorph (modelling a prototype toothbrush handle) Question 6 continues on the next page"
+     },
+     {
+      "part": "b",
+      "marks": 2,
+      "text": "Polymorph is a suitable material for modelling a toothbrush handle. Name an alternative modelling material and state one reason why this is suitable. Do not answer this question if your have answered Question 6."
+     }
+    ],
+    "shared": false,
+    "page": 6,
+    "pages": [
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ],
+    "img": "L-PROD1-JUN11-06.png",
+    "size": [
+     794,
+     838
+    ],
+    "ms_page": 4,
+    "ms_img": "L-PROD1-JUN11-06-ms.png",
+    "ms_size": [
+     689,
+     903
+    ]
+   },
+   {
+    "id": "L-PROD1-JUN11-07",
+    "q": 7,
+    "marks": 20,
+    "stem": "Study the photograph of the bench ( Figure 1 on the Insert Sheet) and answer the following questions.",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 1,
+      "text": "Name a specific metal for the bench."
+     },
+     {
+      "part": "b",
+      "marks": 6,
+      "text": "Explain in detail why the metal you have named in part (a) is suitable. Question 7 continues on the next page"
+     },
+     {
+      "part": "c",
+      "marks": 9,
+      "text": "Describe an economical way of batch producing the bench. You should use notes and diagrams in your answer. You can use the space opposite for diagrams. Question 7 continues on the next page"
+     },
+     {
+      "part": "d",
+      "marks": 4,
+      "text": "Explain the safety precautions that would be taken during the manufacture of the bench. Section C You must answer this question."
+     }
+    ],
+    "shared": false,
+    "page": 11,
+    "pages": [
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "img": "L-PROD1-JUN11-07.png",
+    "size": [
+     794,
+     699
+    ],
+    "ms_page": 5,
+    "ms_img": "L-PROD1-JUN11-07-ms.png",
+    "ms_size": [
+     689,
+     1008
+    ]
+   },
+   {
+    "id": "L-PROD1-JUN11-08",
+    "q": 8,
+    "marks": 40,
+    "stem": "",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 16,
+      "text": "Study the photographs of the sports drink bottle ( Figures 2 and 3 on the Insert Sheet) and answer the following questions. Name a suitable specific polymer for Part A of the sports drink bottle. Explain in detail why the polymer you have named in part (a)(i) is suitable. The sports drink bottle is manufactured using the extrusion blow moulding process. Use notes and diagrams to describe this process."
+     },
+     {
+      "part": "b",
+      "marks": 10,
+      "text": "Study the photographs of the sports drink bottle ( Figures 2 and 3 on the Insert Sheet). Use notes and diagrams to identify and critically analyse the ergonomic and anthropometric features of this sports drink bottle."
+     },
+     {
+      "part": "c",
+      "marks": 14,
+      "text": "Study the drawing of the basic packaging for the sports drink bottle shown below. Use notes and diagrams to develop the design of the package. Your notes and diagrams should include details of:  how the package would attract customers  shape and form of the pack including how it will hold the bottle  how the package will be made  how the package might be environmentally friendly. Note: You should not use coloured pencils or pens in your diagrams."
+     }
+    ],
+    "shared": false,
+    "page": 15,
+    "pages": [
+     15,
+     16,
+     17,
+     18,
+     19
+    ],
+    "img": "L-PROD1-JUN11-08.png",
+    "size": [
+     794,
+     1212
+    ],
+    "ms_page": 6,
+    "ms_img": "L-PROD1-JUN11-08-ms.png",
+    "ms_size": [
+     689,
+     471
+    ]
+   }
+  ]
+ },
+ {
+  "unit": "PROD1",
+  "series": "JAN12",
+  "qp": "LEG-PROD1-QP-JAN12.pdf",
+  "ms": "LEG-PROD1-MS-JAN12.pdf",
+  "ins": "LEG-PROD1-INS-JAN12.pdf",
+  "total": 100,
+  "items": [
+   {
+    "id": "L-PROD1-JAN12-01",
+    "q": 1,
+    "marks": 5,
+    "stem": "",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 2,
+      "text": "Define what is meant by the term thermoset polymer."
+     },
+     {
+      "part": "b",
+      "marks": 3,
+      "text": "Urea Formaldehyde is a thermoset polymer. Name a product in which it is used and explain why this material is suitable for the product you have named."
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "L-PROD1-JAN12-01.png",
+    "size": [
+     794,
+     264
+    ],
+    "ms_page": 4,
+    "ms_img": "L-PROD1-JAN12-01-ms.png",
+    "ms_size": [
+     689,
+     508
+    ]
+   },
+   {
+    "id": "L-PROD1-JAN12-02",
+    "q": 2,
+    "marks": 3,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 3,
+      "text": "Flexible Medium Density Fibreboard is a modern material. Name a product in which it is used and explain why this material is suitable for the product you have named."
+     }
+    ],
+    "shared": false,
+    "page": 3,
+    "pages": [
+     3
+    ],
+    "img": "L-PROD1-JAN12-02.png",
+    "size": [
+     794,
+     175
+    ],
+    "ms_page": 4,
+    "ms_img": "L-PROD1-JAN12-02-ms.png",
+    "ms_size": [
+     689,
+     446
+    ]
+   },
+   {
+    "id": "L-PROD1-JAN12-03",
+    "q": 3,
+    "marks": 4,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 4,
+      "text": "Match each of the components listed below with the correct joining method for the applications given. A Cam-lock fitting B Panel Pin C Self-tapping screw D Polymer corner blocks In each case, put the correct letter in the box on the right. You should use each component once only. Joining Method Component Fitting a hard board sheet to the back of flat-pack bookcase Securing the top and bottom pieces to the side panels of a flat-pack bookcase Fitting a decorative trim to the base of a flat-pack bookcase Fitting a polymer handle to a drawer front"
+     }
+    ],
+    "shared": false,
+    "page": 3,
+    "pages": [
+     3
+    ],
+    "img": "L-PROD1-JAN12-03.png",
+    "size": [
+     794,
+     572
+    ],
+    "ms_page": 5,
+    "ms_img": "L-PROD1-JAN12-03-ms.png",
+    "ms_size": [
+     689,
+     459
+    ]
+   },
+   {
+    "id": "L-PROD1-JAN12-04",
+    "q": 4,
+    "marks": 8,
+    "stem": "",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 1,
+      "text": "What is meant by the symbol shown below?"
+     },
+     {
+      "part": "b",
+      "marks": 1,
+      "text": "Name a specific substance that would be labelled with the above symbol and that might be used in a workshop."
+     },
+     {
+      "part": "c",
+      "marks": 6,
+      "text": "Explain in detail the safety precautions that should be taken with substances labelled with this symbol. Section B Answer either Question 5 or Question 6."
+     }
+    ],
+    "shared": false,
+    "page": 4,
+    "pages": [
+     4,
+     5
+    ],
+    "img": "L-PROD1-JAN12-04.png",
+    "size": [
+     794,
+     600
+    ],
+    "ms_page": 5,
+    "ms_img": "L-PROD1-JAN12-04-ms.png",
+    "ms_size": [
+     689,
+     949
+    ]
+   },
+   {
+    "id": "L-PROD1-JAN12-05",
+    "q": 5,
+    "marks": 20,
+    "stem": "Study the photographs of the aluminium garden chair ( Figures 1 and 2 ) on the Insert Sheet and answer the following questions.",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 6,
+      "text": "Explain in detail why aluminium is a suitable material for a garden chair. Question 5 continues on the next page"
+     },
+     {
+      "part": "b",
+      "marks": 10,
+      "text": "The garden chair has been made by forming and fabrication processes. Use notes and diagrams to describe the most appropriate methods of batch producing chairs like the one shown in Figures 1 and 2 . Question 5 continues on the next page"
+     },
+     {
+      "part": "c",
+      "marks": 4,
+      "text": "Describe in detail an appropriate method of finishing the chair. In your answer, you should refer to a specific finish and explain why it is suitable. ANSWER IN THE SPACES PROVIDED Do not answer this question if you have answered Question 5."
+     }
+    ],
+    "shared": false,
+    "page": 5,
+    "pages": [
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "img": "L-PROD1-JAN12-05.png",
+    "size": [
+     794,
+     1719
+    ],
+    "ms_page": 7,
+    "ms_img": "L-PROD1-JAN12-05-ms.png",
+    "ms_size": [
+     689,
+     1414
+    ]
+   },
+   {
+    "id": "L-PROD1-JAN12-06",
+    "q": 6,
+    "marks": 20,
+    "stem": "",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 18,
+      "text": "For each of the following materials, explain in detail why it is suitable for the product listed. Your answer should make reference to:  product function  product aesthetics  product manufacture. Material Product Polyethylene Terephthalate (PET) Mineral water bottle (ii) Veneered Medium Dining Table Density Fibreboard (iii) Recycled unbleached card Liner for mobile phone packaging Polyethylene Terephthalate (mineral water bottle) Question 6 continues on the next page Veneered Medium Density Fibreboard (dining table) Recycled unbleached card (liner for mobile phone packaging) Question 6 continues on the next page"
+     },
+     {
+      "part": "b",
+      "marks": 2,
+      "text": "Recycled unbleached card is one material suitable for the liner of mobile phone packaging. Name an alternative material that could be used and give one reason why this material would be suitable. Section C You must answer this question."
+     }
+    ],
+    "shared": false,
+    "page": 10,
+    "pages": [
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "img": "L-PROD1-JAN12-06.png",
+    "size": [
+     794,
+     1092
+    ],
+    "ms_page": 8,
+    "ms_img": "L-PROD1-JAN12-06-ms.png",
+    "ms_size": [
+     689,
+     2280
+    ]
+   },
+   {
+    "id": "L-PROD1-JAN12-07",
+    "q": 7,
+    "marks": 40,
+    "stem": "Figure 3 on the Insert Sheet shows a child’s chair designed for use in play areas. It is suitable for children aged 2 – 5 years. Answer the following questions.",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 16,
+      "text": "The chair is made from polypropylene. Explain in detail why this polymer is suitable for the chair. Question 7 continues on the next page The chair has been rotationally moulded. Use notes and diagrams to describe this process. Question 7 continues on the next page"
+     },
+     {
+      "part": "b",
+      "marks": 24,
+      "text": "Use notes and diagrams to critically evaluate the anthropometric, ergonomic and safety aspects of the chair. You should refer to the data table on the Insert Sheet. Question 7 continues on the next page Use notes and diagrams to develop the design of the child’s chair. In your answer, you should consider the following specification:  provide a means of storing toys or other items  include additional play or learning features. Question 7 continues on the next page Given the developments that you have suggested in part (ii), briefly describe what changes would need to be made in the manufacturing process of the chair."
+     }
+    ],
+    "shared": false,
+    "page": 15,
+    "pages": [
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22
+    ],
+    "img": "L-PROD1-JAN12-07.png",
+    "size": [
+     794,
+     946
+    ],
+    "ms_page": 11,
+    "ms_img": "L-PROD1-JAN12-07-ms.png",
+    "ms_size": [
+     689,
+     517
+    ]
+   }
+  ]
+ },
+ {
+  "unit": "PROD1",
+  "series": "JUN12",
+  "qp": "LEG-PROD1-QP-JUN12.pdf",
+  "ms": "LEG-PROD1-MS-JUN12.pdf",
+  "ins": "LEG-PROD1-INS-JUN12.pdf",
+  "total": 100,
+  "items": [
+   {
+    "id": "L-PROD1-JUN12-01",
+    "q": 1,
+    "marks": 5,
+    "stem": "",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 2,
+      "text": "Define what is meant by the term composite material."
+     },
+     {
+      "part": "b",
+      "marks": 3,
+      "text": "Glass Reinforced Plastic is a fibre based composite material. Name a product it is used in and explain why this material is suitable for the product you have named."
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "L-PROD1-JUN12-01.png",
+    "size": [
+     794,
+     234
+    ],
+    "ms_page": 3,
+    "ms_img": "L-PROD1-JUN12-01-ms.png",
+    "ms_size": [
+     689,
+     331
+    ]
+   },
+   {
+    "id": "L-PROD1-JUN12-02",
+    "q": 2,
+    "marks": 3,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 3,
+      "text": "Styrofoam is a compliant material. Name an application it is used in and explain why this material is suitable for the application you have named."
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "L-PROD1-JUN12-02.png",
+    "size": [
+     794,
+     146
+    ],
+    "ms_page": 3,
+    "ms_img": "L-PROD1-JUN12-02-ms.png",
+    "ms_size": [
+     689,
+     278
+    ]
+   },
+   {
+    "id": "L-PROD1-JUN12-03",
+    "q": 3,
+    "marks": 4,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 4,
+      "text": "Match the adhesives listed to the most appropriate application shown below. A Epoxy Resin B Solvent Cement (eg Tensol ® ) C Contact adhesive D PVA In each case put the correct letter in the box on the right. You should use each adhesive once . Application Adhesive Joining pieces of acrylic sheet together Joining a melamine formaldehyde laminate to MDF sheet Joining 50 mm × 50 mm × 5 mm pieces of HDPE to a mild steel sheet Gluing a mortice and tenon joint made from oak"
+     }
+    ],
+    "shared": false,
+    "page": 3,
+    "pages": [
+     3
+    ],
+    "img": "L-PROD1-JUN12-03.png",
+    "size": [
+     794,
+     602
+    ],
+    "ms_page": 3,
+    "ms_img": "L-PROD1-JUN12-03-ms.png",
+    "ms_size": [
+     689,
+     223
+    ]
+   },
+   {
+    "id": "L-PROD1-JUN12-04",
+    "q": 4,
+    "marks": 4,
+    "stem": "",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 1,
+      "text": "Name a product on which you might see the following symbol."
+     },
+     {
+      "part": "b",
+      "marks": 3,
+      "text": "Explain the meaning of the above symbol and why it is used on the product you have named in part (a)."
+     }
+    ],
+    "shared": false,
+    "page": 4,
+    "pages": [
+     4
+    ],
+    "img": "L-PROD1-JUN12-04.png",
+    "size": [
+     794,
+     388
+    ],
+    "ms_page": 4,
+    "ms_img": "L-PROD1-JUN12-04-ms.png",
+    "ms_size": [
+     689,
+     349
+    ]
+   },
+   {
+    "id": "L-PROD1-JUN12-05",
+    "q": 5,
+    "marks": 4,
+    "stem": "",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 3,
+      "text": "What is meant by the term oxo-degradable polymer ? Name a product that might be made from oxo-degradable polymer and give one reason why it is a suitable material for this product. Product .............................................................................................................................. Reason ..............................................................................................................................."
+     },
+     {
+      "part": "b",
+      "marks": 1,
+      "text": "State a disadvantage of using oxo-degradable polymers. Section B Answer either Question 6 or Question 7."
+     }
+    ],
+    "shared": false,
+    "page": 5,
+    "pages": [
+     5,
+     6
+    ],
+    "img": "L-PROD1-JUN12-05.png",
+    "size": [
+     794,
+     471
+    ],
+    "ms_page": 4,
+    "ms_img": "L-PROD1-JUN12-05-ms.png",
+    "ms_size": [
+     689,
+     730
+    ]
+   },
+   {
+    "id": "L-PROD1-JUN12-06",
+    "q": 6,
+    "marks": 20,
+    "stem": "",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 18,
+      "text": "For each of the following materials, explain in detail why it is suitable for the application listed in the table below. In your answer you should refer to:  function  aesthetics  manufacture. Material Application Mild steel sheet Car body panel (ii) Carton board Packaging (iii) Kevlar Reinforced Plastic Motorcycle helmet Mild steel sheet (car body panel) Question 6 continues on the next page Carton board (packaging) Kevlar Reinforced Plastic (motorcycle helmet) Question 6 continues on the next page"
+     },
+     {
+      "part": "b",
+      "marks": 2,
+      "text": "Mild steel sheet is used in car body manufacture. Name an alternative material that could be used and give one reason to explain why this material would be suitable. Do not answer this question if you have answered Question 6 ."
+     }
+    ],
+    "shared": false,
+    "page": 6,
+    "pages": [
+     6,
+     7,
+     8,
+     9,
+     10,
+     11
+    ],
+    "img": "L-PROD1-JUN12-06.png",
+    "size": [
+     794,
+     995
+    ],
+    "ms_page": 5,
+    "ms_img": "L-PROD1-JUN12-06-ms.png",
+    "ms_size": [
+     689,
+     1794
+    ]
+   },
+   {
+    "id": "L-PROD1-JUN12-07",
+    "q": 7,
+    "marks": 20,
+    "stem": "Figure 1 on the Insert Sheet shows a school dining table. Answer the following questions.",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 6,
+      "text": "The table top ( Part A ) is made from medium density fibreboard (MDF). It has been covered with a plastic laminate. Explain in detail why this combination is suitable for the table top. Question 7 continues on the next page"
+     },
+     {
+      "part": "b",
+      "marks": 10,
+      "text": "The legs and framework of the table ( Part B ) are made by fabricating solid beech. Use notes and diagrams to explain the most appropriate way of batch producing the legs and framework. Question 7 continues on the next page"
+     },
+     {
+      "part": "c",
+      "marks": 4,
+      "text": "Describe the health and safety measures that might be taken by the manufacturer to protect employees when making the table. Section C You must answer this question."
+     }
+    ],
+    "shared": false,
+    "page": 11,
+    "pages": [
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "img": "L-PROD1-JUN12-07.png",
+    "size": [
+     794,
+     706
+    ],
+    "ms_page": 8,
+    "ms_img": "L-PROD1-JUN12-07-ms.png",
+    "ms_size": [
+     689,
+     1493
+    ]
+   },
+   {
+    "id": "L-PROD1-JUN12-08",
+    "q": 8,
+    "marks": 40,
+    "stem": "Figures 2 to 5 on the Insert Sheet show a chair.",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 16,
+      "text": "The backrest of the chair has been made from polypropylene (PP). Explain in detail why polypropylene is suitable for this part of the chair. Question 8 continues on the next page The backrest has been injection moulded. Use notes and diagrams to describe this process. Question 8 continues on the next page"
+     },
+     {
+      "part": "b",
+      "marks": 12,
+      "text": "Figures 3 , 4 and 5 on the Insert Sheet show two common failings with this type of chair:  a splitting of the backrest  detachment of the seat pad. Use notes and diagrams to suggest suitable modifications to the design of the chair to help resolve these failings. The modifications should also take account of:  aesthetics  ergonomics  product function  material/technical feasibility. Question 8 continues on the next page"
+     },
+     {
+      "part": "c",
+      "marks": 12,
+      "text": "The frame and legs of the chair have been made from mild steel tube. Explain in detail why mild steel tube is a suitable material from which to make the frame and legs. The frame and legs have been powder coated. Use notes and diagrams to describe this finishing process."
+     }
+    ],
+    "shared": false,
+    "page": 15,
+    "pages": [
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21
+    ],
+    "img": "L-PROD1-JUN12-08.png",
+    "size": [
+     794,
+     1069
+    ],
+    "ms_page": 9,
+    "ms_img": "L-PROD1-JUN12-08-ms.png",
+    "ms_size": [
+     689,
+     297
+    ]
+   }
+  ]
+ },
+ {
+  "unit": "PROD1",
+  "series": "JAN13",
+  "qp": "LEG-PROD1-QP-JAN13.pdf",
+  "ms": "LEG-PROD1-MS-JAN13.pdf",
+  "ins": "LEG-PROD1-INS-JAN13.pdf",
+  "total": 90,
+  "items": [
+   {
+    "id": "L-PROD1-JAN13-01",
+    "q": 1,
+    "marks": 4,
+    "stem": "",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 2,
+      "text": "Explain what is meant by the term computer numerical control ."
+     },
+     {
+      "part": "b",
+      "marks": 2,
+      "text": "Give an application for computer numerical control and give one reason why it is used. Application .......................................................................................................................... Reason ................................................................................................................................"
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "L-PROD1-JAN13-01.png",
+    "size": [
+     794,
+     280
+    ]
+   },
+   {
+    "id": "L-PROD1-JAN13-02",
+    "q": 2,
+    "marks": 3,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 3,
+      "text": "Plywood is a man-made board. Name a product it is used in and give two reasons why it is suitable for the product you have named. Product ................................................................................................................................ Reason 1 ............................................................................................................................ Reason 2 ............................................................................................................................"
+     }
+    ],
+    "shared": false,
+    "page": 3,
+    "pages": [
+     3
+    ],
+    "img": "L-PROD1-JAN13-02.png",
+    "size": [
+     794,
+     290
+    ]
+   },
+   {
+    "id": "L-PROD1-JAN13-03",
+    "q": 3,
+    "marks": 4,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 4,
+      "text": "Match the following pieces of workshop equipment to the correct applications shown below. A Centre lathe B Milling machine C Brazing hearth with gas-air torch D Bandsaw You should use each letter once only. Application Equipment Cutting sheet acrylic into 100mm squares Reducing the diameter of an aluminium bar Cutting a 10mm slot into a 50 x 50mm mild steel block Annealing a piece of copper sheet"
+     }
+    ],
+    "shared": false,
+    "page": 3,
+    "pages": [
+     3
+    ],
+    "img": "L-PROD1-JAN13-03.png",
+    "size": [
+     794,
+     627
+    ]
+   },
+   {
+    "id": "L-PROD1-JAN13-04",
+    "q": 4,
+    "marks": 0,
+    "stem": "Figure 1 Figure 2",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 0,
+      "text": "Figures 1 and 2 are health and safety signs. Name a specific process or situation where you will see each of these signs in use. Figure 1 .............................................................................................................................. Figure 2 ............................................................................................................................... (2 × 1 mark)"
+     },
+     {
+      "part": "b",
+      "marks": 0,
+      "text": "Explain fully why there is a need to take the precaution shown in each sign. Figure 1 .............................................................................................................................. Figure 2 ............................................................................................................................... (2 × 2 marks)"
+     }
+    ],
+    "shared": false,
+    "page": 4,
+    "pages": [
+     4
+    ],
+    "img": "L-PROD1-JAN13-04.png",
+    "size": [
+     794,
+     744
+    ]
+   },
+   {
+    "id": "L-PROD1-JAN13-05",
+    "q": 5,
+    "marks": 3,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 3,
+      "text": "Explain why ultra violet hardening adhesive is considered a safer alternative to cyanoacrylate (superglue) for use in a school workshop. ANSWER IN THE SPACES PROVIDED Section B Answer either Question 6 or Question 7."
+     }
+    ],
+    "shared": false,
+    "page": 5,
+    "pages": [
+     5,
+     6,
+     7
+    ],
+    "img": "L-PROD1-JAN13-05.png",
+    "size": [
+     794,
+     1333
+    ]
+   },
+   {
+    "id": "L-PROD1-JAN13-06",
+    "q": 6,
+    "marks": 20,
+    "stem": "Figure 3 on the Insert Sheet shows a concrete bench for use in an outdoor area. Answer the following questions.",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 6,
+      "text": "Explain in detail why concrete is a suitable material for the bench. Question 6 continues on the next page"
+     },
+     {
+      "part": "b",
+      "marks": 8,
+      "text": "Use notes and diagrams to describe the most appropriate method for batch producing a concrete bench like this. Question 6 continues on the next page"
+     },
+     {
+      "part": "c",
+      "marks": 6,
+      "text": "The seat section of the bench can crack. Use notes and diagrams to explain how the bench could be modified to prevent this. Do not answer this question if you have answered Question 6."
+     }
+    ],
+    "shared": false,
+    "page": 7,
+    "pages": [
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "img": "L-PROD1-JAN13-06.png",
+    "size": [
+     794,
+     647
+    ]
+   },
+   {
+    "id": "L-PROD1-JAN13-07",
+    "q": 7,
+    "marks": 20,
+    "stem": "",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 16,
+      "text": "For each of the following materials, give four reasons why it is suitable for the product. In your answer you may wish to consider manufacture, function and aesthetics. Material Product Nickel plated steel sheet Pencil case (ii) High impact polystyrene Disposable razor Nickel plated steel sheet (Pencil case) Question 7 continues on the next page High impact polystyrene (disposable razor)"
+     },
+     {
+      "part": "b",
+      "marks": 4,
+      "text": "Cellulose acetate is sometimes used in food packaging. Explain why it might be used in such an application. ANSWER IN THE SPACES PROVIDED Section C You must answer this question."
+     }
+    ],
+    "shared": false,
+    "page": 12,
+    "pages": [
+     12,
+     13,
+     14,
+     15,
+     16,
+     17
+    ],
+    "img": "L-PROD1-JAN13-07.png",
+    "size": [
+     794,
+     1894
+    ]
+   },
+   {
+    "id": "L-PROD1-JAN13-08",
+    "q": 8,
+    "marks": 36,
+    "stem": "Figures 4 and 5 on the Insert Sheet show a themed collection box used in a wildlife park. Answer the following questions.",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 7,
+      "text": "Name a suitable timber based man-made board that could be used to make part A of the collection box. Explain in detail why the man-made board you have named in part (i) is suitable. Question 8 continues on the next page Part B has been made from acrylic sheet. Give two reasons why this is suitable. (2 × 2 marks)"
+     },
+     {
+      "part": "b",
+      "marks": 13,
+      "text": "Use notes and diagrams to describe how all parts of the collection box have been fabricated as a one-off product. Question 8 continues on the next page Explain why fabrication is a suitable type of manufacture for the collection box."
+     },
+     {
+      "part": "c",
+      "marks": 4,
+      "text": "The timber based parts of the collection box have been finished by painting. Name specific paints that could have been used and describe the finishing process in detail. Question 8 continues on the next page"
+     },
+     {
+      "part": "d",
+      "marks": 12,
+      "text": "Use notes and diagrams to develop the design of the collection box. In your answer, you should consider the following specification:  Be suitable for production in small batches (e.g. 3 to 5 per production run)  Be made from material that will be weatherproof  Include an interactive or fun element to encourage donations."
+     }
+    ],
+    "shared": false,
+    "page": 17,
+    "pages": [
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23
+    ],
+    "img": "L-PROD1-JAN13-08.png",
+    "size": [
+     794,
+     1092
+    ]
+   }
+  ]
+ },
+ {
+  "unit": "PROD1",
+  "series": "JUN13",
+  "qp": "LEG-PROD1-QP-JUN13.pdf",
+  "ms": "LEG-PROD1-MS-JUN13.pdf",
+  "ins": null,
+  "total": 88,
+  "items": [
+   {
+    "id": "L-PROD1-JUN13-01",
+    "q": 1,
+    "marks": 2,
+    "stem": "",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 1,
+      "text": "To which group of polymers do Polylactide (PLA) and Biopol belong?"
+     },
+     {
+      "part": "b",
+      "marks": 1,
+      "text": "Give an application for one of the polymers named in part (a). Polymer ............................................................................................................................... Application .......................................................................................................................... Give two reasons to explain why this polymer is suitable for the application you have given. Reason 1 ............................................................................................................................ Reason 2 ............................................................................................................................ (2 × 2 marks)"
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "L-PROD1-JUN13-01.png",
+    "size": [
+     794,
+     435
+    ],
+    "ms_page": 3,
+    "ms_img": "L-PROD1-JUN13-01-ms.png",
+    "ms_size": [
+     689,
+     532
+    ]
+   },
+   {
+    "id": "L-PROD1-JUN13-02",
+    "q": 2,
+    "marks": 2,
+    "stem": "",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 1,
+      "text": "Thermochromic sheet and shape memory alloy (SMA) are examples of what type of material?"
+     },
+     {
+      "part": "b",
+      "marks": 1,
+      "text": "Give an application for one of the materials named in part (a). Material ............................................................................................................................... Application .......................................................................................................................... Give two reasons to explain why this material is suitable for the application you have given. Reason 1 ............................................................................................................................ Reason 2 ............................................................................................................................ (2 × 2 marks)"
+     }
+    ],
+    "shared": false,
+    "page": 3,
+    "pages": [
+     3
+    ],
+    "img": "L-PROD1-JUN13-02.png",
+    "size": [
+     794,
+     449
+    ],
+    "ms_page": 3,
+    "ms_img": "L-PROD1-JUN13-02-ms.png",
+    "ms_size": [
+     689,
+     516
+    ]
+   },
+   {
+    "id": "L-PROD1-JUN13-03",
+    "q": 3,
+    "marks": 5,
+    "stem": "",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 4,
+      "text": "Place the following metals into the correct classification. You should tick the correct box in each case. Ferrous Non-ferrous  Aluminium  Titanium  Stainless Steel  Brass"
+     },
+     {
+      "part": "b",
+      "marks": 1,
+      "text": "Give an application for one of the metals listed in part (a). Metal ................................................................................................................................... Application .........................................................................................................................."
+     }
+    ],
+    "shared": false,
+    "page": 4,
+    "pages": [
+     4
+    ],
+    "img": "L-PROD1-JUN13-03.png",
+    "size": [
+     794,
+     603
+    ],
+    "ms_page": 4,
+    "ms_img": "L-PROD1-JUN13-03-ms.png",
+    "ms_size": [
+     689,
+     356
+    ]
+   },
+   {
+    "id": "L-PROD1-JUN13-04",
+    "q": 4,
+    "marks": 3,
+    "stem": "",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 1,
+      "text": "Name a substance that might be labelled with either of the Control of Substances Hazardous to Health (COSHH) symbols shown below."
+     },
+     {
+      "part": "b",
+      "marks": 2,
+      "text": "For the substance you have named in part (a) describe a precaution that would be taken to comply with COSHH regulations. ANSWER IN THE SPACES PROVIDED Section B Answer either Question 5 or Question 6."
+     }
+    ],
+    "shared": false,
+    "page": 5,
+    "pages": [
+     5,
+     6,
+     7
+    ],
+    "img": "L-PROD1-JUN13-04.png",
+    "size": [
+     794,
+     1638
+    ],
+    "ms_page": 5,
+    "ms_img": "L-PROD1-JUN13-04-ms.png",
+    "ms_size": [
+     689,
+     589
+    ]
+   },
+   {
+    "id": "L-PROD1-JUN13-05",
+    "q": 5,
+    "marks": 16,
+    "stem": "",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 6,
+      "text": "The high chair pictured below is made from polypropylene. Explain why this polymer is suitable."
+     },
+     {
+      "part": "b",
+      "marks": 10,
+      "text": "The body of the chair has been rotationally moulded. Use notes and diagrams to describe this process. Question 5 continues on the next page"
+     },
+     {
+      "part": "c",
+      "marks": 0,
+      "text": "Give two reasons to explain why rotational moulding is suitable for this application. Reason 1 ............................................................................................................................ Reason 2 ............................................................................................................................ (2 × 2 marks) Do not answer this question if you have answered Question 5."
+     }
+    ],
+    "shared": false,
+    "page": 7,
+    "pages": [
+     7,
+     8,
+     9,
+     10,
+     11
+    ],
+    "img": "L-PROD1-JUN13-05.png",
+    "size": [
+     794,
+     812
+    ],
+    "ms_page": 6,
+    "ms_img": "L-PROD1-JUN13-05-ms.png",
+    "ms_size": [
+     689,
+     1302
+    ]
+   },
+   {
+    "id": "L-PROD1-JUN13-06",
+    "q": 6,
+    "marks": 20,
+    "stem": "",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 16,
+      "text": "For each of the following materials, give four reasons why it is suitable for the product. In your answer you may wish to consider manufacture, function and aesthetics. Material Product Pine Interior furniture Metal effects card Gift boxes Question 6 continues on the next page Pine (interior furniture) Metal effects card (gift boxes) Question 6 continues on the next page"
+     },
+     {
+      "part": "b",
+      "marks": 4,
+      "text": "Name an alternative compliant material that can be used to manufacture gift boxes. Explain why this material is suitable. Section C You must answer this question."
+     }
+    ],
+    "shared": false,
+    "page": 11,
+    "pages": [
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "img": "L-PROD1-JUN13-06.png",
+    "size": [
+     794,
+     779
+    ],
+    "ms_page": 8,
+    "ms_img": "L-PROD1-JUN13-06-ms.png",
+    "ms_size": [
+     689,
+     1388
+    ]
+   },
+   {
+    "id": "L-PROD1-JUN13-07",
+    "q": 7,
+    "marks": 40,
+    "stem": "The photographs below show a soap dispenser and sink.",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 15,
+      "text": "Name a specific polymer suitable for the soap dispenser. Explain in detail why the polymer you have named is suitable for the soap dispenser. The soap dispenser has been made from several parts that have been injection moulded. Use notes and diagrams to describe this process."
+     },
+     {
+      "part": "b",
+      "marks": 15,
+      "text": "Name a specific metal for the sink. Explain in detail why the metal you have named is suitable for the sink. Question 7 continues on the next page Use notes and diagrams to explain in detail how the sink has been formed. Question 7 continues on the next page"
+     },
+     {
+      "part": "c",
+      "marks": 10,
+      "text": "The soap dispenser and sink are intended to be used by children aged 3 to 6 years. Use notes and sketches to show how the soap dispenser and sink could be further developed to make them easier to use and to encourage children to wash their hands. Your notes and sketches should consider the following:  how children might be encouraged to wash their hands   specific ergonomic features that will make it easier to operate the soap dispenser and sink taps."
+     }
+    ],
+    "shared": false,
+    "page": 15,
+    "pages": [
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21
+    ],
+    "img": "L-PROD1-JUN13-07.png",
+    "size": [
+     794,
+     1319
+    ],
+    "ms_page": 10,
+    "ms_img": "L-PROD1-JUN13-07-ms.png",
+    "ms_size": [
+     689,
+     472
+    ]
+   }
+  ]
+ },
+ {
+  "unit": "PROD1",
+  "series": "JUN14",
+  "qp": "LEG-PROD1-QP-JUN14.pdf",
+  "ms": "LEG-PROD1-MS-JUN14.pdf",
+  "ins": null,
+  "total": 96,
+  "items": [
+   {
+    "id": "L-PROD1-JUN14-01",
+    "q": 1,
+    "marks": 3,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 3,
+      "text": "Carton board is a compliant material . Name a product it is used in and give two reasons why carton board is suitable for the product you have named. Product ............................................................................................................................... Reason 1 ............................................................................................................................ Reason 2 ............................................................................................................................"
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "L-PROD1-JUN14-01.png",
+    "size": [
+     794,
+     307
+    ],
+    "ms_page": 3,
+    "ms_img": "L-PROD1-JUN14-01-ms.png",
+    "ms_size": [
+     689,
+     275
+    ]
+   },
+   {
+    "id": "L-PROD1-JUN14-02",
+    "q": 2,
+    "marks": 3,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 3,
+      "text": "Match each process description shown below to the correct workshop manufacture technique. A Wasting B Addition C Redistribution You should use each letter once only. Manufacture technique Process description MIG welding Drilling a hole Sand casting"
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "L-PROD1-JUN14-02.png",
+    "size": [
+     794,
+     467
+    ],
+    "ms_page": 3,
+    "ms_img": "L-PROD1-JUN14-02-ms.png",
+    "ms_size": [
+     689,
+     113
+    ]
+   },
+   {
+    "id": "L-PROD1-JUN14-03",
+    "q": 3,
+    "marks": 3,
+    "stem": "",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 1,
+      "text": "Name a product that might have the symbol shown below on it. Product .............................................................................................................................."
+     },
+     {
+      "part": "b",
+      "marks": 2,
+      "text": "Explain the meaning of the symbol in part (a) and why it is used on the product you have named. Meaning .............................................................................................................................. Why it is used ...................................................................................................................."
+     }
+    ],
+    "shared": false,
+    "page": 3,
+    "pages": [
+     3
+    ],
+    "img": "L-PROD1-JUN14-03.png",
+    "size": [
+     794,
+     524
+    ],
+    "ms_page": 3,
+    "ms_img": "L-PROD1-JUN14-03-ms.png",
+    "ms_size": [
+     689,
+     339
+    ]
+   },
+   {
+    "id": "L-PROD1-JUN14-04",
+    "q": 4,
+    "marks": 4,
+    "stem": "",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 2,
+      "text": "What is meant by the term composite material ?"
+     },
+     {
+      "part": "b",
+      "marks": 2,
+      "text": "Name a specific composite material and give an application for this material. Composite Material ............................................................................................................. Application .........................................................................................................................."
+     }
+    ],
+    "shared": false,
+    "page": 3,
+    "pages": [
+     3
+    ],
+    "img": "L-PROD1-JUN14-04.png",
+    "size": [
+     794,
+     257
+    ],
+    "ms_page": 4,
+    "ms_img": "L-PROD1-JUN14-04-ms.png",
+    "ms_size": [
+     689,
+     307
+    ]
+   },
+   {
+    "id": "L-PROD1-JUN14-05",
+    "q": 5,
+    "marks": 3,
+    "stem": "",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 1,
+      "text": "Which classification of timbers do Ash and Oak belong to?"
+     },
+     {
+      "part": "b",
+      "marks": 2,
+      "text": "Give an application for one of the timbers named in part (a). Timber ................................................................................................................................. Application .........................................................................................................................."
+     },
+     {
+      "part": "c",
+      "marks": 0,
+      "text": "Give two reasons to explain why this timber is suitable for the application you have named in part (b). [2 × 2 marks] Reason 1 ............................................................................................................................ Reason 2 ............................................................................................................................ ANSWER IN THE SPACES PROVIDED Section B Answer either Question 6 or Question 7."
+     }
+    ],
+    "shared": false,
+    "page": 4,
+    "pages": [
+     4,
+     5,
+     6
+    ],
+    "img": "L-PROD1-JUN14-05.png",
+    "size": [
+     794,
+     1611
+    ],
+    "ms_page": 4,
+    "ms_img": "L-PROD1-JUN14-05-ms.png",
+    "ms_size": [
+     689,
+     419
+    ]
+   },
+   {
+    "id": "L-PROD1-JUN14-06",
+    "q": 6,
+    "marks": 20,
+    "stem": "",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 16,
+      "text": "For each of the following materials, explain in detail why it is suitable for the product. In your answer you may wish to consider manufacture, function and aesthetics. Material Product Foam board Architectural model Aluminium Drinks can Foam Board (Architectural model) Question 6 continues on the next page Aluminium (drinks can)"
+     },
+     {
+      "part": "b",
+      "marks": 4,
+      "text": "Name a different product made from aluminium. Name a suitable manufacturing process for the product you named in part (b)(i). Explain why the manufacturing process you named in part (b)(ii) is suitable for the product. Do not answer this question if you have answered Question 6."
+     }
+    ],
+    "shared": false,
+    "page": 6,
+    "pages": [
+     6,
+     7,
+     8,
+     9,
+     10
+    ],
+    "img": "L-PROD1-JUN14-06.png",
+    "size": [
+     794,
+     850
+    ],
+    "ms_page": 5,
+    "ms_img": "L-PROD1-JUN14-06-ms.png",
+    "ms_size": [
+     689,
+     884
+    ]
+   },
+   {
+    "id": "L-PROD1-JUN14-07",
+    "q": 7,
+    "marks": 20,
+    "stem": "The photographs show a dining chair. Answer the following questions. Seat",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 15,
+      "text": "Name a specific timber material suitable for the seat of the chair. Explain in detail why the material you named in part (a)(i) is suitable for the seat of the chair. Question 7 continues on the next page Use notes and diagrams to describe the most appropriate method for manufacturing the whole dining chair (seat and legs). Question 7 continues on the next page"
+     },
+     {
+      "part": "b",
+      "marks": 5,
+      "text": "Describe in detail an appropriate method of finishing the seat of the chair. In your answer you should refer to a specific finish and explain why it is suitable. Section C You must answer this question."
+     }
+    ],
+    "shared": false,
+    "page": 10,
+    "pages": [
+     10,
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "img": "L-PROD1-JUN14-07.png",
+    "size": [
+     794,
+     822
+    ],
+    "ms_page": 6,
+    "ms_img": "L-PROD1-JUN14-07-ms.png",
+    "ms_size": [
+     689,
+     1133
+    ]
+   },
+   {
+    "id": "L-PROD1-JUN14-08",
+    "q": 8,
+    "marks": 40,
+    "stem": "The photographs show a toy for children aged 4 years and older. Outer casing",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 19,
+      "text": "Name a specific polymer suitable for the outer casing of the toy. Explain in detail why the polymer you named in part (a)(i) is suitable. The outer casing of the toy has been injection moulded. Use notes and diagrams to describe this process. Question 8 continues on the next page The manufacturer wants the toy to be as environmentally friendly as possible. Describe how the manufacturer can make the toy environmentally friendly."
+     },
+     {
+      "part": "b",
+      "marks": 6,
+      "text": "The aesthetic and functional features of the toy could be enhanced by using smart materials. Explain how. You may use diagrams to support your answer. Question 8 continues on the next page"
+     },
+     {
+      "part": "c",
+      "marks": 15,
+      "text": "The drawing below shows a basic point of sale packaging for the toy. Keeping the overall packaging shape the same, develop the package to:   attract the target market of children aged between 4 and 6 years old   provide suitable retail packaging. In your answer you should use notes and diagrams and make reference to:   function   aesthetics   materials   manufacture   sustainability."
+     }
+    ],
+    "shared": false,
+    "page": 15,
+    "pages": [
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     22
+    ],
+    "img": "L-PROD1-JUN14-08.png",
+    "size": [
+     794,
+     1832
+    ],
+    "ms_page": 7,
+    "ms_img": "L-PROD1-JUN14-08-ms.png",
+    "ms_size": [
+     689,
+     292
+    ]
+   }
+  ]
+ },
+ {
+  "unit": "PROD1",
+  "series": "JUN15",
+  "qp": "LEG-PROD1-QP-JUN15.pdf",
+  "ms": "LEG-PROD1-MS-JUN15.pdf",
+  "ins": null,
+  "total": 84,
+  "items": [
+   {
+    "id": "L-PROD1-JUN15-01",
+    "q": 1,
+    "marks": 2,
+    "stem": "",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 1,
+      "text": "Carbon Fibre Reinforced Polymer (CFRP) and Glass Fibre Reinforced Polymer (GRP) are examples of what type of material?"
+     },
+     {
+      "part": "b",
+      "marks": 1,
+      "text": "Give an application for one of the materials named in part (a). Material ............................................................................................................................... Application .........................................................................................................................."
+     },
+     {
+      "part": "c",
+      "marks": 0,
+      "text": "Give two reasons to explain why the material is suitable for the application you have given in part (b). [2 × 2 marks] Reason 1 ............................................................................................................................ Reason 2 ............................................................................................................................"
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "L-PROD1-JUN15-01.png",
+    "size": [
+     794,
+     445
+    ],
+    "ms_page": 2,
+    "ms_img": "L-PROD1-JUN15-01-ms.png",
+    "ms_size": [
+     689,
+     434
+    ]
+   },
+   {
+    "id": "L-PROD1-JUN15-02",
+    "q": 2,
+    "marks": 0,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 0,
+      "text": "Quality control measures are put in place when manufacturing products. Suggest two quality control measures a manufacturer could carry out. [2 × 1 mark]"
+     }
+    ],
+    "shared": false,
+    "page": 3,
+    "pages": [
+     3
+    ],
+    "img": "L-PROD1-JUN15-02.png",
+    "size": [
+     794,
+     180
+    ],
+    "ms_page": 2,
+    "ms_img": "L-PROD1-JUN15-02-ms.png",
+    "ms_size": [
+     689,
+     179
+    ]
+   },
+   {
+    "id": "L-PROD1-JUN15-03",
+    "q": 3,
+    "marks": 4,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 4,
+      "text": "Match the following compliant material to the most appropriate application shown below. A Metal effects card B Styrofoam C Layout paper D Plastazote foam E Fluted polypropylene sheet Application Compliant Material Construction site safety sign Sketching with inks and pencils Gift box outer packaging Model making"
+     }
+    ],
+    "shared": false,
+    "page": 3,
+    "pages": [
+     3
+    ],
+    "img": "L-PROD1-JUN15-03.png",
+    "size": [
+     794,
+     628
+    ],
+    "ms_page": 2,
+    "ms_img": "L-PROD1-JUN15-03-ms.png",
+    "ms_size": [
+     689,
+     119
+    ]
+   },
+   {
+    "id": "L-PROD1-JUN15-04",
+    "q": 4,
+    "marks": 2,
+    "stem": "",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 2,
+      "text": "Explain what is meant by the term ‘smart material’."
+     },
+     {
+      "part": "b",
+      "marks": 2,
+      "text": "Name a specific smart material. Give an application for this material. Smart Material .................................................................................................................... Application .......................................................................................................................... Give two reasons to explain why the smart material is suitable for the application you have named in part (b)(i). [2 × 2 marks] Reason 1 ............................................................................................................................ Reason 2 ............................................................................................................................ ANSWER IN THE SPACES PROVIDED Section B Answer either Question 5 or Question 6."
+     }
+    ],
+    "shared": false,
+    "page": 4,
+    "pages": [
+     4,
+     5,
+     6
+    ],
+    "img": "L-PROD1-JUN15-04.png",
+    "size": [
+     794,
+     1612
+    ],
+    "ms_page": 3,
+    "ms_img": "L-PROD1-JUN15-04-ms.png",
+    "ms_size": [
+     689,
+     438
+    ]
+   },
+   {
+    "id": "L-PROD1-JUN15-05",
+    "q": 5,
+    "marks": 20,
+    "stem": "The photographs below show a metal luggage rack.",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 16,
+      "text": "Name a specific metal suitable for the luggage rack. Explain in detail why the metal you have named in part (a)(i) is suitable for the luggage rack. Question 5 continues on the next page Use notes and diagrams to describe how the frame of the luggage rack has been manufactured and assembled from stock form parts. Question 5 continues on the next page"
+     },
+     {
+      "part": "b",
+      "marks": 4,
+      "text": "Describe the health and safety measures the manufacturer could take to ensure the safety of the workforce manufacturing the luggage rack. ANSWER IN THE SPACES PROVIDED Do not answer this question if you have answered Question 5."
+     }
+    ],
+    "shared": false,
+    "page": 6,
+    "pages": [
+     6,
+     7,
+     8,
+     9,
+     10,
+     11,
+     12
+    ],
+    "img": "L-PROD1-JUN15-05.png",
+    "size": [
+     794,
+     1736
+    ],
+    "ms_page": 3,
+    "ms_img": "L-PROD1-JUN15-05-ms.png",
+    "ms_size": [
+     689,
+     714
+    ]
+   },
+   {
+    "id": "L-PROD1-JUN15-06",
+    "q": 6,
+    "marks": 20,
+    "stem": "",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 16,
+      "text": "For each of the following materials, explain in detail why it is suitable for the product. In your answer you may wish to consider manufacture, function and aesthetics. Material Product Melamine Formaldehyde Kitchen work surface (ii) Mahogany Indoor coffee table Melamine Formaldehyde (kitchen work surface). Mahogany (indoor coffee table)."
+     },
+     {
+      "part": "b",
+      "marks": 4,
+      "text": "Man-made boards are sometimes used by manufacturers instead of natural woods. Describe the advantages of using man-made boards compared to natural woods. Section C You must answer this question."
+     }
+    ],
+    "shared": false,
+    "page": 12,
+    "pages": [
+     12,
+     13,
+     14,
+     15,
+     16
+    ],
+    "img": "L-PROD1-JUN15-06.png",
+    "size": [
+     794,
+     774
+    ],
+    "ms_page": 4,
+    "ms_img": "L-PROD1-JUN15-06-ms.png",
+    "ms_size": [
+     689,
+     651
+    ]
+   },
+   {
+    "id": "L-PROD1-JUN15-07",
+    "q": 7,
+    "marks": 36,
+    "stem": "The photographs below show a child’s chair. The chair can be used inside or outside. It is designed for children aged 2 – 6 years old. 550 mm 300 mm 490 mm 360 mm",
+    "subs": [
+     {
+      "part": "a",
+      "marks": 19,
+      "text": "The chair has been made from High Density Polyethylene (HDPE). Explain in detail why this polymer is suitable. The manufacturer will have taken steps to ensure the polymer does not degrade if the chair is used outside. Explain what steps the manufacturer would take to prevent polymer degradation. The chair has been rotationally moulded. Use notes and diagrams to describe this process. Question 7 continues on the next page Complete the following risk assessment for rotational moulding by stating two hazards and two associated control methods. [2 × 2 marks] Hazard Control Method"
+     },
+     {
+      "part": "b",
+      "marks": 9,
+      "text": "Use notes and diagrams to critically evaluate the ergonomic and safety aspects of the chair. Question 7 continues on the next page"
+     },
+     {
+      "part": "c",
+      "marks": 8,
+      "text": "Use notes and diagrams to develop the design of the child’s chair to include additional play and/or learning features."
+     }
+    ],
+    "shared": false,
+    "page": 16,
+    "pages": [
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23
+    ],
+    "img": "L-PROD1-JUN15-07.png",
+    "size": [
+     794,
+     1944
+    ],
+    "ms_page": 5,
+    "ms_img": "L-PROD1-JUN15-07-ms.png",
+    "ms_size": [
+     689,
+     281
+    ]
+   }
+  ]
+ },
+ {
+  "unit": "PROD3",
+  "series": "JUN10",
+  "qp": "LEG-PROD3-QP-JUN10.pdf",
+  "ms": "LEG-PROD3-MS-JUN10.pdf",
+  "ins": null,
+  "total": 84,
+  "items": [
+   {
+    "id": "L-PROD3-JUN10-01",
+    "q": 1,
+    "marks": 14,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 14,
+      "text": "Explain what you understand by the term iconic design . In your answer you should refer to at least four criteria that could be used to define a product as being an iconic design ."
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "L-PROD3-JUN10-01.png",
+    "size": [
+     794,
+     95
+    ],
+    "ms_page": 3,
+    "ms_img": "L-PROD3-JUN10-01-ms.png",
+    "ms_size": [
+     689,
+     457
+    ]
+   },
+   {
+    "id": "L-PROD3-JUN10-02",
+    "q": 2,
+    "marks": 14,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 14,
+      "text": "Describe a product that you believe to be an example of iconic design and show how the product meets the criteria you have given in part 0 1 . You must use sketches in your answer to identify key features. Question 2"
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "L-PROD3-JUN10-02.png",
+    "size": [
+     794,
+     138
+    ],
+    "ms_page": 3,
+    "ms_img": "L-PROD3-JUN10-02-ms.png",
+    "ms_size": [
+     689,
+     473
+    ]
+   },
+   {
+    "id": "L-PROD3-JUN10-03",
+    "q": 3,
+    "marks": 0,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 0,
+      "text": "Designers use a variety of techniques to generate and develop design ideas and to communicate the method of manufacture of a product. Using specific examples, explain when and why a designer may make use of four of the following. ! Free hand isometric sketching ! Flow charts ! Orthographic projection ! Computer Aided Design (CAD) ! Prototypes ! Moodboards (4 × 7 marks) Question 3"
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "L-PROD3-JUN10-03.png",
+    "size": [
+     794,
+     290
+    ],
+    "ms_page": 4,
+    "ms_img": "L-PROD3-JUN10-03-ms.png",
+    "ms_size": [
+     689,
+     767
+    ]
+   },
+   {
+    "id": "L-PROD3-JUN10-04",
+    "q": 4,
+    "marks": 0,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 0,
+      "text": "Designers must consider sustainability and the effects of the manufacture and use of products on the environment. With reference to two dissimilar products, explain where concern for environmental issues has been an important factor in determining the design. Where appropriate you should make reference to the following in your answer: ! the use of raw materials ! the manufacture of the product ! the use and function of the product ! the final disposal of the product. (2 × 14 marks) Section 2 Question 4"
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2,
+     3
+    ],
+    "img": "L-PROD3-JUN10-04.png",
+    "size": [
+     794,
+     348
+    ],
+    "ms_page": 5,
+    "ms_img": "L-PROD3-JUN10-04-ms.png",
+    "ms_size": [
+     689,
+     780
+    ]
+   },
+   {
+    "id": "L-PROD3-JUN10-05",
+    "q": 5,
+    "marks": 0,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 0,
+      "text": "The application of new technology and the use of modern materials have changed the function and use of many of today’s products. For each of the following: ! infra-red or Bluetooth technology ! smart materials ! Integrated Circuit (IC)/microchip ! re-chargeable battery technology name a specific product that makes use of this new technology/modern material. (4 × 1 mark)"
+     }
+    ],
+    "shared": false,
+    "page": 3,
+    "pages": [
+     3
+    ],
+    "img": "L-PROD3-JUN10-05.png",
+    "size": [
+     794,
+     253
+    ],
+    "ms_page": 6,
+    "ms_img": "L-PROD3-JUN10-05-ms.png",
+    "ms_size": [
+     689,
+     80
+    ]
+   },
+   {
+    "id": "L-PROD3-JUN10-06",
+    "q": 6,
+    "marks": 0,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 0,
+      "text": "Explain how the new technology/modern material has improved the function and use of each of the products you have named in part 0 5 . (4 × 6 marks) Question 5"
+     }
+    ],
+    "shared": false,
+    "page": 3,
+    "pages": [
+     3
+    ],
+    "img": "L-PROD3-JUN10-06.png",
+    "size": [
+     794,
+     101
+    ],
+    "ms_page": 6,
+    "ms_img": "L-PROD3-JUN10-06-ms.png",
+    "ms_size": [
+     689,
+     664
+    ]
+   },
+   {
+    "id": "L-PROD3-JUN10-07",
+    "q": 7,
+    "marks": 28,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 28,
+      "text": "Modern manufacturing relies heavily upon Information Communication Technology (ICT) to improve production and satisfy consumer demand. With reference to a specific industry, explain in detail why computers are vital to ! manufacturing ! marketing and supply. Question 6"
+     }
+    ],
+    "shared": false,
+    "page": 3,
+    "pages": [
+     3,
+     4
+    ],
+    "img": "L-PROD3-JUN10-07.png",
+    "size": [
+     794,
+     212
+    ],
+    "ms_page": 7,
+    "ms_img": "L-PROD3-JUN10-07-ms.png",
+    "ms_size": [
+     689,
+     628
+    ]
+   },
+   {
+    "id": "L-PROD3-JUN10-08",
+    "q": 8,
+    "marks": 18,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 18,
+      "text": "Ergonomics and anthropometrics are both critical factors in the success of any product. For a specific product of your choice, explain how the designer has considered ergonomics and anthropometrics to make it both comfortable and easier to use."
+     }
+    ],
+    "shared": false,
+    "page": 4,
+    "pages": [
+     4
+    ],
+    "img": "L-PROD3-JUN10-08.png",
+    "size": [
+     794,
+     114
+    ],
+    "ms_page": 8,
+    "ms_img": "L-PROD3-JUN10-08-ms.png",
+    "ms_size": [
+     689,
+     506
+    ]
+   },
+   {
+    "id": "L-PROD3-JUN10-09",
+    "q": 9,
+    "marks": 10,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 10,
+      "text": "Consumer safety is a vital consideration in product design. For one of the following, explain what issues must be considered to ensure safe use of the product. ! Electric drill ! Hair straighteners ! Kettle ! Desk lamp ! Iron"
+     }
+    ],
+    "shared": false,
+    "page": 4,
+    "pages": [
+     4
+    ],
+    "img": "L-PROD3-JUN10-09.png",
+    "size": [
+     794,
+     213
+    ],
+    "ms_page": 8,
+    "ms_img": "L-PROD3-JUN10-09-ms.png",
+    "ms_size": [
+     689,
+     377
+    ]
+   }
+  ]
+ },
+ {
+  "unit": "PROD3",
+  "series": "JUN11",
+  "qp": "LEG-PROD3-QP-JUN11.pdf",
+  "ms": "LEG-PROD3-MS-JUN11.pdf",
+  "ins": "LEG-PROD3-INS-JUN11.pdf",
+  "total": 70,
+  "items": [
+   {
+    "id": "L-PROD3-JUN11-01",
+    "q": 1,
+    "marks": 0,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 0,
+      "text": "Study the photographs of the two chairs on the Insert Sheet.  Figures 1 – 3 Lounge chair (designed by Charles and Ray Eames in 1956)  Figures 4 – 6 Barcelona chair (designed by Mies van der Rohe in 1929) In each case explain how the designer has made use of specific materials in order to achieve the form and aesthetics of the chair. (2 x 14 marks) Question 2"
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "L-PROD3-JUN11-01.png",
+    "size": [
+     794,
+     191
+    ],
+    "ms_page": 4,
+    "ms_img": "L-PROD3-JUN11-01-ms.png",
+    "ms_size": [
+     689,
+     1261
+    ]
+   },
+   {
+    "id": "L-PROD3-JUN11-02",
+    "q": 2,
+    "marks": 14,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 14,
+      "text": "Select one of the following and explain in detail the ergonomic features and anthropometric information which should be considered in order to ensure that it is both safe and efficient for the user.  a domestic kitchen  a car interior"
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "L-PROD3-JUN11-02.png",
+    "size": [
+     794,
+     132
+    ],
+    "ms_page": 8,
+    "ms_img": "L-PROD3-JUN11-02-ms.png",
+    "ms_size": [
+     689,
+     1608
+    ]
+   },
+   {
+    "id": "L-PROD3-JUN11-03",
+    "q": 3,
+    "marks": 0,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 0,
+      "text": "Legislation and regulation have been introduced in order to limit the effects of consumer goods upon the environment. Explain what impact these have had on two of the following:  packaging  energy use  end of use disposal. (2 x 7 marks) Question 3"
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "L-PROD3-JUN11-03.png",
+    "size": [
+     794,
+     192
+    ],
+    "ms_page": 10,
+    "ms_img": "L-PROD3-JUN11-03-ms.png",
+    "ms_size": [
+     689,
+     681
+    ]
+   },
+   {
+    "id": "L-PROD3-JUN11-04",
+    "q": 4,
+    "marks": 0,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 0,
+      "text": "Many materials degrade due to environmental conditions and so certain products have a protective barrier applied. For each of the following explain how they degrade. In each case describe a suitable finish and explain how it could be applied in order to provide the necessary protection.  Hardwood garden furniture  Mild steel climbing frame  Aluminium bicycle wheels  Card drinks carton (4 x 7 marks) Section 2 Question 4"
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2,
+     3
+    ],
+    "img": "L-PROD3-JUN11-04.png",
+    "size": [
+     794,
+     309
+    ],
+    "ms_page": 11,
+    "ms_img": "L-PROD3-JUN11-04-ms.png",
+    "ms_size": [
+     689,
+     862
+    ]
+   },
+   {
+    "id": "L-PROD3-JUN11-05",
+    "q": 5,
+    "marks": 0,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 0,
+      "text": "Using specific examples, explain when and why a manufacturer may make use of four of the following processes:  Laser cutting  Offset lithography  Rapid prototyping  Die casting  Injection moulding  Calendaring. (4 x 7 marks) Question 5"
+     }
+    ],
+    "shared": false,
+    "page": 3,
+    "pages": [
+     3
+    ],
+    "img": "L-PROD3-JUN11-05.png",
+    "size": [
+     794,
+     231
+    ],
+    "ms_page": 13,
+    "ms_img": "L-PROD3-JUN11-05-ms.png",
+    "ms_size": [
+     689,
+     880
+    ]
+   },
+   {
+    "id": "L-PROD3-JUN11-06",
+    "q": 6,
+    "marks": 14,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 14,
+      "text": "Function, aesthetics and originality may be considered to be aspects of good design which a product should include if it is to be successful. Describe a product which you believe to be of a good design and explain how it satisfies the criteria above."
+     }
+    ],
+    "shared": false,
+    "page": 3,
+    "pages": [
+     3
+    ],
+    "img": "L-PROD3-JUN11-06.png",
+    "size": [
+     794,
+     115
+    ],
+    "ms_page": 15,
+    "ms_img": "L-PROD3-JUN11-06-ms.png",
+    "ms_size": [
+     689,
+     573
+    ]
+   },
+   {
+    "id": "L-PROD3-JUN11-07",
+    "q": 7,
+    "marks": 14,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 14,
+      "text": "Many products require re-design or modification to suit the specific needs of consumer groups such as the elderly or those with a disability. With reference to a specific product, explain the changes which could be made in order to suit the needs of a specific consumer group. Use diagrams where necessary. Question 6"
+     }
+    ],
+    "shared": false,
+    "page": 3,
+    "pages": [
+     3,
+     4
+    ],
+    "img": "L-PROD3-JUN11-07.png",
+    "size": [
+     794,
+     213
+    ]
+   },
+   {
+    "id": "L-PROD3-JUN11-08",
+    "q": 8,
+    "marks": 18,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 18,
+      "text": "A number of systems are used in manufacturing to ensure that products are produced efficiently, accurately and on time for the customer. With reference to a specific industry, describe the methods which may be used to ensure the correct supply and quality of the product to meet customer demand."
+     }
+    ],
+    "shared": false,
+    "page": 4,
+    "pages": [
+     4
+    ],
+    "img": "L-PROD3-JUN11-08.png",
+    "size": [
+     794,
+     114
+    ]
+   },
+   {
+    "id": "L-PROD3-JUN11-09",
+    "q": 9,
+    "marks": 10,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 10,
+      "text": "Describe the process you employed in the design and development of your coursework project to ensure a quality outcome that met your original design brief."
+     }
+    ],
+    "shared": false,
+    "page": 4,
+    "pages": [
+     4
+    ],
+    "img": "L-PROD3-JUN11-09.png",
+    "size": [
+     794,
+     55
+    ]
+   }
+  ]
+ },
+ {
+  "unit": "PROD3",
+  "series": "JUN12",
+  "qp": "LEG-PROD3-QP-JUN12.pdf",
+  "ms": "LEG-PROD3-MS-JUN12.pdf",
+  "ins": "LEG-PROD3-INS-JUN12.pdf",
+  "total": 84,
+  "items": [
+   {
+    "id": "L-PROD3-JUN12-01",
+    "q": 1,
+    "marks": 0,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 0,
+      "text": "Describe simple workshop tests which could be carried out to a range of materials in order to investigate two of the mechanical properties from the list below.  Hardness  Tensile strength  Toughness  Ductility and malleability (2 x 6 marks)"
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "L-PROD3-JUN12-01.png",
+    "size": [
+     794,
+     154
+    ],
+    "ms_page": 4,
+    "ms_img": "L-PROD3-JUN12-01-ms.png",
+    "ms_size": [
+     689,
+     1728
+    ]
+   },
+   {
+    "id": "L-PROD3-JUN12-02",
+    "q": 2,
+    "marks": 0,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 0,
+      "text": "Sometimes it is necessary to combine two or more materials in order that the enhanced properties can be utilised. For two of the following, name a specific composite material, stating its constituent parts. In each case explain why the composite material is suitable for a specific application.  Fibre-reinforced composite  Particle-based composite  Sheet-based composite (2 x 8 marks) Question 2"
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2,
+     3
+    ],
+    "img": "L-PROD3-JUN12-02.png",
+    "size": [
+     794,
+     271
+    ],
+    "ms_page": 6,
+    "ms_img": "L-PROD3-JUN12-02-ms.png",
+    "ms_size": [
+     689,
+     902
+    ]
+   },
+   {
+    "id": "L-PROD3-JUN12-03",
+    "q": 3,
+    "marks": 28,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 28,
+      "text": "On the Insert Sheet Figures 1 and 2 show a traditional metal colander and Figures 3 and 4 show a modern polymer colander. These colanders are used for washing vegetables, etc. Compare and contrast these two colanders. You should make reference to the use of materials and how these have affected:  the method of manufacture  the function and use of the product. Question 3"
+     }
+    ],
+    "shared": false,
+    "page": 3,
+    "pages": [
+     3
+    ],
+    "img": "L-PROD3-JUN12-03.png",
+    "size": [
+     794,
+     227
+    ],
+    "ms_page": 7,
+    "ms_img": "L-PROD3-JUN12-03-ms.png",
+    "ms_size": [
+     689,
+     889
+    ]
+   },
+   {
+    "id": "L-PROD3-JUN12-04",
+    "q": 4,
+    "marks": 0,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 0,
+      "text": "The selection of materials and processes for the manufacture of products varies according to the quantity of the product required. For two of the following scales of production explain what materials and processes could have been used in the manufacture of a product you have named.  One-off production  Batch production of 100 units  Mass production of 10 000 units (2 x 14 marks) Section 2 Question 4 Answer all parts of this question."
+     }
+    ],
+    "shared": false,
+    "page": 3,
+    "pages": [
+     3,
+     4
+    ],
+    "img": "L-PROD3-JUN12-04.png",
+    "size": [
+     794,
+     292
+    ],
+    "ms_page": 8,
+    "ms_img": "L-PROD3-JUN12-04-ms.png",
+    "ms_size": [
+     689,
+     1827
+    ]
+   },
+   {
+    "id": "L-PROD3-JUN12-05",
+    "q": 5,
+    "marks": 12,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 12,
+      "text": "‘ Between two objects equal in function and cost, the more beautiful sells’ The above statement was Raymond Loewy’s definition of good design. With reference to a range of specific products explain how aesthetics have played an important part in their success."
+     }
+    ],
+    "shared": false,
+    "page": 4,
+    "pages": [
+     4
+    ],
+    "img": "L-PROD3-JUN12-05.png",
+    "size": [
+     794,
+     134
+    ],
+    "ms_page": 10,
+    "ms_img": "L-PROD3-JUN12-05-ms.png",
+    "ms_size": [
+     689,
+     1646
+    ]
+   },
+   {
+    "id": "L-PROD3-JUN12-06",
+    "q": 6,
+    "marks": 16,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 16,
+      "text": "For a specific product of your choice describe how the application of new technology and modern materials has improved its manufacture, function and use. Question 5 Answer all parts of this question."
+     }
+    ],
+    "shared": false,
+    "page": 4,
+    "pages": [
+     4
+    ],
+    "img": "L-PROD3-JUN12-06.png",
+    "size": [
+     794,
+     95
+    ],
+    "ms_page": 12,
+    "ms_img": "L-PROD3-JUN12-06-ms.png",
+    "ms_size": [
+     689,
+     796
+    ]
+   },
+   {
+    "id": "L-PROD3-JUN12-07",
+    "q": 7,
+    "marks": 8,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 8,
+      "text": "Figures 5–7 on the Insert Sheet show examples of street furniture. Explain the main criteria that you believe should be used in the design of such items."
+     }
+    ],
+    "shared": false,
+    "page": 4,
+    "pages": [
+     4
+    ],
+    "img": "L-PROD3-JUN12-07.png",
+    "size": [
+     794,
+     94
+    ]
+   },
+   {
+    "id": "L-PROD3-JUN12-08",
+    "q": 8,
+    "marks": 20,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 20,
+      "text": "Using the criteria you have given in part [07] critically evaluate the design of the bench shown in Figures 5–6 and the bin shown in Figure 7 . Question 6"
+     }
+    ],
+    "shared": false,
+    "page": 4,
+    "pages": [
+     4
+    ],
+    "img": "L-PROD3-JUN12-08.png",
+    "size": [
+     794,
+     92
+    ]
+   },
+   {
+    "id": "L-PROD3-JUN12-09",
+    "q": 9,
+    "marks": 0,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 0,
+      "text": "With reference to two different products explain how product development and design innovation have ensured success for the manufacturer. In your answer you should refer to  technology push  market pull  planned obsolescence  the influence of trends and fashion. (2 x 14 marks)"
+     }
+    ],
+    "shared": false,
+    "page": 4,
+    "pages": [
+     4
+    ],
+    "img": "L-PROD3-JUN12-09.png",
+    "size": [
+     794,
+     191
+    ]
+   }
+  ]
+ },
+ {
+  "unit": "PROD3",
+  "series": "JUN13",
+  "qp": "LEG-PROD3-QP-JUN13.pdf",
+  "ms": "LEG-PROD3-MS-JUN13.pdf",
+  "ins": "LEG-PROD3-INS-JUN13.pdf",
+  "total": 56,
+  "items": [
+   {
+    "id": "L-PROD3-JUN13-01",
+    "q": 1,
+    "marks": 0,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 0,
+      "text": "Select four of the following material classifications. Name a specific material for each classification and for each material suggest a suitable application and explain why it is appropriate.  Ferrous metal  Non-ferrous metal  Hardwood  Thermoplastic  Thermosetting plastic (4 x 7 marks) Question 2"
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "L-PROD3-JUN13-01.png",
+    "size": [
+     794,
+     284
+    ],
+    "ms_page": 3,
+    "ms_img": "L-PROD3-JUN13-01-ms.png",
+    "ms_size": [
+     689,
+     1588
+    ]
+   },
+   {
+    "id": "L-PROD3-JUN13-02",
+    "q": 2,
+    "marks": 0,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 0,
+      "text": "Pollution and the use of natural resources and energy are aspects of production that affect sustainability. With reference to two different products explain how the designer could ensure that each product is sustainable. (2 x 14 marks) Question 3"
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "L-PROD3-JUN13-02.png",
+    "size": [
+     794,
+     151
+    ],
+    "ms_page": 5,
+    "ms_img": "L-PROD3-JUN13-02-ms.png",
+    "ms_size": [
+     689,
+     1391
+    ]
+   },
+   {
+    "id": "L-PROD3-JUN13-03",
+    "q": 3,
+    "marks": 0,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 0,
+      "text": "The photographs on the Insert Sheet show two pairs of different products, lemon squeezers ( Figures 1–3 ) and corkscrews ( Figures 4–7 ). Select one of the pairs of products. Analyse how both function and aesthetics have influenced the design, use of materials and manufacture of each of the two products in the pair. (2 x 14 marks) Section 2 Question 4 Answer all parts of this question."
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2,
+     3
+    ],
+    "img": "L-PROD3-JUN13-03.png",
+    "size": [
+     794,
+     252
+    ],
+    "ms_page": 7,
+    "ms_img": "L-PROD3-JUN13-03-ms.png",
+    "ms_size": [
+     689,
+     3080
+    ]
+   },
+   {
+    "id": "L-PROD3-JUN13-04",
+    "q": 4,
+    "marks": 10,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 10,
+      "text": "The technology on the inside of a product informs the way it should look on the outside. With reference to a specific product explain the relevance of this statement."
+     }
+    ],
+    "shared": false,
+    "page": 3,
+    "pages": [
+     3
+    ],
+    "img": "L-PROD3-JUN13-04.png",
+    "size": [
+     794,
+     75
+    ],
+    "ms_page": 11,
+    "ms_img": "L-PROD3-JUN13-04-ms.png",
+    "ms_size": [
+     689,
+     1605
+    ]
+   },
+   {
+    "id": "L-PROD3-JUN13-05",
+    "q": 5,
+    "marks": 18,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 18,
+      "text": "With reference to your own experience of designing and manufacture, explain how a combination of all three elements given below can be used to ensure the production of a successful product.  Development of design proposal  Prototype manufacture  Evaluation and appraisal Question 5"
+     }
+    ],
+    "shared": false,
+    "page": 3,
+    "pages": [
+     3
+    ],
+    "img": "L-PROD3-JUN13-05.png",
+    "size": [
+     794,
+     209
+    ],
+    "ms_page": 12,
+    "ms_img": "L-PROD3-JUN13-05-ms.png",
+    "ms_size": [
+     689,
+     961
+    ]
+   },
+   {
+    "id": "L-PROD3-JUN13-06",
+    "q": 6,
+    "marks": 0,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 0,
+      "text": "For each of the following materials name a suitable applied finish, explain how it has been achieved and describe its purpose in a particular application.  Sheet aluminium  Planed square edge (P.S.E.) softwood  Mild steel  Sheet MDF You should use diagrams where necessary. (4 x 7 marks) Question 6"
+     }
+    ],
+    "shared": false,
+    "page": 3,
+    "pages": [
+     3,
+     4
+    ],
+    "img": "L-PROD3-JUN13-06.png",
+    "size": [
+     794,
+     275
+    ],
+    "ms_page": 14,
+    "ms_img": "L-PROD3-JUN13-06-ms.png",
+    "ms_size": [
+     689,
+     882
+    ]
+   },
+   {
+    "id": "L-PROD3-JUN13-07",
+    "q": 7,
+    "marks": 28,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 28,
+      "text": "Two methods of processing materials for the manufacture of products are described below.  Fabrication – where materials are joined together  Redistribution – where materials are reshaped without loss Compare and contrast these two methods, describing them both in detail. In your answer you should consider the relative advantages and disadvantages in product manufacture."
+     }
+    ],
+    "shared": false,
+    "page": 4,
+    "pages": [
+     4
+    ],
+    "img": "L-PROD3-JUN13-07.png",
+    "size": [
+     794,
+     200
+    ]
+   }
+  ]
+ },
+ {
+  "unit": "PROD3",
+  "series": "JUN14",
+  "qp": "LEG-PROD3-QP-JUN14.pdf",
+  "ms": "LEG-PROD3-MS-JUN14.pdf",
+  "ins": null,
+  "total": 50,
+  "items": [
+   {
+    "id": "L-PROD3-JUN14-01",
+    "q": 1,
+    "marks": 14,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 14,
+      "text": "Using a range of examples explain how designers use colour, texture and images to improve the usability of products for all consumers."
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "L-PROD3-JUN14-01.png",
+    "size": [
+     794,
+     75
+    ],
+    "ms_page": 3,
+    "ms_img": "L-PROD3-JUN14-01-ms.png",
+    "ms_size": [
+     689,
+     132
+    ]
+   },
+   {
+    "id": "L-PROD3-JUN14-02",
+    "q": 2,
+    "marks": 0,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 0,
+      "text": "With reference to two different technological developments describe in detail how each has impacted on the evolution of modern electronic products. [2 × 7 marks] Question 2"
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "L-PROD3-JUN14-02.png",
+    "size": [
+     794,
+     117
+    ],
+    "ms_page": 3,
+    "ms_img": "L-PROD3-JUN14-02-ms.png",
+    "ms_size": [
+     689,
+     18
+    ]
+   },
+   {
+    "id": "L-PROD3-JUN14-03",
+    "q": 3,
+    "marks": 0,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 0,
+      "text": "Explain in detail how 3-D CAD software has been used to improve each of the following areas of Product Design:  concept development  communication within the design team  pre-production testing  prototype production. [4 × 7 marks] Question 3"
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "L-PROD3-JUN14-03.png",
+    "size": [
+     794,
+     216
+    ],
+    "ms_page": 3,
+    "ms_img": "L-PROD3-JUN14-03-ms.png",
+    "ms_size": [
+     689,
+     17
+    ]
+   },
+   {
+    "id": "L-PROD3-JUN14-04",
+    "q": 4,
+    "marks": 0,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 0,
+      "text": "With reference to a product with which you are familiar explain the different Quality Assurance and Quality Control procedures that would be suitable for each of the following production volumes:  one off prototype  large scale production of 100 000 units on an assembly line. [2 × 14 marks] Section 2 Question 4 Answer all parts of this question."
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2,
+     3
+    ],
+    "img": "L-PROD3-JUN14-04.png",
+    "size": [
+     794,
+     258
+    ],
+    "ms_page": 3,
+    "ms_img": "L-PROD3-JUN14-04-ms.png",
+    "ms_size": [
+     689,
+     18
+    ]
+   },
+   {
+    "id": "L-PROD3-JUN14-05",
+    "q": 5,
+    "marks": 8,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 8,
+      "text": "Write a material specification for a domestic mop bucket."
+     }
+    ],
+    "shared": false,
+    "page": 3,
+    "pages": [
+     3
+    ],
+    "img": "L-PROD3-JUN14-05.png",
+    "size": [
+     794,
+     55
+    ],
+    "ms_page": 3,
+    "ms_img": "L-PROD3-JUN14-05-ms.png",
+    "ms_size": [
+     689,
+     2317
+    ]
+   },
+   {
+    "id": "L-PROD3-JUN14-06",
+    "q": 6,
+    "marks": 0,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 0,
+      "text": "Compare and contrast the manufacture of the two mop buckets shown in Figures 1 and 2 . Figure 1 Figure 2 You should refer to each of the following in your answer:  benefits of the chosen manufacturing techniques  methods of assembly. [2 × 10 marks] Question 5 Answer all parts of this question."
+     }
+    ],
+    "shared": false,
+    "page": 3,
+    "pages": [
+     3,
+     4
+    ],
+    "img": "L-PROD3-JUN14-06.png",
+    "size": [
+     794,
+     590
+    ],
+    "ms_page": 6,
+    "ms_img": "L-PROD3-JUN14-06-ms.png",
+    "ms_size": [
+     689,
+     472
+    ]
+   },
+   {
+    "id": "L-PROD3-JUN14-07",
+    "q": 7,
+    "marks": 8,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 8,
+      "text": "Using specific product examples describe how and why a designer may use a patent."
+     }
+    ],
+    "shared": false,
+    "page": 4,
+    "pages": [
+     4
+    ],
+    "img": "L-PROD3-JUN14-07.png",
+    "size": [
+     794,
+     55
+    ],
+    "ms_page": 7,
+    "ms_img": "L-PROD3-JUN14-07-ms.png",
+    "ms_size": [
+     689,
+     178
+    ]
+   },
+   {
+    "id": "L-PROD3-JUN14-08",
+    "q": 8,
+    "marks": 20,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 20,
+      "text": "With reference to a specific industry, explain how mass production techniques developed during the 20th century to enable manufacturers to meet changing customer demand. Question 6"
+     }
+    ],
+    "shared": false,
+    "page": 4,
+    "pages": [
+     4
+    ],
+    "img": "L-PROD3-JUN14-08.png",
+    "size": [
+     794,
+     112
+    ],
+    "ms_page": 7,
+    "ms_img": "L-PROD3-JUN14-08-ms.png",
+    "ms_size": [
+     689,
+     1129
+    ]
+   },
+   {
+    "id": "L-PROD3-JUN14-09",
+    "q": 9,
+    "marks": 0,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 0,
+      "text": "For two design movements/periods of your choice, analyse in depth a range of products that you think meet their criteria for good design. [2 × 14 marks]"
+     }
+    ],
+    "shared": false,
+    "page": 4,
+    "pages": [
+     4
+    ],
+    "img": "L-PROD3-JUN14-09.png",
+    "size": [
+     794,
+     80
+    ],
+    "ms_page": 8,
+    "ms_img": "L-PROD3-JUN14-09-ms.png",
+    "ms_size": [
+     689,
+     345
+    ]
+   }
+  ]
+ },
+ {
+  "unit": "PROD3",
+  "series": "JUN15",
+  "qp": "LEG-PROD3-QP-JUN15.pdf",
+  "ms": "LEG-PROD3-MS-JUN15.pdf",
+  "ins": null,
+  "total": 116,
+  "items": [
+   {
+    "id": "L-PROD3-JUN15-01",
+    "q": 1,
+    "marks": 0,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 0,
+      "text": "Compare and contrast the casting methods used in the manufacture of the two products shown in Figures 1 and 2 . Using diagrams where appropriate, you should explain the suitability of the method to the specific product. [2 × 10 marks] Figure 1 Model car Figure 2 Steam locomotive wheel"
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "L-PROD3-JUN15-01.png",
+    "size": [
+     794,
+     379
+    ],
+    "ms_page": 3,
+    "ms_img": "L-PROD3-JUN15-01-ms.png",
+    "ms_size": [
+     689,
+     821
+    ]
+   },
+   {
+    "id": "L-PROD3-JUN15-02",
+    "q": 2,
+    "marks": 8,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 8,
+      "text": "With reference to casting methods, explain how modern prototyping techniques can be utilised in bespoke jewellery design and manufacture. Question 2 Answer all parts of this question."
+     }
+    ],
+    "shared": false,
+    "page": 2,
+    "pages": [
+     2,
+     3
+    ],
+    "img": "L-PROD3-JUN15-02.png",
+    "size": [
+     794,
+     136
+    ],
+    "ms_page": 4,
+    "ms_img": "L-PROD3-JUN15-02-ms.png",
+    "ms_size": [
+     689,
+     366
+    ]
+   },
+   {
+    "id": "L-PROD3-JUN15-03",
+    "q": 3,
+    "marks": 16,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 16,
+      "text": "With reference to your own coursework project, produce a detailed manufacturing plan. You should include the following:  Quality Assurance (QA) and Quality Control (QC) procedures  relevant diagrams  reference to specific equipment used."
+     }
+    ],
+    "shared": false,
+    "page": 3,
+    "pages": [
+     3
+    ],
+    "img": "L-PROD3-JUN15-03.png",
+    "size": [
+     794,
+     174
+    ],
+    "ms_page": 4,
+    "ms_img": "L-PROD3-JUN15-03-ms.png",
+    "ms_size": [
+     689,
+     458
+    ]
+   },
+   {
+    "id": "L-PROD3-JUN15-04",
+    "q": 4,
+    "marks": 0,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 0,
+      "text": "With reference to a specific industrial context, explain how two different measuring techniques are used to ensure accuracy. [2 × 6 marks] Question 3 Answer all parts of this question."
+     }
+    ],
+    "shared": false,
+    "page": 3,
+    "pages": [
+     3,
+     4
+    ],
+    "img": "L-PROD3-JUN15-04.png",
+    "size": [
+     794,
+     136
+    ],
+    "ms_page": 5,
+    "ms_img": "L-PROD3-JUN15-04-ms.png",
+    "ms_size": [
+     689,
+     411
+    ]
+   },
+   {
+    "id": "L-PROD3-JUN15-05",
+    "q": 5,
+    "marks": 0,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 0,
+      "text": "For the two packages shown in Figures 3 and 4 below, state the specific materials and manufacturing methods used. Explain why these are suitable for each product. Use diagrams where appropriate. [2 × 10 marks] Figure 3 Figure 4"
+     }
+    ],
+    "shared": false,
+    "page": 4,
+    "pages": [
+     4
+    ],
+    "img": "L-PROD3-JUN15-05.png",
+    "size": [
+     794,
+     658
+    ],
+    "ms_page": 6,
+    "ms_img": "L-PROD3-JUN15-05-ms.png",
+    "ms_size": [
+     689,
+     655
+    ]
+   },
+   {
+    "id": "L-PROD3-JUN15-06",
+    "q": 6,
+    "marks": 8,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 8,
+      "text": "Expanded Polystyrene (EPS) is being used less frequently for protective packaging of products. Discuss the alternative options available to designers, giving reasons for their use. Section 2 Question 4 Answer all parts of this question."
+     }
+    ],
+    "shared": false,
+    "page": 4,
+    "pages": [
+     4,
+     5
+    ],
+    "img": "L-PROD3-JUN15-06.png",
+    "size": [
+     794,
+     192
+    ],
+    "ms_page": 7,
+    "ms_img": "L-PROD3-JUN15-06-ms.png",
+    "ms_size": [
+     689,
+     562
+    ]
+   },
+   {
+    "id": "L-PROD3-JUN15-07",
+    "q": 7,
+    "marks": 14,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 14,
+      "text": "Explain in detail how a designer would use relevant data to ensure an office chair is suitable for use by the widest range of potential users. Use diagrams where appropriate."
+     }
+    ],
+    "shared": false,
+    "page": 5,
+    "pages": [
+     5
+    ],
+    "img": "L-PROD3-JUN15-07.png",
+    "size": [
+     794,
+     115
+    ],
+    "ms_page": 8,
+    "ms_img": "L-PROD3-JUN15-07-ms.png",
+    "ms_size": [
+     689,
+     641
+    ]
+   },
+   {
+    "id": "L-PROD3-JUN15-08",
+    "q": 8,
+    "marks": 14,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 14,
+      "text": "Explain how the school chair shown in Figures 5 and 6 below has been designed to be suitable for use in the classroom. Figure 5 Figure 6 Question 5 Answer all parts of this question."
+     }
+    ],
+    "shared": false,
+    "page": 5,
+    "pages": [
+     5,
+     6
+    ],
+    "img": "L-PROD3-JUN15-08.png",
+    "size": [
+     794,
+     176
+    ],
+    "ms_page": 9,
+    "ms_img": "L-PROD3-JUN15-08-ms.png",
+    "ms_size": [
+     689,
+     633
+    ]
+   },
+   {
+    "id": "L-PROD3-JUN15-09",
+    "q": 9,
+    "marks": 12,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 12,
+      "text": "Discuss how the introduction and development of the mobile phone has had both positive and negative effects on society."
+     }
+    ],
+    "shared": false,
+    "page": 6,
+    "pages": [
+     6
+    ],
+    "img": "L-PROD3-JUN15-09.png",
+    "size": [
+     794,
+     75
+    ],
+    "ms_page": 10,
+    "ms_img": "L-PROD3-JUN15-09-ms.png",
+    "ms_size": [
+     689,
+     569
+    ]
+   },
+   {
+    "id": "L-PROD3-JUN15-10",
+    "q": 10,
+    "marks": 16,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 16,
+      "text": "Explain the modifications and features that could be included in a mobile phone designed specifically for the elderly. Use diagrams where appropriate. Question 6 Answer all parts of this question."
+     }
+    ],
+    "shared": false,
+    "page": 6,
+    "pages": [
+     6,
+     7
+    ],
+    "img": "L-PROD3-JUN15-10.png",
+    "size": [
+     794,
+     175
+    ],
+    "ms_page": 11,
+    "ms_img": "L-PROD3-JUN15-10-ms.png",
+    "ms_size": [
+     689,
+     431
+    ]
+   },
+   {
+    "id": "L-PROD3-JUN15-11",
+    "q": 11,
+    "marks": 14,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 14,
+      "text": "Explain the safety features included in the design of a standard 3 pin plug as shown in Figures 7 and 8 below. Figure 7 Figure 8"
+     }
+    ],
+    "shared": false,
+    "page": 7,
+    "pages": [
+     7
+    ],
+    "img": "L-PROD3-JUN15-11.png",
+    "size": [
+     794,
+     379
+    ],
+    "ms_page": 12,
+    "ms_img": "L-PROD3-JUN15-11-ms.png",
+    "ms_size": [
+     689,
+     525
+    ]
+   },
+   {
+    "id": "L-PROD3-JUN15-12",
+    "q": 12,
+    "marks": 14,
+    "stem": "",
+    "subs": [
+     {
+      "part": null,
+      "marks": 14,
+      "text": "Choose one of the categories of product stated below and explain how designers and manufacturers are addressing the issue of safe disposal of materials.  White goods (refrigerators, freezers, washing machines)  Motor vehicles Refer to relevant legislation in your answer."
+     }
+    ],
+    "shared": false,
+    "page": 7,
+    "pages": [
+     7
+    ],
+    "img": "L-PROD3-JUN15-12.png",
+    "size": [
+     794,
+     170
+    ],
+    "ms_page": 13,
+    "ms_img": "L-PROD3-JUN15-12-ms.png",
+    "ms_size": [
+     689,
+     542
+    ]
+   }
+  ]
+ }
+]

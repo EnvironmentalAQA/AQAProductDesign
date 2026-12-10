@@ -1,0 +1,7285 @@
+[
+ {
+  "paper": "1",
+  "series": "NOV20",
+  "label": "November 2020",
+  "qp": "AQA-7552-1-QP-NOV20.pdf",
+  "ms": "AQA-7552-1-MS-NOV20.pdf",
+  "er": null,
+  "total": 120,
+  "items": [
+   {
+    "id": "1-NOV20-01",
+    "q": 1,
+    "marks": 3,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 3,
+      "text": "Give three reasons why polymorph may be used in the modelling of an ergonomic grip."
+     }
+    ],
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "1-NOV20-01.png",
+    "size": [
+     738,
+     423
+    ],
+    "ms_page": 5,
+    "ms_img": "1-NOV20-01-ms.png",
+    "ms_size": [
+     703,
+     429
+    ]
+   },
+   {
+    "id": "1-NOV20-02",
+    "q": 2,
+    "marks": 2,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 2,
+      "text": "1 2 3 Define the following material properties: malleability  elasticity. "
+     }
+    ],
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "1-NOV20-02.png",
+    "size": [
+     738,
+     385
+    ],
+    "ms_page": 5,
+    "ms_img": "1-NOV20-02-ms.png",
+    "ms_size": [
+     703,
+     425
+    ]
+   },
+   {
+    "id": "1-NOV20-03",
+    "q": 3,
+    "marks": 3,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 3,
+      "text": "Malleability Elasticity State three ways that manufacturers are improving sustainability throughout product manufacture."
+     }
+    ],
+    "page": 3,
+    "pages": [
+     3
+    ],
+    "img": "1-NOV20-03.png",
+    "size": [
+     738,
+     423
+    ],
+    "ms_page": 6,
+    "ms_img": "1-NOV20-03-ms.png",
+    "ms_size": [
+     703,
+     593
+    ]
+   },
+   {
+    "id": "1-NOV20-04",
+    "q": 4,
+    "marks": 6,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 6,
+      "text": "1 2 3 Explain why high speed steel would be a suitable material for a metal drill bit."
+     }
+    ],
+    "page": 3,
+    "pages": [
+     3
+    ],
+    "img": "1-NOV20-04.png",
+    "size": [
+     738,
+     541
+    ],
+    "ms_page": 7,
+    "ms_img": "1-NOV20-04-ms.png",
+    "ms_size": [
+     703,
+     857
+    ]
+   },
+   {
+    "id": "1-NOV20-05",
+    "q": 5,
+    "marks": 10,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 10,
+      "text": "Figure 1 Not drawn to scale. All dimensions in mm. 42 15 Component A 33 24 9 57 6 Component B 30 21 3 15 42 Component C 30 24 3 33 Figure 2 Fabricated Acrylic component . 1 Figure 1 shows the dimensions of the components required to produce Figure 2 . The component parts are cut from a 90 mm × 70 mm × 3 mm sheet of acrylic. Calculate the percentage (%) of waste from the acrylic sheet. Show your working."
+     }
+    ],
+    "page": 4,
+    "pages": [
+     4,
+     5,
+     6
+    ],
+    "img": "1-NOV20-05.png",
+    "size": [
+     738,
+     2737
+    ],
+    "ms_page": 8,
+    "ms_img": "1-NOV20-05-ms.png",
+    "ms_size": [
+     703,
+     2572
+    ]
+   },
+   {
+    "id": "1-NOV20-06",
+    "q": 6,
+    "marks": 6,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 6,
+      "text": "Percentage (%) of waste = Question 5 continues on the next page . The product shown in Figure 3 has been laser cut and fabricated. An alternative 2 method is to form it in one piece using injection moulding. Figure 3 Compare and evaluate the suitability of each manufacturing method for this product. Describe the main stages in the process of soft soldering."
+     }
+    ],
+    "page": 7,
+    "pages": [
+     7
+    ],
+    "img": "1-NOV20-06.png",
+    "size": [
+     738,
+     513
+    ],
+    "ms_page": 11,
+    "ms_img": "1-NOV20-06-ms.png",
+    "ms_size": [
+     703,
+     897
+    ]
+   },
+   {
+    "id": "1-NOV20-07",
+    "q": 7,
+    "marks": 6,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 6,
+      "text": "Turn over for the next question Explain how the data gained from Electronic Point Of Sale (EPOS) systems can be used."
+     }
+    ],
+    "page": 8,
+    "pages": [
+     8
+    ],
+    "img": "1-NOV20-07.png",
+    "size": [
+     738,
+     570
+    ],
+    "ms_page": 12,
+    "ms_img": "1-NOV20-07-ms.png",
+    "ms_size": [
+     703,
+     1230
+    ]
+   },
+   {
+    "id": "1-NOV20-08",
+    "q": 8,
+    "marks": 6,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 6,
+      "text": "Figure 4 Silicone oven mitt Explain why silicone is an appropriate material for the manufacture of the oven mitt shown in Figure 4 ."
+     }
+    ],
+    "page": 9,
+    "pages": [
+     9
+    ],
+    "img": "1-NOV20-08.png",
+    "size": [
+     738,
+     804
+    ],
+    "ms_page": 14,
+    "ms_img": "1-NOV20-08-ms.png",
+    "ms_size": [
+     703,
+     993
+    ]
+   },
+   {
+    "id": "1-NOV20-09",
+    "q": 9,
+    "marks": 6,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 6,
+      "text": "Turn over for the next question Analyse and evaluate the suitability of phosphorescent pigment for use in indoor emergency signage."
+     }
+    ],
+    "page": 10,
+    "pages": [
+     10
+    ],
+    "img": "1-NOV20-09.png",
+    "size": [
+     738,
+     570
+    ],
+    "ms_page": 15,
+    "ms_img": "1-NOV20-09-ms.png",
+    "ms_size": [
+     703,
+     982
+    ]
+   },
+   {
+    "id": "1-NOV20-10",
+    "q": 10,
+    "marks": 6,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 6,
+      "text": "Describe the purpose of risk assessment in a manufacturing environment."
+     }
+    ],
+    "page": 11,
+    "pages": [
+     11
+    ],
+    "img": "1-NOV20-10.png",
+    "size": [
+     738,
+     513
+    ],
+    "ms_page": 16,
+    "ms_img": "1-NOV20-10-ms.png",
+    "ms_size": [
+     703,
+     934
+    ]
+   },
+   {
+    "id": "1-NOV20-11",
+    "q": 11,
+    "marks": 6,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 6,
+      "text": "Turn over for the next question Figure 5 Concrete table tennis table Explain why concrete is a suitable material for the manufacture of the outdoor table tennis table shown in Figure 5 ."
+     }
+    ],
+    "page": 12,
+    "pages": [
+     12
+    ],
+    "img": "1-NOV20-11.png",
+    "size": [
+     738,
+     848
+    ],
+    "ms_page": 17,
+    "ms_img": "1-NOV20-11-ms.png",
+    "ms_size": [
+     703,
+     873
+    ]
+   },
+   {
+    "id": "1-NOV20-12",
+    "q": 12,
+    "marks": 6,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 6,
+      "text": "Turn over for the next question DO NOT WRITE ON THIS PAGE ANSWER IN THE SPACES PROVIDED . 1 Table 1 shows information on the number of pledges and funds raised by a crowd-funding campaign for a new product. Using the data provided in Table 1 , complete the histogram in Figure 6 ."
+     }
+    ],
+    "page": 14,
+    "pages": [
+     14,
+     15
+    ],
+    "img": "1-NOV20-12.png",
+    "size": [
+     738,
+     1362
+    ],
+    "ms_page": 18,
+    "ms_img": "1-NOV20-12-ms.png",
+    "ms_size": [
+     703,
+     1638
+    ]
+   },
+   {
+    "id": "1-NOV20-13",
+    "q": 13,
+    "marks": 2,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 2,
+      "text": "Table 1 Backer’s pledge (£p) Number of backers 0 < x ≤ 20 20 < x ≤ 40 20 40 < x ≤ 60 16 60 < x ≤ 100 20 Figure 6 Frequency density 0 20 40 60 80 100 Pledge amount in £ . 2 Calculate the percentage (%) of people who supported the campaign with a pledge of £20 or less. Percentage (%) of people = Explain why bio-batch may be added to a polymer used in the manufacture of single-use carrier bags."
+     }
+    ],
+    "page": 15,
+    "pages": [
+     15
+    ],
+    "img": "1-NOV20-13.png",
+    "size": [
+     738,
+     229
+    ],
+    "ms_page": 21,
+    "ms_img": "1-NOV20-13-ms.png",
+    "ms_size": [
+     703,
+     437
+    ]
+   },
+   {
+    "id": "1-NOV20-14",
+    "q": 14,
+    "marks": 2,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 2,
+      "text": "State two reasons why Danish oil is used as a surface finish for timber."
+     }
+    ],
+    "page": 15,
+    "pages": [
+     15
+    ],
+    "img": "1-NOV20-14.png",
+    "size": [
+     738,
+     316
+    ],
+    "ms_page": 21,
+    "ms_img": "1-NOV20-14-ms.png",
+    "ms_size": [
+     703,
+     485
+    ]
+   },
+   {
+    "id": "1-NOV20-15",
+    "q": 15,
+    "marks": 9,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 9,
+      "text": "1 2 Describe how physical and virtual prototypes can be used during the development of a product. Include the benefits of each kind of prototype to the designer in your answer."
+     }
+    ],
+    "page": 16,
+    "pages": [
+     16
+    ],
+    "img": "1-NOV20-15.png",
+    "size": [
+     738,
+     838
+    ],
+    "ms_page": 22,
+    "ms_img": "1-NOV20-15-ms.png",
+    "ms_size": [
+     703,
+     1415
+    ]
+   },
+   {
+    "id": "1-NOV20-16",
+    "q": 16,
+    "marks": 4,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 4,
+      "text": "A student wishes to route a symmetrical V-shaped channel in a piece of timber to the dimensions provided in Figure 7 . Figure 7 20 30 a Not drawn to scale Cross section of timber All dimensions in mm Calculate cutter angle a. Show your working."
+     }
+    ],
+    "page": 17,
+    "pages": [
+     17
+    ],
+    "img": "1-NOV20-16.png",
+    "size": [
+     738,
+     856
+    ],
+    "ms_page": 24,
+    "ms_img": "1-NOV20-16-ms.png",
+    "ms_size": [
+     703,
+     757
+    ]
+   },
+   {
+    "id": "1-NOV20-17",
+    "q": 17,
+    "marks": 12,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 12,
+      "text": "Cutter angle = degrees Figure 8 and Figure 9 show children’s toys. Figure 8 Figure 9 Acrylonitrile Butadiene Beech toy Styrene (ABS) toy (hand shaped) (injection moulded) Analyse and evaluate the suitability of the materials and manufacturing methods used for each of the children’s toys."
+     }
+    ],
+    "page": 18,
+    "pages": [
+     18,
+     19
+    ],
+    "img": "1-NOV20-17.png",
+    "size": [
+     738,
+     1405
+    ],
+    "ms_page": 25,
+    "ms_img": "1-NOV20-17-ms.png",
+    "ms_size": [
+     703,
+     1852
+    ]
+   },
+   {
+    "id": "1-NOV20-18",
+    "q": 18,
+    "marks": 6,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 6,
+      "text": "Explain why polypropylene (PP) is an appropriate material for the manufacture of an ice cream container."
+     }
+    ],
+    "page": 19,
+    "pages": [
+     19
+    ],
+    "img": "1-NOV20-18.png",
+    "size": [
+     738,
+     561
+    ],
+    "ms_page": 27,
+    "ms_img": "1-NOV20-18-ms.png",
+    "ms_size": [
+     703,
+     993
+    ]
+   },
+   {
+    "id": "1-NOV20-19",
+    "q": 19,
+    "marks": 3,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 3,
+      "text": "Figure 10 shows the internal view of an injection moulded component. Figure 10 Snap fitting Rib Moulded boss State the function of each of the labelled features."
+     }
+    ],
+    "page": 20,
+    "pages": [
+     20
+    ],
+    "img": "1-NOV20-19.png",
+    "size": [
+     738,
+     820
+    ],
+    "ms_page": 28,
+    "ms_img": "1-NOV20-19-ms.png",
+    "ms_size": [
+     703,
+     718
+    ]
+   },
+   {
+    "id": "1-NOV20-20",
+    "q": 20,
+    "marks": 6,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 6,
+      "text": "Moulded boss Rib Snap fitting Turn over for the next question DO NOT WRITE ON THIS PAGE ANSWER IN THE SPACES PROVIDED Figure 11 shows a chocolate bar packaging. Figure 12 shows a larger mathematically similar promotional version. Figure 11 10 CHOCOLATE 80 10 80 120 300 Not drawn to scale All dimensions in mm Figure 12 11 CHOCOLATE 88 11 Not drawn to scale All dimensions in mm Use the information on the diagrams to calculate the percentage (%) increase in box volume of the new promotional packaging in Figure 12 , from the original packaging in Figure 11 ."
+     }
+    ],
+    "page": 22,
+    "pages": [
+     22,
+     23
+    ],
+    "img": "1-NOV20-20.png",
+    "size": [
+     738,
+     1483
+    ],
+    "ms_page": 29,
+    "ms_img": "1-NOV20-20-ms.png",
+    "ms_size": [
+     703,
+     1951
+    ]
+   },
+   {
+    "id": "1-NOV20-21",
+    "q": 21,
+    "marks": 6,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 6,
+      "text": "Percentage (%) increase in volume = Turn over for the next question Compare and contrast the suitability of producing vehicle signage using either a digital printed image or plotter cut vinyl."
+     }
+    ],
+    "page": 24,
+    "pages": [
+     24
+    ],
+    "img": "1-NOV20-21.png",
+    "size": [
+     738,
+     576
+    ],
+    "ms_page": 31,
+    "ms_img": "1-NOV20-21-ms.png",
+    "ms_size": [
+     703,
+     1184
+    ]
+   },
+   {
+    "id": "1-NOV20-22",
+    "q": 22,
+    "marks": 4,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 4,
+      "text": "Explain why foam board is a suitable material for the manufacture of an architectural model."
+     }
+    ],
+    "page": 25,
+    "pages": [
+     25
+    ],
+    "img": "1-NOV20-22.png",
+    "size": [
+     738,
+     381
+    ],
+    "ms_page": 32,
+    "ms_img": "1-NOV20-22-ms.png",
+    "ms_size": [
+     703,
+     620
+    ]
+   }
+  ]
+ },
+ {
+  "paper": "1",
+  "series": "NOV21",
+  "label": "November 2021",
+  "qp": "AQA-7552-1-QP-NOV21.pdf",
+  "ms": "AQA-7552-1-MS-NOV21.pdf",
+  "er": null,
+  "total": 120,
+  "items": [
+   {
+    "id": "1-NOV21-01",
+    "q": 1,
+    "marks": 3,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 3,
+      "text": "Identify each of the following Control of Substances Hazardous to Health (COSHH) symbols."
+     }
+    ],
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "1-NOV21-01.png",
+    "size": [
+     738,
+     828
+    ],
+    "ms_page": 5,
+    "ms_img": "1-NOV21-01-ms.png",
+    "ms_size": [
+     703,
+     628
+    ]
+   },
+   {
+    "id": "1-NOV21-02",
+    "q": 2,
+    "marks": 6,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 6,
+      "text": "Describe the process of die cutting."
+     }
+    ],
+    "page": 3,
+    "pages": [
+     3
+    ],
+    "img": "1-NOV21-02.png",
+    "size": [
+     738,
+     769
+    ],
+    "ms_page": 6,
+    "ms_img": "1-NOV21-02-ms.png",
+    "ms_size": [
+     703,
+     993
+    ]
+   },
+   {
+    "id": "1-NOV21-03",
+    "q": 3,
+    "marks": 6,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 6,
+      "text": "Figure 1 and Figure 2 show freestanding signage. Figure 1 Figure 2 Figure 1 Figure 2 Sign type Safety sign Novelty sign Method of manufacture Injection moulded Vacuum formed High density polyethylene High impact polystyrene Material (HDPE) (HIPS) Style of hinge Integrated hinge Riveted hinge Compare and evaluate the suitability of the manufacturing processes used for each sign."
+     }
+    ],
+    "page": 4,
+    "pages": [
+     4,
+     5
+    ],
+    "img": "1-NOV21-03.png",
+    "size": [
+     738,
+     1616
+    ],
+    "ms_page": 7,
+    "ms_img": "1-NOV21-03-ms.png",
+    "ms_size": [
+     703,
+     1767
+    ]
+   },
+   {
+    "id": "1-NOV21-04",
+    "q": 4,
+    "marks": 3,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 3,
+      "text": "Give three reasons why a product may have an anodised finish."
+     }
+    ],
+    "page": 5,
+    "pages": [
+     5
+    ],
+    "img": "1-NOV21-04.png",
+    "size": [
+     738,
+     318
+    ],
+    "ms_page": 9,
+    "ms_img": "1-NOV21-04-ms.png",
+    "ms_size": [
+     703,
+     462
+    ]
+   },
+   {
+    "id": "1-NOV21-05",
+    "q": 5,
+    "marks": 6,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 6,
+      "text": "Reason 1 Reason 2 Reason 3 Calculate the area of the face shown in the packaging in Figure 3 ."
+     }
+    ],
+    "page": 6,
+    "pages": [
+     6
+    ],
+    "img": "1-NOV21-05.png",
+    "size": [
+     738,
+     1026
+    ],
+    "ms_page": 10,
+    "ms_img": "1-NOV21-05-ms.png",
+    "ms_size": [
+     703,
+     1495
+    ]
+   },
+   {
+    "id": "1-NOV21-06",
+    "q": 6,
+    "marks": 6,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 6,
+      "text": "Figure 3 r7.5 r3 29 126 Euroslot cut out dimensions using straight lines and semicircles 145 Not drawn to scale All dimensions in mm Answer mm 2 Discuss the advantages and disadvantages of buying a bespoke item of furniture for the home."
+     }
+    ],
+    "page": 7,
+    "pages": [
+     7
+    ],
+    "img": "1-NOV21-06.png",
+    "size": [
+     738,
+     789
+    ],
+    "ms_page": 12,
+    "ms_img": "1-NOV21-06-ms.png",
+    "ms_size": [
+     703,
+     1239
+    ]
+   },
+   {
+    "id": "1-NOV21-07",
+    "q": 7,
+    "marks": 4,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 4,
+      "text": "The costs of manufacturing a component using two different methods are shown in the tables below. Calculate the total number of products that could be produced by 3D printing before injection moulding becomes a more cost-effective method of manufacture."
+     }
+    ],
+    "page": 8,
+    "pages": [
+     8
+    ],
+    "img": "1-NOV21-07.png",
+    "size": [
+     738,
+     931
+    ],
+    "ms_page": 14,
+    "ms_img": "1-NOV21-07-ms.png",
+    "ms_size": [
+     703,
+     2818
+    ]
+   },
+   {
+    "id": "1-NOV21-08",
+    "q": 8,
+    "marks": 6,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 6,
+      "text": "3D printing Material cost per unit 30p Injection moulding Cost of mould £8000 Material cost per unit 3p Answer Explain why injection moulding is not a suitable manufacturing method for large products."
+     }
+    ],
+    "page": 9,
+    "pages": [
+     9
+    ],
+    "img": "1-NOV21-08.png",
+    "size": [
+     738,
+     789
+    ],
+    "ms_page": 17,
+    "ms_img": "1-NOV21-08-ms.png",
+    "ms_size": [
+     703,
+     795
+    ]
+   },
+   {
+    "id": "1-NOV21-09",
+    "q": 9,
+    "marks": 2,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 2,
+      "text": "Name the following metal stock forms."
+     }
+    ],
+    "page": 10,
+    "pages": [
+     10
+    ],
+    "img": "1-NOV21-09.png",
+    "size": [
+     738,
+     585
+    ],
+    "ms_page": 18,
+    "ms_img": "1-NOV21-09-ms.png",
+    "ms_size": [
+     703,
+     545
+    ]
+   },
+   {
+    "id": "1-NOV21-10",
+    "q": 10,
+    "marks": 6,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 6,
+      "text": "Compare and evaluate the suitability of the materials used to manufacture the dishwasher detergent packaging shown in Figure 4 and Figure 5 ."
+     }
+    ],
+    "page": 11,
+    "pages": [
+     11
+    ],
+    "img": "1-NOV21-10.png",
+    "size": [
+     738,
+     1014
+    ],
+    "ms_page": 19,
+    "ms_img": "1-NOV21-10-ms.png",
+    "ms_size": [
+     703,
+     1371
+    ]
+   },
+   {
+    "id": "1-NOV21-11",
+    "q": 11,
+    "marks": 12,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 12,
+      "text": "Figure 4 Figure 5 Lactide Individual tablet with foil-based packaging Figure 6 and Figure 7 show mug holders. Figure 6 Figure 7 Figure 6 Figure 7 Material Beech Low-carbon steel Method of Manufacture CNC turned Cold formed Method of Assembly Fabricated and glued Fabricated and welded Analyse and evaluate the two mug holders. In your answer you should refer to: the suitability of the materials used  the manufacturing methods used. "
+     }
+    ],
+    "page": 12,
+    "pages": [
+     12,
+     13
+    ],
+    "img": "1-NOV21-11.png",
+    "size": [
+     738,
+     2027
+    ],
+    "ms_page": 21,
+    "ms_img": "1-NOV21-11-ms.png",
+    "ms_size": [
+     703,
+     2317
+    ]
+   },
+   {
+    "id": "1-NOV21-12",
+    "q": 12,
+    "marks": 6,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 6,
+      "text": "A hemispherical bowl is to be turned on a lathe from the prepared wooden cylinder in Figure 8 . A flat base would be added after turning."
+     }
+    ],
+    "page": 14,
+    "pages": [
+     14
+    ],
+    "img": "1-NOV21-12.png",
+    "size": [
+     738,
+     973
+    ],
+    "ms_page": 24,
+    "ms_img": "1-NOV21-12-ms.png",
+    "ms_size": [
+     703,
+     1602
+    ]
+   },
+   {
+    "id": "1-NOV21-13",
+    "q": 13,
+    "marks": 9,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 9,
+      "text": "Figure 8 Ø218 140 Not drawn to scale All dimensions in mm Calculate the percentage waste created if the turned bowl has an external diameter of 218 mm and a wall thickness of 10 mm. 4 3 Formula: volume of a sphere V = πr 3 Describe how modular/cell production has improved efficiency in high-volume manufacture."
+     }
+    ],
+    "page": 15,
+    "pages": [
+     15
+    ],
+    "img": "1-NOV21-13.png",
+    "size": [
+     738,
+     1008
+    ],
+    "ms_page": 26,
+    "ms_img": "1-NOV21-13-ms.png",
+    "ms_size": [
+     703,
+     950
+    ]
+   },
+   {
+    "id": "1-NOV21-14",
+    "q": 14,
+    "marks": 4,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 4,
+      "text": "Explain how the inclusion of smart materials in electronic products aids the end-of-life disassembly."
+     }
+    ],
+    "page": 16,
+    "pages": [
+     16
+    ],
+    "img": "1-NOV21-14.png",
+    "size": [
+     738,
+     570
+    ],
+    "ms_page": 27,
+    "ms_img": "1-NOV21-14-ms.png",
+    "ms_size": [
+     703,
+     777
+    ]
+   },
+   {
+    "id": "1-NOV21-15",
+    "q": 15,
+    "marks": 4,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 4,
+      "text": "Turn over for the next question DO NOT WRITE ON THIS PAGE ANSWER IN THE SPACES PROVIDED Table 1 shows the number of aluminium offcuts stored for use in a workshop. Table 1 Length of offcut (mm) Frequency Cumulative Frequency 0 x < 10 4 v 10 x < 20 12 v 20 x < 30 24 v 30 x < 40 27 v 40 x < 50 26 v 50 x < 60 7 v Lengths that are longer than 37 mm are needed for a particular job. Complete the cumulative frequency curve and then estimate the number of lengths of aluminium over 37 mm long."
+     }
+    ],
+    "page": 18,
+    "pages": [
+     18,
+     19
+    ],
+    "img": "1-NOV21-15.png",
+    "size": [
+     738,
+     1523
+    ],
+    "ms_page": 28,
+    "ms_img": "1-NOV21-15-ms.png",
+    "ms_size": [
+     703,
+     2593
+    ]
+   },
+   {
+    "id": "1-NOV21-16",
+    "q": 16,
+    "marks": 6,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 6,
+      "text": "100 90 80 70 60 Cumulative frequency 50 40 30 20 10 0 0 10 20 30 40 50 60 Length in mm Number of lengths over 37 mm Explain why manufacturers of flat-pack furniture provide customers with exploded diagrams."
+     }
+    ],
+    "page": 20,
+    "pages": [
+     20
+    ],
+    "img": "1-NOV21-16.png",
+    "size": [
+     738,
+     761
+    ],
+    "ms_page": 31,
+    "ms_img": "1-NOV21-16-ms.png",
+    "ms_size": [
+     703,
+     830
+    ]
+   },
+   {
+    "id": "1-NOV21-17",
+    "q": 17,
+    "marks": 2,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 2,
+      "text": "Define the term ‘composite’."
+     }
+    ],
+    "page": 20,
+    "pages": [
+     20
+    ],
+    "img": "1-NOV21-17.png",
+    "size": [
+     738,
+     231
+    ],
+    "ms_page": 32,
+    "ms_img": "1-NOV21-17-ms.png",
+    "ms_size": [
+     703,
+     444
+    ]
+   },
+   {
+    "id": "1-NOV21-18",
+    "q": 18,
+    "marks": 6,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 6,
+      "text": "Describe the role of a master production schedule (MPS) as part of production, planning and control networking."
+     }
+    ],
+    "page": 21,
+    "pages": [
+     21
+    ],
+    "img": "1-NOV21-18.png",
+    "size": [
+     738,
+     789
+    ],
+    "ms_page": 33,
+    "ms_img": "1-NOV21-18-ms.png",
+    "ms_size": [
+     703,
+     915
+    ]
+   },
+   {
+    "id": "1-NOV21-19",
+    "q": 19,
+    "marks": 3,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 3,
+      "text": "Name a specific application for each of the following composites:"
+     }
+    ],
+    "page": 22,
+    "pages": [
+     22
+    ],
+    "img": "1-NOV21-19.png",
+    "size": [
+     738,
+     291
+    ],
+    "ms_page": 34,
+    "ms_img": "1-NOV21-19-ms.png",
+    "ms_size": [
+     703,
+     483
+    ]
+   },
+   {
+    "id": "1-NOV21-20",
+    "q": 20,
+    "marks": 2,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 2,
+      "text": "Aluminium composite board Glass reinforced polymer (GRP) Glulam Define the following material properties:"
+     }
+    ],
+    "page": 22,
+    "pages": [
+     22
+    ],
+    "img": "1-NOV21-20.png",
+    "size": [
+     738,
+     250
+    ],
+    "ms_page": 34,
+    "ms_img": "1-NOV21-20-ms.png",
+    "ms_size": [
+     703,
+     377
+    ]
+   },
+   {
+    "id": "1-NOV21-21",
+    "q": 21,
+    "marks": 6,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 6,
+      "text": "Thermal conductivity Toughness Explain the manufacturing processes that would be used to manufacture the stainless steel ruler shown in Figure 9 ."
+     }
+    ],
+    "page": 23,
+    "pages": [
+     23
+    ],
+    "img": "1-NOV21-21.png",
+    "size": [
+     738,
+     972
+    ],
+    "ms_page": 35,
+    "ms_img": "1-NOV21-21-ms.png",
+    "ms_size": [
+     703,
+     1224
+    ]
+   },
+   {
+    "id": "1-NOV21-22",
+    "q": 22,
+    "marks": 6,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 6,
+      "text": "Figure 9 Stainless steel ruler Explain why cedar is commonly used in outdoor cladding such as the example shown in Figure 10 ."
+     }
+    ],
+    "page": 24,
+    "pages": [
+     24
+    ],
+    "img": "1-NOV21-22.png",
+    "size": [
+     738,
+     1031
+    ],
+    "ms_page": 37,
+    "ms_img": "1-NOV21-22-ms.png",
+    "ms_size": [
+     703,
+     1189
+    ]
+   },
+   {
+    "id": "1-NOV21-23",
+    "q": 23,
+    "marks": 6,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 6,
+      "text": "Figure 10 Cedar clad property Explain why high density polyethylene (HDPE) and thermoplastic elastomer (TPE) are suitable materials for the manufacture of the polymer clothes peg shown in Figure 11 . Figure 11 TPE inserts HDPE body Polymer clothes peg"
+     }
+    ],
+    "page": 25,
+    "pages": [
+     25
+    ],
+    "img": "1-NOV21-23.png",
+    "size": [
+     738,
+     960
+    ],
+    "ms_page": 39,
+    "ms_img": "1-NOV21-23-ms.png",
+    "ms_size": [
+     703,
+     1125
+    ]
+   }
+  ]
+ },
+ {
+  "paper": "1",
+  "series": "JUN22",
+  "label": "June 2022",
+  "qp": "AQA-7552-1-QP-JUN22.pdf",
+  "ms": "AQA-7552-1-MS-JUN22.pdf",
+  "er": "AQA-7552-1-ER-JUN22.pdf",
+  "total": 120,
+  "items": [
+   {
+    "id": "1-JUN22-01",
+    "q": 1,
+    "marks": 3,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 3,
+      "text": "State three reasons why Precious Metal Clay (PMC) may be used in the manufacture of a decorative pendant for a necklace."
+     }
+    ],
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "1-JUN22-01.png",
+    "size": [
+     738,
+     307
+    ],
+    "ms_page": 5,
+    "ms_img": "1-JUN22-01-ms.png",
+    "ms_size": [
+     703,
+     432
+    ]
+   },
+   {
+    "id": "1-JUN22-02",
+    "q": 2,
+    "marks": 4,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 4,
+      "text": "Reason 1 Reason 2 Reason 3 A purple component is to be produced using a pigmented resin. Use the data to calculate the maximum number of these components that could be produced. You may assume unlimited supplies of clear resin and magenta pigment."
+     }
+    ],
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "1-JUN22-02.png",
+    "size": [
+     738,
+     604
+    ],
+    "ms_page": 6,
+    "ms_img": "1-JUN22-02-ms.png",
+    "ms_size": [
+     703,
+     1038
+    ]
+   },
+   {
+    "id": "1-JUN22-03",
+    "q": 3,
+    "marks": 6,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 6,
+      "text": "Cyan pigment available 10 ml Single component volume 5965 mm 3 Clear Resin Cyan Pigment Magenta Pigment Ratios for Purple Resin 80 4 1 Figure 1 shows a low carbon steel shopping basket with a chrome plated finish. Figure 1 Analyse and evaluate the suitability of the material and finish used for the shopping basket."
+     }
+    ],
+    "page": 3,
+    "pages": [
+     3
+    ],
+    "img": "1-JUN22-03.png",
+    "size": [
+     738,
+     1019
+    ],
+    "ms_page": 7,
+    "ms_img": "1-JUN22-03-ms.png",
+    "ms_size": [
+     703,
+     1255
+    ]
+   },
+   {
+    "id": "1-JUN22-04",
+    "q": 4,
+    "marks": 9,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 9,
+      "text": "Explain how rapid prototyping has impacted on traditional manufacture."
+     }
+    ],
+    "page": 4,
+    "pages": [
+     4
+    ],
+    "img": "1-JUN22-04.png",
+    "size": [
+     738,
+     969
+    ],
+    "ms_page": 9,
+    "ms_img": "1-JUN22-04-ms.png",
+    "ms_size": [
+     703,
+     1152
+    ]
+   },
+   {
+    "id": "1-JUN22-05",
+    "q": 5,
+    "marks": 3,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 3,
+      "text": "Turn over for the next question DO NOT WRITE ON THIS PAGE ANSWER IN THE SPACES PROVIDED . Table 1 shows a series of coordinates used by a laser cutter to produce a 1 component. The external and internal cutting paths are shown. Table 1 External Path Internal Path (10,10) (30,20) (70,10) (60,20) (70,80) (60,70) (30,80) (40,70) (10,10) (30,20) Plot the external and internal paths on the grid below."
+     }
+    ],
+    "page": 6,
+    "pages": [
+     6,
+     7
+    ],
+    "img": "1-JUN22-05.png",
+    "size": [
+     738,
+     1977
+    ],
+    "ms_page": 11,
+    "ms_img": "1-JUN22-05-ms.png",
+    "ms_size": [
+     703,
+     1985
+    ]
+   },
+   {
+    "id": "1-JUN22-06",
+    "q": 6,
+    "marks": 7,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 7,
+      "text": "y 90 80 70 60 50 40 30 20 10 0 0 10 20 30 40 50 60 70 80 90 x . Figure 2 shows the path of a laser cutter used to cut the shape below. 2 Figure 2 y 90 80 70 Laser cutter path 60 50 40 30 20 10 0 0 10 20 30 40 50 60 70 80 90 x Grid spacing in mm Calculate the shaded area. 2 3 Total shaded area mm Figure 3 shows the current dimensions of a school desk. If all existing components are used, calculate how much closer together Bracket A and Bracket B would be at a new desk height of 720 mm. Assume that when fully extended the end of each leg is vertically in line with the bracket on the underside of the desk."
+     }
+    ],
+    "page": 8,
+    "pages": [
+     8,
+     9
+    ],
+    "img": "1-JUN22-06.png",
+    "size": [
+     738,
+     1839
+    ],
+    "ms_page": 13,
+    "ms_img": "1-JUN22-06-ms.png",
+    "ms_size": [
+     703,
+     1478
+    ]
+   },
+   {
+    "id": "1-JUN22-07",
+    "q": 7,
+    "marks": 6,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 6,
+      "text": "Figure 3 60 ° Bracket A Bracket B 700 Not drawn to scale Dimension in mm Distance between Bracket A and Bracket B is closer by = mm Explain why galvanising is an appropriate finish for the low carbon steel scaffold shown in Figure 4 ."
+     }
+    ],
+    "page": 10,
+    "pages": [
+     10
+    ],
+    "img": "1-JUN22-07.png",
+    "size": [
+     738,
+     964
+    ],
+    "ms_page": 15,
+    "ms_img": "1-JUN22-07-ms.png",
+    "ms_size": [
+     703,
+     987
+    ]
+   },
+   {
+    "id": "1-JUN22-08",
+    "q": 8,
+    "marks": 3,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 3,
+      "text": "Figure 4 State three different stimuli that can cause a change in the property of a smart material."
+     }
+    ],
+    "page": 11,
+    "pages": [
+     11
+    ],
+    "img": "1-JUN22-08.png",
+    "size": [
+     738,
+     308
+    ],
+    "ms_page": 16,
+    "ms_img": "1-JUN22-08-ms.png",
+    "ms_size": [
+     703,
+     330
+    ]
+   },
+   {
+    "id": "1-JUN22-09",
+    "q": 9,
+    "marks": 3,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 3,
+      "text": "Stimulus 1 Stimulus 2 Stimulus 3 Name a specific application for each of the following materials:"
+     }
+    ],
+    "page": 11,
+    "pages": [
+     11
+    ],
+    "img": "1-JUN22-09.png",
+    "size": [
+     738,
+     290
+    ],
+    "ms_page": 16,
+    "ms_img": "1-JUN22-09-ms.png",
+    "ms_size": [
+     703,
+     613
+    ]
+   },
+   {
+    "id": "1-JUN22-10",
+    "q": 10,
+    "marks": 6,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 6,
+      "text": "Cellulose acetate Fluted polypropylene Styrofoam Turn over for the next question Styrofoam and high-density modelling foam are often used in modelling. Compare and evaluate the suitability of each material for the manufacture of a block model that represents aesthetic appearance to a potential client."
+     }
+    ],
+    "page": 12,
+    "pages": [
+     12
+    ],
+    "img": "1-JUN22-10.png",
+    "size": [
+     738,
+     837
+    ],
+    "ms_page": 17,
+    "ms_img": "1-JUN22-10-ms.png",
+    "ms_size": [
+     703,
+     1280
+    ]
+   },
+   {
+    "id": "1-JUN22-11",
+    "q": 11,
+    "marks": 6,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 6,
+      "text": "Explain why die casting is an appropriate manufacturing method for the model toy vehicle shown in Figure 5 ."
+     }
+    ],
+    "page": 13,
+    "pages": [
+     13
+    ],
+    "img": "1-JUN22-11.png",
+    "size": [
+     738,
+     997
+    ],
+    "ms_page": 19,
+    "ms_img": "1-JUN22-11-ms.png",
+    "ms_size": [
+     703,
+     993
+    ]
+   },
+   {
+    "id": "1-JUN22-12",
+    "q": 12,
+    "marks": 4,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 4,
+      "text": "Figure 5 Describe the purpose of the following polymer additives: fillers  plasticisers. "
+     }
+    ],
+    "page": 14,
+    "pages": [
+     14
+    ],
+    "img": "1-JUN22-12.png",
+    "size": [
+     738,
+     422
+    ],
+    "ms_page": 20,
+    "ms_img": "1-JUN22-12-ms.png",
+    "ms_size": [
+     703,
+     807
+    ]
+   },
+   {
+    "id": "1-JUN22-13",
+    "q": 13,
+    "marks": 2,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 2,
+      "text": "Fillers Plasticisers Give two reasons why outdoor decking may be pressure treated before use."
+     }
+    ],
+    "page": 14,
+    "pages": [
+     14
+    ],
+    "img": "1-JUN22-13.png",
+    "size": [
+     738,
+     248
+    ],
+    "ms_page": 21,
+    "ms_img": "1-JUN22-13-ms.png",
+    "ms_size": [
+     703,
+     510
+    ]
+   },
+   {
+    "id": "1-JUN22-14",
+    "q": 14,
+    "marks": 6,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 6,
+      "text": "1 2 A polymer extrusion process has been used to produce the rigid polyvinyl chloride (PVC) cable trunking shown in Figure 6 . Describe the main stages of the polymer extrusion process."
+     }
+    ],
+    "page": 15,
+    "pages": [
+     15
+    ],
+    "img": "1-JUN22-14.png",
+    "size": [
+     738,
+     1016
+    ],
+    "ms_page": 22,
+    "ms_img": "1-JUN22-14-ms.png",
+    "ms_size": [
+     703,
+     993
+    ]
+   },
+   {
+    "id": "1-JUN22-15",
+    "q": 15,
+    "marks": 6,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 6,
+      "text": "Figure 6 Describe the advantages to a manufacturer of using bought-in components."
+     }
+    ],
+    "page": 16,
+    "pages": [
+     16
+    ],
+    "img": "1-JUN22-15.png",
+    "size": [
+     738,
+     778
+    ],
+    "ms_page": 23,
+    "ms_img": "1-JUN22-15-ms.png",
+    "ms_size": [
+     703,
+     813
+    ]
+   },
+   {
+    "id": "1-JUN22-16",
+    "q": 16,
+    "marks": 6,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 6,
+      "text": "Turn over for the next question DO NOT WRITE ON THIS PAGE ANSWER IN THE SPACES PROVIDED Figure 7 shows an acrylic tube that will have a section cut out on a laser cutter. The section to be removed is one quarter of the circumference of the tube. Figure 7 Laser cutter path r10 on all curved corners 20 20 All dimensions in mm Length of Cylinder 200 mm Diameter of Cylinder 75 mm Cutting Speed 2200 mm per minute Use the data provided to calculate the time taken to cut the path shown on the acrylic tube."
+     }
+    ],
+    "page": 18,
+    "pages": [
+     18,
+     19
+    ],
+    "img": "1-JUN22-16.png",
+    "size": [
+     738,
+     1459
+    ],
+    "ms_page": 24,
+    "ms_img": "1-JUN22-16-ms.png",
+    "ms_size": [
+     703,
+     1676
+    ]
+   },
+   {
+    "id": "1-JUN22-17",
+    "q": 17,
+    "marks": 12,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 12,
+      "text": "Total time taken in seconds Turn over for the next question Figure 8 and Figure 9 show two novelty moneyboxes, each with a slot for coins located at the top. Figure 8 Figure 9 Injection moulded, Blow moulded, low density polymethylmethacrylate (PMMA) polyethylene (LDPE) moneybox moneybox Analyse and evaluate the suitability of the materials and manufacturing methods used for each of the moneyboxes shown."
+     }
+    ],
+    "page": 20,
+    "pages": [
+     20,
+     21
+    ],
+    "img": "1-JUN22-17.png",
+    "size": [
+     738,
+     1893
+    ],
+    "ms_page": 26,
+    "ms_img": "1-JUN22-17-ms.png",
+    "ms_size": [
+     703,
+     1746
+    ]
+   },
+   {
+    "id": "1-JUN22-18",
+    "q": 18,
+    "marks": 6,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 6,
+      "text": "Describe and explain the stages that timber undergoes from felling through to the creation of the planed square edge (PSE) stock form."
+     }
+    ],
+    "page": 22,
+    "pages": [
+     22
+    ],
+    "img": "1-JUN22-18.png",
+    "size": [
+     738,
+     798
+    ],
+    "ms_page": 28,
+    "ms_img": "1-JUN22-18-ms.png",
+    "ms_size": [
+     703,
+     1167
+    ]
+   },
+   {
+    "id": "1-JUN22-19",
+    "q": 19,
+    "marks": 4,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 4,
+      "text": "Describe two ways that a jig can be used to improve accuracy in manufacture."
+     }
+    ],
+    "page": 23,
+    "pages": [
+     23
+    ],
+    "img": "1-JUN22-19.png",
+    "size": [
+     738,
+     363
+    ],
+    "ms_page": 29,
+    "ms_img": "1-JUN22-19-ms.png",
+    "ms_size": [
+     703,
+     565
+    ]
+   },
+   {
+    "id": "1-JUN22-20",
+    "q": 20,
+    "marks": 6,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 6,
+      "text": "1 2 Turn over for the next question Justify why Finite Element Analysis (FEA) may be used to improve efficiency during product development."
+     }
+    ],
+    "page": 24,
+    "pages": [
+     24
+    ],
+    "img": "1-JUN22-20.png",
+    "size": [
+     738,
+     798
+    ],
+    "ms_page": 30,
+    "ms_img": "1-JUN22-20-ms.png",
+    "ms_size": [
+     703,
+     993
+    ]
+   },
+   {
+    "id": "1-JUN22-21",
+    "q": 21,
+    "marks": 6,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 6,
+      "text": "Explain why tungsten carbide is an appropriate material for the manufacture of a centre lathe cutting tool."
+     }
+    ],
+    "page": 25,
+    "pages": [
+     25
+    ],
+    "img": "1-JUN22-21.png",
+    "size": [
+     738,
+     789
+    ],
+    "ms_page": 31,
+    "ms_img": "1-JUN22-21-ms.png",
+    "ms_size": [
+     703,
+     886
+    ]
+   },
+   {
+    "id": "1-JUN22-22",
+    "q": 22,
+    "marks": 6,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 6,
+      "text": "Outline how and why a company would use social media to market their product."
+     }
+    ],
+    "page": 26,
+    "pages": [
+     26
+    ],
+    "img": "1-JUN22-22.png",
+    "size": [
+     738,
+     741
+    ],
+    "ms_page": 32,
+    "ms_img": "1-JUN22-22-ms.png",
+    "ms_size": [
+     703,
+     877
+    ]
+   }
+  ]
+ },
+ {
+  "paper": "1",
+  "series": "JUN23",
+  "label": "June 2023",
+  "qp": "AQA-7552-1-QP-JUN23.pdf",
+  "ms": "AQA-7552-1-MS-JUN23.pdf",
+  "er": "AQA-7552-1-ER-JUN23.pdf",
+  "total": 120,
+  "items": [
+   {
+    "id": "1-JUN23-01",
+    "q": 1,
+    "marks": 2,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 2,
+      "text": "Figure 1 shows a labelled diagram of a hardwood drawer. For both of the joints labelled, state an appropriate traditional wood joint. Do not use any traditional wood joint more than once."
+     }
+    ],
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "1-JUN23-01.png",
+    "size": [
+     738,
+     591
+    ],
+    "ms_page": 5,
+    "ms_img": "1-JUN23-01-ms.png",
+    "ms_size": [
+     703,
+     528
+    ]
+   },
+   {
+    "id": "1-JUN23-02",
+    "q": 2,
+    "marks": 3,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 3,
+      "text": "Figure 1 Joint A Joint B Joint A \b \b Joint B \b _ . 1 Describe how a piezo electric material functions."
+     }
+    ],
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "1-JUN23-02.png",
+    "size": [
+     738,
+     324
+    ],
+    "ms_page": 6,
+    "ms_img": "1-JUN23-02-ms.png",
+    "ms_size": [
+     703,
+     876
+    ]
+   },
+   {
+    "id": "1-JUN23-03",
+    "q": 3,
+    "marks": 4,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 4,
+      "text": "\b \b \b \b . 2 Give a specific example of where piezo electric material may be used. \b Figure 2 shows a dimensioned orthographic drawing of a component. Figure 2 Ø18 R25 Ø18 Component 5 R25 35 5 35 50 Not drawn to scale All dimensions in mm Calculate the volume of the component. Show your working out."
+     }
+    ],
+    "page": 3,
+    "pages": [
+     3
+    ],
+    "img": "1-JUN23-03.png",
+    "size": [
+     738,
+     1013
+    ],
+    "ms_page": 7,
+    "ms_img": "1-JUN23-03-ms.png",
+    "ms_size": [
+     703,
+     1369
+    ]
+   },
+   {
+    "id": "1-JUN23-04",
+    "q": 4,
+    "marks": 6,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 6,
+      "text": "\b \b \b \b \b \b \b \b Answer mm 3 Compare and evaluate the suitability of Acrylonitrile Butadiene Styrene (ABS) and box Polylactic Acid (PLA) for the manufacture of a 3D printed component."
+     }
+    ],
+    "page": 4,
+    "pages": [
+     4
+    ],
+    "img": "1-JUN23-04.png",
+    "size": [
+     738,
+     572
+    ],
+    "ms_page": 9,
+    "ms_img": "1-JUN23-04-ms.png",
+    "ms_size": [
+     703,
+     1446
+    ]
+   },
+   {
+    "id": "1-JUN23-05",
+    "q": 5,
+    "marks": 6,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 6,
+      "text": "\b \b \b \b _ _ \b \b \b \b \b \b Explain why High Impact Polystyrene (HIPS) is an appropriate material for the box manufacture of the protractor shown in Figure 3 ."
+     }
+    ],
+    "page": 5,
+    "pages": [
+     5
+    ],
+    "img": "1-JUN23-05.png",
+    "size": [
+     738,
+     891
+    ],
+    "ms_page": 11,
+    "ms_img": "1-JUN23-05-ms.png",
+    "ms_size": [
+     703,
+     1079
+    ]
+   },
+   {
+    "id": "1-JUN23-06",
+    "q": 6,
+    "marks": 6,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 6,
+      "text": "Figure 3 \b \b \b \b \b \b _ _ _ _ _ _ _ \b Turn over for the next question . 1 Figure 4 shows a side view representing a child’s art easel. The support bar is located 600 mm from the top of the easel. Figure 4 Angle of apex 30° 1000 Support bar Not drawn to scale All dimensions in mm Calculate the length of the support bar. Show your working out."
+     }
+    ],
+    "page": 6,
+    "pages": [
+     6,
+     7
+    ],
+    "img": "1-JUN23-06.png",
+    "size": [
+     738,
+     1627
+    ],
+    "ms_page": 13,
+    "ms_img": "1-JUN23-06-ms.png",
+    "ms_size": [
+     703,
+     4356
+    ]
+   },
+   {
+    "id": "1-JUN23-07",
+    "q": 7,
+    "marks": 6,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 6,
+      "text": "\b \b \b \b Answer mm . 2 Consumers have raised issues with the stability of the easel and the manufacturer has decided to increase the length of the support bar to 400 mm. The support bar remains at 600 mm from the top of the easel. Calculate the new angle of the apex of the easel. Give your answer to two decimal places. \b \b \b \b Answer ° . 3 Calculate the new distance between the feet of the easel on the ground. \b \b \b \b Answer mm Turn over for the next question Analyse and evaluate the suitability of rotational moulding for the manufacture of the box child’s art easel shown in Figure 5 ."
+     }
+    ],
+    "page": 8,
+    "pages": [
+     8
+    ],
+    "img": "1-JUN23-07.png",
+    "size": [
+     738,
+     1046
+    ],
+    "ms_page": 19,
+    "ms_img": "1-JUN23-07-ms.png",
+    "ms_size": [
+     703,
+     1154
+    ]
+   },
+   {
+    "id": "1-JUN23-08",
+    "q": 8,
+    "marks": 6,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 6,
+      "text": "Figure 5 Rotationally moulded component \b \b _ \b \b \b \b \b \b \b \b _ Figure 6 shows the results of a Finite Element Analysis (FEA) simulation where a load has been placed on a bracket. Figure 6 von Mises (N/mm^2 (MPa)) 49.846 44.862 39.878 34.894 29.910 24.926 19.942 14.958 9.974 4.990 0.006 Yield strength: 206.807 Describe how a designer would interpret and use the information obtained from the results of the virtual modelling technique shown in Figure 6 ."
+     }
+    ],
+    "page": 9,
+    "pages": [
+     9
+    ],
+    "img": "1-JUN23-08.png",
+    "size": [
+     738,
+     993
+    ],
+    "ms_page": 21,
+    "ms_img": "1-JUN23-08-ms.png",
+    "ms_size": [
+     703,
+     1321
+    ]
+   },
+   {
+    "id": "1-JUN23-09",
+    "q": 9,
+    "marks": 9,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 9,
+      "text": "\b \b \b \b \b \b \b \b \b \b _ Discuss the advantages and disadvantages surrounding the use of software updates box as part of the ongoing maintenance of electronic products."
+     }
+    ],
+    "page": 10,
+    "pages": [
+     10
+    ],
+    "img": "1-JUN23-09.png",
+    "size": [
+     738,
+     800
+    ],
+    "ms_page": 23,
+    "ms_img": "1-JUN23-09-ms.png",
+    "ms_size": [
+     703,
+     1466
+    ]
+   },
+   {
+    "id": "1-JUN23-10",
+    "q": 10,
+    "marks": 6,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 6,
+      "text": "\b \b \b \b \b \b \b \b \b \b _ _ \b \b \b \b \b \b Explain why teak is an appropriate material for the manufacture of the sun lounger box shown in Figure 7 ."
+     }
+    ],
+    "page": 11,
+    "pages": [
+     11
+    ],
+    "img": "1-JUN23-10.png",
+    "size": [
+     738,
+     857
+    ],
+    "ms_page": 25,
+    "ms_img": "1-JUN23-10-ms.png",
+    "ms_size": [
+     703,
+     1195
+    ]
+   },
+   {
+    "id": "1-JUN23-11",
+    "q": 11,
+    "marks": 3,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 3,
+      "text": "Figure 7 \b \b \b _ _ _ _ _ _ _ _ _ Figure 8 shows the cross section of a piece of material that has been subjected box to a hardness test. Table 1 shows the results of three other materials that have also been tested. The hardness test has been completed using a 4 mm diameter steel ball. The ball has been indented to its full diameter."
+     }
+    ],
+    "page": 12,
+    "pages": [
+     12,
+     13
+    ],
+    "img": "1-JUN23-11.png",
+    "size": [
+     738,
+     1458
+    ],
+    "ms_page": 27,
+    "ms_img": "1-JUN23-11-ms.png",
+    "ms_size": [
+     703,
+     1482
+    ]
+   },
+   {
+    "id": "1-JUN23-12",
+    "q": 12,
+    "marks": 6,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 6,
+      "text": "Figure 8 4 Material D Not drawn to scale All dimensions in mm Calculate the volume of the indentation and complete Table 1 . Volume of a sphere V = 4 π r 3 3 \b \b \b \b \b \b Answer mm 3 Table 1 Test Sample Volume of indentation in mm 3 Material A 17.25 Material B 15.90 Material C 16.25 Material D Using the information in Table 1 , complete the descending order of hardness in Table 2 . Table 2 Test samples in descending order of hardness Material Material Material Material Turn over for the next question Describe how the critical assessment of existing products can influence the work of box designers and manufacturers."
+     }
+    ],
+    "page": 14,
+    "pages": [
+     14
+    ],
+    "img": "1-JUN23-12.png",
+    "size": [
+     738,
+     572
+    ],
+    "ms_page": 29,
+    "ms_img": "1-JUN23-12-ms.png",
+    "ms_size": [
+     703,
+     1159
+    ]
+   },
+   {
+    "id": "1-JUN23-13",
+    "q": 13,
+    "marks": 6,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 6,
+      "text": "\b \b \b \b \b \b \b \b \b \b \b \b Explain why anodising is an appropriate finish for the aluminium torch shown in box Figure 9 ."
+     }
+    ],
+    "page": 15,
+    "pages": [
+     15
+    ],
+    "img": "1-JUN23-13.png",
+    "size": [
+     738,
+     882
+    ],
+    "ms_page": 31,
+    "ms_img": "1-JUN23-13-ms.png",
+    "ms_size": [
+     703,
+     991
+    ]
+   },
+   {
+    "id": "1-JUN23-14",
+    "q": 14,
+    "marks": 6,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 6,
+      "text": "Figure 9 _ _ _ _ _ _ _ _ _ _ _ _ Explain why each of the following finishing techniques have been used."
+     }
+    ],
+    "page": 16,
+    "pages": [
+     16
+    ],
+    "img": "1-JUN23-14.png",
+    "size": [
+     738,
+     1009
+    ],
+    "ms_page": 32,
+    "ms_img": "1-JUN23-14-ms.png",
+    "ms_size": [
+     703,
+     770
+    ]
+   },
+   {
+    "id": "1-JUN23-15",
+    "q": 15,
+    "marks": 2,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 2,
+      "text": "Figure 10 Embossing _ _ _ Figure 11 Foil blocking _ _ _ Figure 12 The image is not reproduced here due to third party copyright restrictions Spot varnishing _ _ State two reasons why a low carbon steel component may be case hardened."
+     }
+    ],
+    "page": 17,
+    "pages": [
+     17
+    ],
+    "img": "1-JUN23-15.png",
+    "size": [
+     738,
+     214
+    ],
+    "ms_page": 33,
+    "ms_img": "1-JUN23-15-ms.png",
+    "ms_size": [
+     703,
+     425
+    ]
+   },
+   {
+    "id": "1-JUN23-16",
+    "q": 16,
+    "marks": 3,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 3,
+      "text": "Reason 1 _ Reason 2 _ . 1 Identify the specific material classification of gold."
+     }
+    ],
+    "page": 17,
+    "pages": [
+     17
+    ],
+    "img": "1-JUN23-16.png",
+    "size": [
+     738,
+     366
+    ],
+    "ms_page": 33,
+    "ms_img": "1-JUN23-16-ms.png",
+    "ms_size": [
+     703,
+     635
+    ]
+   },
+   {
+    "id": "1-JUN23-17",
+    "q": 17,
+    "marks": 3,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 3,
+      "text": "\b \b . 2 Describe two physical properties of gold. 1 \b \b 2 \b \b Give three reasons why a gel coat is used when laminating a glass reinforced plastic (GRP) product."
+     }
+    ],
+    "page": 17,
+    "pages": [
+     17
+    ],
+    "img": "1-JUN23-17.png",
+    "size": [
+     738,
+     311
+    ],
+    "ms_page": 34,
+    "ms_img": "1-JUN23-17-ms.png",
+    "ms_size": [
+     703,
+     588
+    ]
+   },
+   {
+    "id": "1-JUN23-18",
+    "q": 18,
+    "marks": 9,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 9,
+      "text": "Reason 1 \b \b Reason 2 \b \b Reason 3 \b \b Analyse and evaluate the impact that ‘open design’ has had on traditional product development."
+     }
+    ],
+    "page": 18,
+    "pages": [
+     18
+    ],
+    "img": "1-JUN23-18.png",
+    "size": [
+     738,
+     800
+    ],
+    "ms_page": 35,
+    "ms_img": "1-JUN23-18-ms.png",
+    "ms_size": [
+     703,
+     1416
+    ]
+   },
+   {
+    "id": "1-JUN23-19",
+    "q": 19,
+    "marks": 7,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 7,
+      "text": "\b \b \b \b \b \b \b \b \b \b \b \b \b \b \b \b \b \b Turn over for the next question DO NOT WRITE ON THIS PAGE ANSWER IN THE SPACES PROVIDED . 1 Figure 13 shows the cross section of a tree trunk that is going to be sawn into planks as illustrated. Figure 13 Ø140 15 Plank A 15 Plank B 15 Plank C 15 Plank D 125 105 Not drawn to scale All dimensions in mm Calculate the maximum width of Plank A and Plank D to the nearest 1 mm. You must show your working out."
+     }
+    ],
+    "page": 20,
+    "pages": [
+     20,
+     21
+    ],
+    "img": "1-JUN23-19.png",
+    "size": [
+     738,
+     1542
+    ],
+    "ms_page": 37,
+    "ms_img": "1-JUN23-19-ms.png",
+    "ms_size": [
+     703,
+     2329
+    ]
+   },
+   {
+    "id": "1-JUN23-20",
+    "q": 20,
+    "marks": 6,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 6,
+      "text": "Plank A \b \b \b Answer mm Plank D \b \b \b Answer mm . 2 Calculate the percentage of timber that can be converted into planks from the tree trunk. Show your working out. \b \b \b \b \b \b \b \b Answer % Turn over for the next question Explain why a manufacturer may choose to use a vertical in-house production system. box"
+     }
+    ],
+    "page": 22,
+    "pages": [
+     22
+    ],
+    "img": "1-JUN23-20.png",
+    "size": [
+     738,
+     552
+    ],
+    "ms_page": 41,
+    "ms_img": "1-JUN23-20-ms.png",
+    "ms_size": [
+     703,
+     1139
+    ]
+   },
+   {
+    "id": "1-JUN23-21",
+    "q": 21,
+    "marks": 6,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 6,
+      "text": "\b \b \b \b \b \b \b \b \b _ \b \b Explain how a manufacturer of children’s toys would ensure that their product is safe box for the consumer."
+     }
+    ],
+    "page": 23,
+    "pages": [
+     23
+    ],
+    "img": "1-JUN23-21.png",
+    "size": [
+     738,
+     535
+    ],
+    "ms_page": 43,
+    "ms_img": "1-JUN23-21-ms.png",
+    "ms_size": [
+     703,
+     1398
+    ]
+   },
+   {
+    "id": "1-JUN23-22",
+    "q": 22,
+    "marks": 3,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 3,
+      "text": "\b \b \b \b \b \b \b \b _ \b \b \b Name a specific application for each of the following composites:"
+     }
+    ],
+    "page": 23,
+    "pages": [
+     23
+    ],
+    "img": "1-JUN23-22.png",
+    "size": [
+     738,
+     292
+    ],
+    "ms_page": 45,
+    "ms_img": "1-JUN23-22-ms.png",
+    "ms_size": [
+     703,
+     603
+    ]
+   },
+   {
+    "id": "1-JUN23-23",
+    "q": 23,
+    "marks": 6,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 6,
+      "text": "Reinforced concrete \b \b Fibre cement \b \b Carbon fibre reinforced plastic (CFRP) \b \b Describe the stages required to produce a vacuum formed polymer product. \b \b \b \b \b \b _ _ _ _ _ _ _ \b \b"
+     }
+    ],
+    "page": 24,
+    "pages": [
+     24
+    ],
+    "img": "1-JUN23-23.png",
+    "size": [
+     738,
+     630
+    ],
+    "ms_page": 46,
+    "ms_img": "1-JUN23-23-ms.png",
+    "ms_size": [
+     703,
+     1149
+    ]
+   }
+  ]
+ },
+ {
+  "paper": "1",
+  "series": "JUN24",
+  "label": "June 2024",
+  "qp": "AQA-7552-1-QP-JUN24.pdf",
+  "ms": "AQA-7552-1-MS-JUN24.pdf",
+  "er": "AQA-7552-1-ER-JUN24.pdf",
+  "total": 120,
+  "items": [
+   {
+    "id": "1-JUN24-01",
+    "q": 1,
+    "marks": 3,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 3,
+      "text": "Give three reasons why cellulose acetate is used in packaging."
+     }
+    ],
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "1-JUN24-01.png",
+    "size": [
+     738,
+     177
+    ],
+    "ms_page": 5,
+    "ms_img": "1-JUN24-01-ms.png",
+    "ms_size": [
+     703,
+     588
+    ]
+   },
+   {
+    "id": "1-JUN24-02",
+    "q": 2,
+    "marks": 6,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 6,
+      "text": "Reason 1 Reason 2 Reason 3 Analyse and evaluate the suitability of using acrylonitrile butadiene styrene (ABS) for the manufacture of a construction worker’s helmet shown in Figure 1 ."
+     }
+    ],
+    "page": 2,
+    "pages": [
+     2,
+     3
+    ],
+    "img": "1-JUN24-02.png",
+    "size": [
+     738,
+     967
+    ],
+    "ms_page": 6,
+    "ms_img": "1-JUN24-02-ms.png",
+    "ms_size": [
+     703,
+     993
+    ]
+   },
+   {
+    "id": "1-JUN24-03",
+    "q": 3,
+    "marks": 3,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 3,
+      "text": "Figure 1 Turn over for the next question Identify the polymer stock form used for the following manufacturing processes."
+     }
+    ],
+    "page": 4,
+    "pages": [
+     4
+    ],
+    "img": "1-JUN24-03.png",
+    "size": [
+     738,
+     178
+    ],
+    "ms_page": 7,
+    "ms_img": "1-JUN24-03-ms.png",
+    "ms_size": [
+     703,
+     486
+    ]
+   },
+   {
+    "id": "1-JUN24-04",
+    "q": 4,
+    "marks": 6,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 6,
+      "text": "Injection Moulding Vacuum Forming Rotational Moulding Explain why thermochromatic pigment has been used in the child’s forehead thermometer shown in Figure 2 ."
+     }
+    ],
+    "page": 4,
+    "pages": [
+     4
+    ],
+    "img": "1-JUN24-04.png",
+    "size": [
+     738,
+     724
+    ],
+    "ms_page": 8,
+    "ms_img": "1-JUN24-04-ms.png",
+    "ms_size": [
+     703,
+     910
+    ]
+   },
+   {
+    "id": "1-JUN24-05",
+    "q": 5,
+    "marks": 5,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 5,
+      "text": "Figure 2 . 1 A sheet of plywood today costs £85. It has increased in price by 38% over the past year. Calculate the original price of the plywood sheet. Show your working."
+     }
+    ],
+    "page": 5,
+    "pages": [
+     5
+    ],
+    "img": "1-JUN24-05.png",
+    "size": [
+     738,
+     995
+    ],
+    "ms_page": 9,
+    "ms_img": "1-JUN24-05-ms.png",
+    "ms_size": [
+     703,
+     1562
+    ]
+   },
+   {
+    "id": "1-JUN24-06",
+    "q": 6,
+    "marks": 6,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 6,
+      "text": "Answer £ . 2 I have a budget of £850 which allows me to buy 10 sheets of plywood. Calculate how many sheets I would have been able to buy last year with £850. Show your working. Describe the process used to create the laser-cut plywood coaster shown in Figure 3 ."
+     }
+    ],
+    "page": 6,
+    "pages": [
+     6
+    ],
+    "img": "1-JUN24-06.png",
+    "size": [
+     738,
+     943
+    ],
+    "ms_page": 11,
+    "ms_img": "1-JUN24-06-ms.png",
+    "ms_size": [
+     703,
+     1254
+    ]
+   },
+   {
+    "id": "1-JUN24-07",
+    "q": 7,
+    "marks": 7,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 7,
+      "text": "Figure 3 Turn over for the next question DO NOT WRITE ON THIS PAGE ANSWER IN THE SPACES PROVIDED Figure 4 shows a representation of a laser-engraved coaster. Figure 4 Engraved area Cut line 78 38 35 R55 50 Not drawn to scale All dimensions in mm Laser cutter settings Cutting speed 8 mm per second Engraving speed 59 mm 2 per second . 1 Calculate the total area of the shaded part of the coaster. Show your working."
+     }
+    ],
+    "page": 8,
+    "pages": [
+     8,
+     9
+    ],
+    "img": "1-JUN24-07.png",
+    "size": [
+     738,
+     1502
+    ],
+    "ms_page": 13,
+    "ms_img": "1-JUN24-07-ms.png",
+    "ms_size": [
+     703,
+     1646
+    ]
+   },
+   {
+    "id": "1-JUN24-08",
+    "q": 8,
+    "marks": 6,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 6,
+      "text": "Answer mm 2 . 2 Calculate the total time taken to engrave the shaded part of the coaster and to cut the circumference. Show your working. Answer seconds Describe why pewter is often used for casting in a school workshop."
+     }
+    ],
+    "page": 9,
+    "pages": [
+     9
+    ],
+    "img": "1-JUN24-08.png",
+    "size": [
+     738,
+     515
+    ],
+    "ms_page": 15,
+    "ms_img": "1-JUN24-08-ms.png",
+    "ms_size": [
+     703,
+     934
+    ]
+   },
+   {
+    "id": "1-JUN24-09",
+    "q": 9,
+    "marks": 6,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 6,
+      "text": "Explain why Plastazote foam is an appropriate material for the manufacture of the exercise mat shown in Figure 5 ."
+     }
+    ],
+    "page": 10,
+    "pages": [
+     10
+    ],
+    "img": "1-JUN24-09.png",
+    "size": [
+     738,
+     984
+    ],
+    "ms_page": 16,
+    "ms_img": "1-JUN24-09-ms.png",
+    "ms_size": [
+     703,
+     993
+    ]
+   },
+   {
+    "id": "1-JUN24-10",
+    "q": 10,
+    "marks": 6,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 6,
+      "text": "Figure 5 Compare the following joining methods for attaching two thin sheets of aluminium: pop rivets  nuts and bolts. "
+     }
+    ],
+    "page": 11,
+    "pages": [
+     11
+    ],
+    "img": "1-JUN24-10.png",
+    "size": [
+     738,
+     584
+    ],
+    "ms_page": 17,
+    "ms_img": "1-JUN24-10-ms.png",
+    "ms_size": [
+     703,
+     1572
+    ]
+   },
+   {
+    "id": "1-JUN24-11",
+    "q": 11,
+    "marks": 6,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 6,
+      "text": "Turn over for the next question Explain the benefits of a manufacturing simulation when making a component on a Computer Numerically Controlled (CNC) router."
+     }
+    ],
+    "page": 12,
+    "pages": [
+     12
+    ],
+    "img": "1-JUN24-11.png",
+    "size": [
+     738,
+     573
+    ],
+    "ms_page": 19,
+    "ms_img": "1-JUN24-11-ms.png",
+    "ms_size": [
+     703,
+     993
+    ]
+   },
+   {
+    "id": "1-JUN24-12",
+    "q": 12,
+    "marks": 4,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 4,
+      "text": "Figure 6 shows a torch body and battery. The volume of the battery is 30 772 mm 3 The length of the battery is 50 mm The wall thickness of the torch body is 3 mm Figure 6 Torch head Torch wall thickness Torch body Battery Not drawn to scale Calculate the external diameter of the torch body, assuming that the battery fits exactly."
+     }
+    ],
+    "page": 13,
+    "pages": [
+     13
+    ],
+    "img": "1-JUN24-12.png",
+    "size": [
+     738,
+     992
+    ],
+    "ms_page": 20,
+    "ms_img": "1-JUN24-12-ms.png",
+    "ms_size": [
+     703,
+     924
+    ]
+   },
+   {
+    "id": "1-JUN24-13",
+    "q": 13,
+    "marks": 6,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 6,
+      "text": "Figure 7 and Figure 8 show dishwashing accessories. Figure 7 Figure 8 Figure 7 Figure 8 Method of manufacture Injection moulded Blow moulded Over moulded with a Integrated during the moulding Handle texture Thermoplastic Elastomer (TPE) process Analyse and evaluate the method of manufacture used to create each of the textured box surfaces on the two handles."
+     }
+    ],
+    "page": 14,
+    "pages": [
+     14,
+     15
+    ],
+    "img": "1-JUN24-13.png",
+    "size": [
+     738,
+     1561
+    ],
+    "ms_page": 21,
+    "ms_img": "1-JUN24-13-ms.png",
+    "ms_size": [
+     703,
+     1504
+    ]
+   },
+   {
+    "id": "1-JUN24-14",
+    "q": 14,
+    "marks": 6,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 6,
+      "text": "Turn over for the next question Describe the techniques a company may use throughout design and manufacture to reduce material waste."
+     }
+    ],
+    "page": 16,
+    "pages": [
+     16
+    ],
+    "img": "1-JUN24-14.png",
+    "size": [
+     738,
+     572
+    ],
+    "ms_page": 23,
+    "ms_img": "1-JUN24-14-ms.png",
+    "ms_size": [
+     703,
+     1327
+    ]
+   },
+   {
+    "id": "1-JUN24-15",
+    "q": 15,
+    "marks": 4,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 4,
+      "text": "Turn over for the next question DO NOT WRITE ON THIS PAGE ANSWER IN THE SPACES PROVIDED Figure 9 shows a pie chart that gives information about consumer activities relating to sustainability. The number of people who said that they reuse a product is 350. Three times as many people said that they have reduced their consumption compared with the number of people that reuse a product. Calculate the number of consumers that recycle on a regular basis. Show your working."
+     }
+    ],
+    "page": 18,
+    "pages": [
+     18,
+     19
+    ],
+    "img": "1-JUN24-15.png",
+    "size": [
+     738,
+     1286
+    ],
+    "ms_page": 25,
+    "ms_img": "1-JUN24-15-ms.png",
+    "ms_size": [
+     703,
+     993
+    ]
+   },
+   {
+    "id": "1-JUN24-16",
+    "q": 16,
+    "marks": 4,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 4,
+      "text": "Figure 9 Recycle 120 ° 40 ° Repair Reuse Reduce Not drawn to scale Answer consumers State four measures that an employer may consider to ensure that they are meeting the Health and Safety at Work Act 1974."
+     }
+    ],
+    "page": 19,
+    "pages": [
+     19
+    ],
+    "img": "1-JUN24-16.png",
+    "size": [
+     738,
+     542
+    ],
+    "ms_page": 26,
+    "ms_img": "1-JUN24-16-ms.png",
+    "ms_size": [
+     703,
+     643
+    ]
+   },
+   {
+    "id": "1-JUN24-17",
+    "q": 17,
+    "marks": 12,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 12,
+      "text": "1 2 3 4 Turn over for the next question Figure 10 and Figure 11 show cookbook stands. Figure 10 Figure 11 Figure 10 Figure 11 Medium Density Fibreboard Material Cast Iron (MDF) and Beech Method of manufacture Sand Casting CNC router and hand fabrication Analyse and evaluate the two cookbook stands. In your answer you should refer to: the materials used  the manufacturing methods used. "
+     }
+    ],
+    "page": 20,
+    "pages": [
+     20,
+     21
+    ],
+    "img": "1-JUN24-17.png",
+    "size": [
+     738,
+     1872
+    ],
+    "ms_page": 27,
+    "ms_img": "1-JUN24-17-ms.png",
+    "ms_size": [
+     703,
+     2228
+    ]
+   },
+   {
+    "id": "1-JUN24-18",
+    "q": 18,
+    "marks": 9,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 9,
+      "text": "Turn over for the next question Discuss the implications to a company of rebranding."
+     }
+    ],
+    "page": 22,
+    "pages": [
+     22
+    ],
+    "img": "1-JUN24-18.png",
+    "size": [
+     738,
+     1001
+    ],
+    "ms_page": 30,
+    "ms_img": "1-JUN24-18-ms.png",
+    "ms_size": [
+     703,
+     1158
+    ]
+   },
+   {
+    "id": "1-JUN24-19",
+    "q": 19,
+    "marks": 3,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 3,
+      "text": "Turn over for the next question DO NOT WRITE ON THIS PAGE ANSWER IN THE SPACES PROVIDED . 1 Figures 12 , 13 and 14 show graphical representations of material testing processes. For each testing process, identify the material property being tested. Figure 12 Direction of force Test specimen Material property being tested"
+     }
+    ],
+    "page": 24,
+    "pages": [
+     24,
+     25
+    ],
+    "img": "1-JUN24-19.png",
+    "size": [
+     738,
+     1420
+    ],
+    "ms_page": 32,
+    "ms_img": "1-JUN24-19-ms.png",
+    "ms_size": [
+     703,
+     822
+    ]
+   },
+   {
+    "id": "1-JUN24-20",
+    "q": 20,
+    "marks": 6,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 6,
+      "text": ". 2 Figure 13 Direction of force Test specimen Material property being tested . 3 Figure 14 Direction of force Test specimen Material property being tested Turn over for the next question Explain why the screen printing process is suitable for a low volume production run."
+     }
+    ],
+    "page": 26,
+    "pages": [
+     26
+    ],
+    "img": "1-JUN24-20.png",
+    "size": [
+     738,
+     553
+    ],
+    "ms_page": 33,
+    "ms_img": "1-JUN24-20-ms.png",
+    "ms_size": [
+     703,
+     993
+    ]
+   },
+   {
+    "id": "1-JUN24-21",
+    "q": 21,
+    "marks": 6,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 6,
+      "text": "Explain the factors that should be considered before forming a curved piece of timber by steam bending."
+     }
+    ],
+    "page": 27,
+    "pages": [
+     27
+    ],
+    "img": "1-JUN24-21.png",
+    "size": [
+     738,
+     536
+    ],
+    "ms_page": 34,
+    "ms_img": "1-JUN24-21-ms.png",
+    "ms_size": [
+     703,
+     861
+    ]
+   }
+  ]
+ },
+ {
+  "paper": "1",
+  "series": "JUN25",
+  "label": "June 2025",
+  "qp": "AQA-7552-1-QP-JUN25.pdf",
+  "ms": "AQA-7552-1-MS-JUN25.pdf",
+  "er": "AQA-7552-1-ER-JUN25.pdf",
+  "total": 120,
+  "items": [
+   {
+    "id": "1-JUN25-01",
+    "q": 1,
+    "marks": 3,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 3,
+      "text": "1 _ Identify the specific material classification of nylon."
+     }
+    ],
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "1-JUN25-01.png",
+    "size": [
+     738,
+     326
+    ],
+    "ms_page": 5,
+    "ms_img": "1-JUN25-01-ms.png",
+    "ms_size": [
+     703,
+     757
+    ]
+   },
+   {
+    "id": "1-JUN25-02",
+    "q": 2,
+    "marks": 3,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 3,
+      "text": "_ _ . 2 _ State two specific properties of nylon. Property 1 _ Property 2 _ _ Use the information in Figure 1 to calculate the length of the cutter path shown. Figure 1 Cutter path R40 120° Not drawn to scale. All dimensions in mm _ Show your working out."
+     }
+    ],
+    "page": 3,
+    "pages": [
+     3
+    ],
+    "img": "1-JUN25-02.png",
+    "size": [
+     738,
+     817
+    ],
+    "ms_page": 6,
+    "ms_img": "1-JUN25-02-ms.png",
+    "ms_size": [
+     703,
+     840
+    ]
+   },
+   {
+    "id": "1-JUN25-03",
+    "q": 3,
+    "marks": 6,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 6,
+      "text": "\b \b \b \b \b \b \b \b \b Length of cutter path mm Turn over for the next question _ Explain why natural rubber is an appropriate material for the body of the hot water bottle shown in Figure 2 ."
+     }
+    ],
+    "page": 4,
+    "pages": [
+     4,
+     5
+    ],
+    "img": "1-JUN25-03.png",
+    "size": [
+     738,
+     1224
+    ],
+    "ms_page": 7,
+    "ms_img": "1-JUN25-03-ms.png",
+    "ms_size": [
+     703,
+     993
+    ]
+   },
+   {
+    "id": "1-JUN25-04",
+    "q": 4,
+    "marks": 2,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 2,
+      "text": "Figure 2 \b \b \b \b \b \b \b \b \b \b \b \b \b \b \b \b _ State two requirements of the Sale of Goods Act (1979)."
+     }
+    ],
+    "page": 5,
+    "pages": [
+     5
+    ],
+    "img": "1-JUN25-04.png",
+    "size": [
+     738,
+     216
+    ],
+    "ms_page": 8,
+    "ms_img": "1-JUN25-04-ms.png",
+    "ms_size": [
+     703,
+     474
+    ]
+   },
+   {
+    "id": "1-JUN25-05",
+    "q": 5,
+    "marks": 6,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 6,
+      "text": "_ Requirement 1 _ _ Requirement 2 _ _ Turn over for the next question _ Analyse and evaluate the suitability of using moulded paper pulp for the take-away cup holder shown in Figure 3 ."
+     }
+    ],
+    "page": 6,
+    "pages": [
+     6
+    ],
+    "img": "1-JUN25-05.png",
+    "size": [
+     738,
+     987
+    ],
+    "ms_page": 9,
+    "ms_img": "1-JUN25-05-ms.png",
+    "ms_size": [
+     703,
+     1056
+    ]
+   },
+   {
+    "id": "1-JUN25-06",
+    "q": 6,
+    "marks": 4,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 4,
+      "text": "Figure 3 \b \b \b \b \b \b \b \b \b \b \b \b \b _ _ _ Three irregular but identical hexagons fit on a piece of material as shown in Figure 4 . Figure 4 Length x 240 130 80 Not drawn to scale All dimensions in mm _ Calculate the length ( x ) of material needed to fit the three hexagons. Show your working out."
+     }
+    ],
+    "page": 7,
+    "pages": [
+     7
+    ],
+    "img": "1-JUN25-06.png",
+    "size": [
+     738,
+     928
+    ],
+    "ms_page": 10,
+    "ms_img": "1-JUN25-06-ms.png",
+    "ms_size": [
+     703,
+     906
+    ]
+   },
+   {
+    "id": "1-JUN25-07",
+    "q": 7,
+    "marks": 6,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 6,
+      "text": "\b \b _ \b \b \b \b \b \b \b \b Length of material mm _ Discuss the advantages and disadvantages of using contact adhesive to join a laminate to a large sheet of manufactured board."
+     }
+    ],
+    "page": 8,
+    "pages": [
+     8
+    ],
+    "img": "1-JUN25-07.png",
+    "size": [
+     738,
+     725
+    ],
+    "ms_page": 11,
+    "ms_img": "1-JUN25-07-ms.png",
+    "ms_size": [
+     703,
+     974
+    ]
+   },
+   {
+    "id": "1-JUN25-08",
+    "q": 8,
+    "marks": 6,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 6,
+      "text": "\b \b \b \b \b \b \b \b \b \b \b \b \b \b \b \b _ Compare and evaluate the suitability of using polyurethane varnish or a wood stain as a surface finish. You should refer to specific timber products in your response."
+     }
+    ],
+    "page": 9,
+    "pages": [
+     9
+    ],
+    "img": "1-JUN25-08.png",
+    "size": [
+     738,
+     726
+    ],
+    "ms_page": 12,
+    "ms_img": "1-JUN25-08-ms.png",
+    "ms_size": [
+     703,
+     906
+    ]
+   },
+   {
+    "id": "1-JUN25-09",
+    "q": 9,
+    "marks": 6,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 6,
+      "text": "\b \b \b \b \b \b \b \b \b \b _ \b \b \b \b \b . 1 _ Figure 5 shows the dimensions of a triangle and semicircle that are to be cut from a piece of softwood. Figure 5 80 80 70 Not drawn to scale All dimensions in mm _ Show that, to the nearest whole number, the total surface area of one triangle and one semicircle is 5313 mm 2 Show your working out."
+     }
+    ],
+    "page": 10,
+    "pages": [
+     10,
+     11
+    ],
+    "img": "1-JUN25-09.png",
+    "size": [
+     738,
+     1608
+    ],
+    "ms_page": 13,
+    "ms_img": "1-JUN25-09-ms.png",
+    "ms_size": [
+     703,
+     2231
+    ]
+   },
+   {
+    "id": "1-JUN25-10",
+    "q": 10,
+    "marks": 12,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 12,
+      "text": "_ \b \b \b \b \b \b \b \b mm 2 . 2 _ The dimensions of the softwood are 80 mm × 150 mm Calculate the percentage of waste generated when the triangle and semicircle have been cut from the piece of softwood. Show your working out. \b \b \b \b \b \b \b \b \b Answer % Turn over for the next question _ Figure 6 shows a children’s stool designed to represent an elephant. It is available in a timber version or a polymer version. Figure 6 Timber version Polymer version Acrylonitrile Butadiene Styrene (ABS) Material Birch veneers sheet Method of forming Lamination Polymer deformation Produced in two parts with the Produced in two parts with the head Method of assembly head and body joined by a and body joined by a mechanical mechanical fixing. fixing. _ Analyse and evaluate the suitability of the materials and manufacturing methods used for each version of the children’s stool."
+     }
+    ],
+    "page": 12,
+    "pages": [
+     12,
+     13
+    ],
+    "img": "1-JUN25-10.png",
+    "size": [
+     738,
+     2013
+    ],
+    "ms_page": 16,
+    "ms_img": "1-JUN25-10-ms.png",
+    "ms_size": [
+     703,
+     1879
+    ]
+   },
+   {
+    "id": "1-JUN25-11",
+    "q": 11,
+    "marks": 2,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 2,
+      "text": "\b \b \b \b \b \b \b \b \b \b \b \b \b \b \b \b \b \b \b \b \b \b \b \b \b \b \b \b \b \b \b \b _ Give two reasons why photochromic lenses are used in glasses."
+     }
+    ],
+    "page": 14,
+    "pages": [
+     14
+    ],
+    "img": "1-JUN25-11.png",
+    "size": [
+     738,
+     214
+    ],
+    "ms_page": 18,
+    "ms_img": "1-JUN25-11-ms.png",
+    "ms_size": [
+     703,
+     456
+    ]
+   },
+   {
+    "id": "1-JUN25-12",
+    "q": 12,
+    "marks": 3,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 3,
+      "text": "Reason 1 \b Reason 2 \b \b _ A component takes 7 minutes to machine from high density modelling foam. The same component takes 5 minutes 20 seconds to machine from Styrofoam TM . Calculate the percentage of time saved when machining from Styrofoam TM . Show your working out."
+     }
+    ],
+    "page": 14,
+    "pages": [
+     14
+    ],
+    "img": "1-JUN25-12.png",
+    "size": [
+     738,
+     710
+    ],
+    "ms_page": 19,
+    "ms_img": "1-JUN25-12-ms.png",
+    "ms_size": [
+     703,
+     1848
+    ]
+   },
+   {
+    "id": "1-JUN25-13",
+    "q": 13,
+    "marks": 9,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 9,
+      "text": "\b \b \b \b \b \b \b _ \b \b \b \b Answer % _ Explain how a product may be designed to ensure inclusivity for a wide range of users. You should refer to specific design examples in your response."
+     }
+    ],
+    "page": 15,
+    "pages": [
+     15
+    ],
+    "img": "1-JUN25-13.png",
+    "size": [
+     738,
+     803
+    ],
+    "ms_page": 21,
+    "ms_img": "1-JUN25-13-ms.png",
+    "ms_size": [
+     703,
+     1371
+    ]
+   },
+   {
+    "id": "1-JUN25-14",
+    "q": 14,
+    "marks": 4,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 4,
+      "text": "\b \b \b \b \b \b \b \b \b \b \b \b \b \b \b \b \b \b _ Figure 7 shows a dimensioned drawing of a length of bar. Figure 7 Length of bar 25.4 10 70° 20 All dimensions in mm Not drawn to scale _ Calculate the length of the bar. Show your working out."
+     }
+    ],
+    "page": 16,
+    "pages": [
+     16
+    ],
+    "img": "1-JUN25-14.png",
+    "size": [
+     738,
+     979
+    ],
+    "ms_page": 23,
+    "ms_img": "1-JUN25-14-ms.png",
+    "ms_size": [
+     703,
+     1594
+    ]
+   },
+   {
+    "id": "1-JUN25-15",
+    "q": 15,
+    "marks": 6,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 6,
+      "text": "\b \b \b \b \b \b \b _ \b \b \b \b _ Outline the factors that a manufacturer needs to consider before choosing a surface finish for a product."
+     }
+    ],
+    "page": 17,
+    "pages": [
+     17
+    ],
+    "img": "1-JUN25-15.png",
+    "size": [
+     738,
+     688
+    ],
+    "ms_page": 25,
+    "ms_img": "1-JUN25-15-ms.png",
+    "ms_size": [
+     703,
+     1262
+    ]
+   },
+   {
+    "id": "1-JUN25-16",
+    "q": 16,
+    "marks": 6,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 6,
+      "text": "_ _ _ \b \b _ \b \b \b \b _ _ _ _ \b \b Turn over for the next question _ Explain why manufacturer’s instructions for electronic products are now commonly found online rather than included in the product’s packaging."
+     }
+    ],
+    "page": 18,
+    "pages": [
+     18
+    ],
+    "img": "1-JUN25-16.png",
+    "size": [
+     738,
+     725
+    ],
+    "ms_page": 27,
+    "ms_img": "1-JUN25-16-ms.png",
+    "ms_size": [
+     703,
+     1113
+    ]
+   },
+   {
+    "id": "1-JUN25-17",
+    "q": 17,
+    "marks": 2,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 2,
+      "text": "\b \b \b \b \b \b \b \b \b \b \b \b \b \b \b \b _ State two ways that a UV stabiliser prolongs the life of a polymer."
+     }
+    ],
+    "page": 19,
+    "pages": [
+     19
+    ],
+    "img": "1-JUN25-17.png",
+    "size": [
+     738,
+     214
+    ],
+    "ms_page": 28,
+    "ms_img": "1-JUN25-17-ms.png",
+    "ms_size": [
+     703,
+     307
+    ]
+   },
+   {
+    "id": "1-JUN25-18",
+    "q": 18,
+    "marks": 3,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 3,
+      "text": "Answer 1 \b \b Answer 2 \b \b _ Give three reasons why sub-assemblies are used when manufacturing a complex product."
+     }
+    ],
+    "page": 19,
+    "pages": [
+     19
+    ],
+    "img": "1-JUN25-18.png",
+    "size": [
+     738,
+     310
+    ],
+    "ms_page": 28,
+    "ms_img": "1-JUN25-18-ms.png",
+    "ms_size": [
+     703,
+     561
+    ]
+   },
+   {
+    "id": "1-JUN25-19",
+    "q": 19,
+    "marks": 6,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 6,
+      "text": "Reason 1 \b \b Reason 2 \b \b Reason 3 \b \b Turn over for the next question _ Explain why flexographic printing is a suitable method for applying a company logo to a low density polyethylene (LDPE) carrier bag."
+     }
+    ],
+    "page": 20,
+    "pages": [
+     20
+    ],
+    "img": "1-JUN25-19.png",
+    "size": [
+     738,
+     725
+    ],
+    "ms_page": 29,
+    "ms_img": "1-JUN25-19-ms.png",
+    "ms_size": [
+     703,
+     867
+    ]
+   },
+   {
+    "id": "1-JUN25-20",
+    "q": 20,
+    "marks": 1,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 1,
+      "text": "\b \b \b \b \b \b \b \b \b \b \b \b \b \b \b \b _ Define the term ‘translucency’. \b \b"
+     }
+    ],
+    "page": 21,
+    "pages": [
+     21
+    ],
+    "img": "1-JUN25-20.png",
+    "size": [
+     738,
+     136
+    ],
+    "ms_page": 30,
+    "ms_img": "1-JUN25-20-ms.png",
+    "ms_size": [
+     703,
+     359
+    ]
+   },
+   {
+    "id": "1-JUN25-21",
+    "q": 21,
+    "marks": 6,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 6,
+      "text": "_ Explain how computer systems have assisted designers’ ability to develop products collaboratively."
+     }
+    ],
+    "page": 21,
+    "pages": [
+     21
+    ],
+    "img": "1-JUN25-21.png",
+    "size": [
+     738,
+     687
+    ],
+    "ms_page": 31,
+    "ms_img": "1-JUN25-21-ms.png",
+    "ms_size": [
+     703,
+     941
+    ]
+   },
+   {
+    "id": "1-JUN25-22",
+    "q": 22,
+    "marks": 6,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 6,
+      "text": "\b \b \b \b \b \b \b \b \b \b \b \b \b \b \b \b _ Explain why injection moulding is an appropriate manufacturing method for the construction bricks shown in Figure 8 ."
+     }
+    ],
+    "page": 22,
+    "pages": [
+     22
+    ],
+    "img": "1-JUN25-22.png",
+    "size": [
+     738,
+     1004
+    ],
+    "ms_page": 32,
+    "ms_img": "1-JUN25-22-ms.png",
+    "ms_size": [
+     703,
+     886
+    ]
+   },
+   {
+    "id": "1-JUN25-23",
+    "q": 23,
+    "marks": 6,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 6,
+      "text": "Figure 8 _ \b \b \b \b \b \b \b \b \b \b _ \b \b \b \b \b _ Explain how the implementation of Control of Substances Hazardous to Health (COSHH) regulations can protect workers from exposure to hazardous substances in a manufacturing environment. You should refer to hazards and control measures in your response."
+     }
+    ],
+    "page": 23,
+    "pages": [
+     23
+    ],
+    "img": "1-JUN25-23.png",
+    "size": [
+     738,
+     747
+    ],
+    "ms_page": 33,
+    "ms_img": "1-JUN25-23-ms.png",
+    "ms_size": [
+     703,
+     1214
+    ]
+   },
+   {
+    "id": "1-JUN25-24",
+    "q": 24,
+    "marks": 6,
+    "essay": false,
+    "stem": "",
+    "section": null,
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 6,
+      "text": "\b \b \b \b \b \b \b \b \b \b \b \b \b \b \b \b _ Describe the process of manufacturing an aluminium component using sand casting in a school workshop environment. You should refer to the preparation of the mould and the casting process in your response. \b \b \b \b \b \b \b \b \b \b \b \b \b \b \b \b"
+     }
+    ],
+    "page": 24,
+    "pages": [
+     24
+    ],
+    "img": "1-JUN25-24.png",
+    "size": [
+     738,
+     747
+    ],
+    "ms_page": 35,
+    "ms_img": "1-JUN25-24-ms.png",
+    "ms_size": [
+     703,
+     1236
+    ]
+   }
+  ]
+ },
+ {
+  "paper": "2",
+  "series": "NOV20",
+  "label": "November 2020",
+  "qp": "AQA-7552-2-QP-NOV20.pdf",
+  "ms": "AQA-7552-2-MS-NOV20.pdf",
+  "er": null,
+  "total": 80,
+  "items": [
+   {
+    "id": "2-NOV20-01",
+    "q": 1,
+    "marks": 12,
+    "essay": false,
+    "stem": "",
+    "section": "A – Product Analysis",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 12,
+      "text": "Figures 1 and 2 show two camping lanterns. Figure 1 Figure 2 Metal and glass oil lantern Thermoplastic LED lantern Figure 1 Figure 2 Power source Burning oil Solar panel Operation of light Match Button Materials Low carbon steel sheet and Acrylonitrile Butadiene glass Styrene (ABS), Thermoplastic Elastomer (TPE) and Polycarbonate Manufacture Deformation and fabrication Redistribution and fabrication Compare the two camping lanterns. In your answer you should refer to: suitability of materials  manufacturing processes  power sources. "
+     }
+    ],
+    "page": 2,
+    "pages": [
+     2,
+     3
+    ],
+    "img": "2-NOV20-01.png",
+    "size": [
+     738,
+     1925
+    ],
+    "ms_page": 5,
+    "ms_img": "2-NOV20-01-ms.png",
+    "ms_size": [
+     703,
+     2251
+    ]
+   },
+   {
+    "id": "2-NOV20-02",
+    "q": 2,
+    "marks": 6,
+    "essay": false,
+    "stem": "",
+    "section": "A – Product Analysis",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 6,
+      "text": "Figures 3 and 4 show two packages for camping lanterns. Figure 3 Figure 4 1970s Camping lantern packaging 2017 Camping lantern packaging Explain how the packaging for electronic products has changed over time and possible reasons for this."
+     }
+    ],
+    "page": 4,
+    "pages": [
+     4
+    ],
+    "img": "2-NOV20-02.png",
+    "size": [
+     738,
+     972
+    ],
+    "ms_page": 8,
+    "ms_img": "2-NOV20-02-ms.png",
+    "ms_size": [
+     703,
+     1029
+    ]
+   },
+   {
+    "id": "2-NOV20-03",
+    "q": 3,
+    "marks": 6,
+    "essay": false,
+    "stem": "",
+    "section": "A – Product Analysis",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 6,
+      "text": "Explain how the work of Philippe Starck reflects the postmodern design movement."
+     }
+    ],
+    "page": 5,
+    "pages": [
+     5
+    ],
+    "img": "2-NOV20-03.png",
+    "size": [
+     738,
+     513
+    ],
+    "ms_page": 9,
+    "ms_img": "2-NOV20-03-ms.png",
+    "ms_size": [
+     703,
+     899
+    ]
+   },
+   {
+    "id": "2-NOV20-04",
+    "q": 4,
+    "marks": 6,
+    "essay": false,
+    "stem": "",
+    "section": "A – Product Analysis",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 6,
+      "text": "Turn over for the next question Figures 5 , 6 and 7 show an electric shower. Figure 5 Figure 6 Figure 7 Discuss how well the shower has been designed to be inclusive to all users."
+     }
+    ],
+    "page": 6,
+    "pages": [
+     6,
+     7,
+     8
+    ],
+    "img": "2-NOV20-04.png",
+    "size": [
+     738,
+     1747
+    ],
+    "ms_page": 10,
+    "ms_img": "2-NOV20-04-ms.png",
+    "ms_size": [
+     703,
+     966
+    ]
+   },
+   {
+    "id": "2-NOV20-05",
+    "q": 5,
+    "marks": 3,
+    "essay": false,
+    "stem": "",
+    "section": "B – Commercial Manufacture",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 3,
+      "text": "Turn over for Section B Answer all questions in this section. Figure 8 shows the performance of a Direct Current (DC) motor under different loads (torque). Figure 8 1500 1400 1300 1200 1100 1000 900 Revolutions 800 per minute (RPM) 700 600 500 400 300 200 100 0 0 1 2 3 4 5 6 7 8 9 10 11 12 13 Torque (Nm) Calculate the equation of the red line in Figure 8 . Use this to calculate the stall torque (torque when the motor stops spinning) in Nm."
+     }
+    ],
+    "page": 8,
+    "pages": [
+     8,
+     9
+    ],
+    "img": "2-NOV20-05.png",
+    "size": [
+     738,
+     1059
+    ],
+    "ms_page": 11,
+    "ms_img": "2-NOV20-05-ms.png",
+    "ms_size": [
+     703,
+     998
+    ]
+   },
+   {
+    "id": "2-NOV20-06",
+    "q": 6,
+    "marks": 4,
+    "essay": false,
+    "stem": "",
+    "section": "B – Commercial Manufacture",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 4,
+      "text": "Answer Turn over for the next question Figure 9 shows the cross section of a low carbon steel blank used to press form a section of a motor casing. The blank is a regular hexagon with a central through hole. The blank has a volume of 12 500 mm 3 Figure 9 50 All dimensions in mm Not drawn to scale R15 Calculate the thickness of the blank to two decimal places."
+     }
+    ],
+    "page": 10,
+    "pages": [
+     10
+    ],
+    "img": "2-NOV20-06.png",
+    "size": [
+     738,
+     975
+    ],
+    "ms_page": 12,
+    "ms_img": "2-NOV20-06-ms.png",
+    "ms_size": [
+     703,
+     1123
+    ]
+   },
+   {
+    "id": "2-NOV20-07",
+    "q": 7,
+    "marks": 6,
+    "essay": false,
+    "stem": "",
+    "section": "B – Commercial Manufacture",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 6,
+      "text": "Answer Explain how increased accuracy within production processes can reduce waste and improve efficiency."
+     }
+    ],
+    "page": 11,
+    "pages": [
+     11
+    ],
+    "img": "2-NOV20-07.png",
+    "size": [
+     738,
+     533
+    ],
+    "ms_page": 13,
+    "ms_img": "2-NOV20-07-ms.png",
+    "ms_size": [
+     703,
+     1033
+    ]
+   },
+   {
+    "id": "2-NOV20-08",
+    "q": 8,
+    "marks": 2,
+    "essay": false,
+    "stem": "",
+    "section": "B – Commercial Manufacture",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 2,
+      "text": "Turn over for the next question Give two reasons why X-ray testing would be a suitable post-production test for a welded bridge structure."
+     }
+    ],
+    "page": 12,
+    "pages": [
+     12
+    ],
+    "img": "2-NOV20-08.png",
+    "size": [
+     738,
+     232
+    ],
+    "ms_page": 14,
+    "ms_img": "2-NOV20-08-ms.png",
+    "ms_size": [
+     703,
+     436
+    ]
+   },
+   {
+    "id": "2-NOV20-09",
+    "q": 9,
+    "marks": 6,
+    "essay": false,
+    "stem": "",
+    "section": "B – Commercial Manufacture",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 6,
+      "text": "Reason 1 Reason 2 Explain how developments in manufacturing techniques affected the work of Bauhaus designers."
+     }
+    ],
+    "page": 12,
+    "pages": [
+     12
+    ],
+    "img": "2-NOV20-09.png",
+    "size": [
+     738,
+     570
+    ],
+    "ms_page": 15,
+    "ms_img": "2-NOV20-09-ms.png",
+    "ms_size": [
+     703,
+     1436
+    ]
+   },
+   {
+    "id": "2-NOV20-10",
+    "q": 10,
+    "marks": 4,
+    "essay": false,
+    "stem": "",
+    "section": "B – Commercial Manufacture",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 4,
+      "text": "Give four effective uses of project management systems that can benefit designers and manufacturers."
+     }
+    ],
+    "page": 13,
+    "pages": [
+     13
+    ],
+    "img": "2-NOV20-10.png",
+    "size": [
+     738,
+     539
+    ],
+    "ms_page": 17,
+    "ms_img": "2-NOV20-10-ms.png",
+    "ms_size": [
+     703,
+     417
+    ]
+   },
+   {
+    "id": "2-NOV20-11",
+    "q": 11,
+    "marks": 2,
+    "essay": false,
+    "stem": "",
+    "section": "B – Commercial Manufacture",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 2,
+      "text": "1 2 3 4 Define what is meant by an iterative design process."
+     }
+    ],
+    "page": 13,
+    "pages": [
+     13
+    ],
+    "img": "2-NOV20-11.png",
+    "size": [
+     738,
+     237
+    ],
+    "ms_page": 17,
+    "ms_img": "2-NOV20-11-ms.png",
+    "ms_size": [
+     703,
+     477
+    ]
+   },
+   {
+    "id": "2-NOV20-12",
+    "q": 12,
+    "marks": 6,
+    "essay": false,
+    "stem": "",
+    "section": "B – Commercial Manufacture",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 6,
+      "text": "Figure 10 shows drawing views of a zinc alloy component. Figure 10 B B Section B – B Describe the pre-production procedures a manufacturer would go through to prepare for die casting 100 000 copies of the component. In your answer you should refer to: design modifications  machinery preparation  how a manufacturer would use computer modelling for quality assurance (QA). "
+     }
+    ],
+    "page": 14,
+    "pages": [
+     14
+    ],
+    "img": "2-NOV20-12.png",
+    "size": [
+     738,
+     960
+    ],
+    "ms_page": 18,
+    "ms_img": "2-NOV20-12-ms.png",
+    "ms_size": [
+     703,
+     1293
+    ]
+   },
+   {
+    "id": "2-NOV20-13",
+    "q": 13,
+    "marks": 3,
+    "essay": false,
+    "stem": "",
+    "section": "B – Commercial Manufacture",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 3,
+      "text": "Figures 11 and 12 show a cantilever chair component formed from laminated veneers. Figure 11 Figure 12 All dimensions in mm Not drawn to scale 340.00 100 ° R90.00 330.00 R40.00 90 ° 290.00 90 ° R90.00 385.00 3D CAD representation 2D side view When forming the chair an allowance of 5% must be added to the length. Calculate the length of laminated veneer (represented by the red line) needed to form the chair in a single piece to the nearest mm. For this calculation you should ignore material thickness. The component is constructed from straight lines and circular arcs."
+     }
+    ],
+    "page": 15,
+    "pages": [
+     15
+    ],
+    "img": "2-NOV20-13.png",
+    "size": [
+     738,
+     994
+    ],
+    "ms_page": 20,
+    "ms_img": "2-NOV20-13-ms.png",
+    "ms_size": [
+     703,
+     1212
+    ]
+   },
+   {
+    "id": "2-NOV20-14",
+    "q": 14,
+    "marks": 12,
+    "essay": false,
+    "stem": "",
+    "section": "B – Commercial Manufacture",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 12,
+      "text": ". 1 Analyse and evaluate the success of two portable MP3 players using the data shown in the Product Life Cycle (PLC) graph in Figure 13 ."
+     }
+    ],
+    "page": 16,
+    "pages": [
+     16,
+     17
+    ],
+    "img": "2-NOV20-14.png",
+    "size": [
+     738,
+     1534
+    ],
+    "ms_page": 22,
+    "ms_img": "2-NOV20-14-ms.png",
+    "ms_size": [
+     703,
+     1904
+    ]
+   },
+   {
+    "id": "2-NOV20-15",
+    "q": 15,
+    "marks": 2,
+    "essay": false,
+    "stem": "",
+    "section": "B – Commercial Manufacture",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 2,
+      "text": "Figure 13 MP3 player B 50 40 Sales 30 (millions) 20 10 MP3 player A 0 2001 2002 2003 2004 2005 2006 2007 2008 2009 2010 2011 2012 2013 Year . Explain how a manufacturer of music players can prevent the decline in sales of 2 their product. Turn over for the next question Give two reasons why companies conform to International Standards Organisation (ISO) standards. 1 2"
+     }
+    ],
+    "page": 18,
+    "pages": [
+     18
+    ],
+    "img": "2-NOV20-15.png",
+    "size": [
+     738,
+     307
+    ],
+    "ms_page": 24,
+    "ms_img": "2-NOV20-15-ms.png",
+    "ms_size": [
+     703,
+     290
+    ]
+   }
+  ]
+ },
+ {
+  "paper": "2",
+  "series": "NOV21",
+  "label": "November 2021",
+  "qp": "AQA-7552-2-QP-NOV21.pdf",
+  "ms": "AQA-7552-2-MS-NOV21.pdf",
+  "er": null,
+  "total": 80,
+  "items": [
+   {
+    "id": "2-NOV21-01",
+    "q": 1,
+    "marks": 12,
+    "essay": false,
+    "stem": "",
+    "section": "A – Product Analysis",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 12,
+      "text": "Figures 1 and 2 show two step ladders. Figure 1 Figure 2 Wooden step ladder Aluminium step ladder Figure 1 Figure 2 Main manufacture Wood wastage techniques Aluminium extrusion process Joining methods Adhesive and screws Nuts and bolts Applied finish Clear varnish Self-finishing Compare and evaluate the two step ladders shown. In your answer you should refer to: design safety  ergonomic factors. "
+     }
+    ],
+    "page": 2,
+    "pages": [
+     2,
+     3
+    ],
+    "img": "2-NOV21-01.png",
+    "size": [
+     738,
+     1800
+    ],
+    "ms_page": 5,
+    "ms_img": "2-NOV21-01-ms.png",
+    "ms_size": [
+     703,
+     1573
+    ]
+   },
+   {
+    "id": "2-NOV21-02",
+    "q": 2,
+    "marks": 4,
+    "essay": false,
+    "stem": "",
+    "section": "A – Product Analysis",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 4,
+      "text": "Figure 3 shows a 2D view of a 2 metre step ladder. Figure 3 Not drawn to scale 15° 2000 300 The step ladder is angled at 15 degrees from the vertical wall and stands on a horizontal floor. The ladder has 5 steps with even spacing of 300 mm between each step. The first step is 300 mm from the bottom of the ladder. Calculate the vertical height of the 5th step from the floor to the nearest mm."
+     }
+    ],
+    "page": 4,
+    "pages": [
+     4,
+     5
+    ],
+    "img": "2-NOV21-02.png",
+    "size": [
+     738,
+     1513
+    ],
+    "ms_page": 7,
+    "ms_img": "2-NOV21-02-ms.png",
+    "ms_size": [
+     703,
+     773
+    ]
+   },
+   {
+    "id": "2-NOV21-03",
+    "q": 3,
+    "marks": 6,
+    "essay": false,
+    "stem": "",
+    "section": "A – Product Analysis",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 6,
+      "text": "Answer mm Describe the testing procedures required during product development to ensure a step ladder is safe for sale."
+     }
+    ],
+    "page": 5,
+    "pages": [
+     5
+    ],
+    "img": "2-NOV21-03.png",
+    "size": [
+     738,
+     495
+    ],
+    "ms_page": 8,
+    "ms_img": "2-NOV21-03-ms.png",
+    "ms_size": [
+     703,
+     869
+    ]
+   },
+   {
+    "id": "2-NOV21-04",
+    "q": 4,
+    "marks": 0,
+    "essay": false,
+    "stem": "",
+    "section": "A – Product Analysis",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 0,
+      "text": "Figure 4 shows a range of safety instructions used on a loft ladder. Figure 4 1 2 Use in accordance with the manufacturer’s instructions. Ensure installation is in Never use damaged accordance with the equipment. manufacturer’s instructions. 3 4 WARNING! ENSURE ALL LOCKS ARE ENGAGED PRIOR TO USE. Ensure both feet of ladder TOP STOPS MUST BE DOWN are firm and level. AGAINST LOFT GUIDES."
+     }
+    ],
+    "page": 6,
+    "pages": [
+     6
+    ],
+    "img": "2-NOV21-04.png",
+    "size": [
+     738,
+     354
+    ],
+    "ms_page": 9,
+    "ms_img": "2-NOV21-04-ms.png",
+    "ms_size": [
+     703,
+     1121
+    ]
+   },
+   {
+    "id": "2-NOV21-05",
+    "q": 5,
+    "marks": 8,
+    "essay": false,
+    "stem": "",
+    "section": "A – Product Analysis",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 8,
+      "text": "6 VERTICAL CLEARANCE HORIZONTAL CLEARANCE Check clearance at top and Keep a secure grip at all access to the loft. times. 7 8 Never have more than one person on a ladder at a time. Avoid electrical hazards. Analyse and evaluate how the images shown in Figure 4 effectively communicate the safety instructions to the user."
+     }
+    ],
+    "page": 6,
+    "pages": [
+     6,
+     7,
+     8
+    ],
+    "img": "2-NOV21-05.png",
+    "size": [
+     738,
+     1549
+    ],
+    "ms_page": 10,
+    "ms_img": "2-NOV21-05-ms.png",
+    "ms_size": [
+     703,
+     395
+    ]
+   },
+   {
+    "id": "2-NOV21-06",
+    "q": 6,
+    "marks": 2,
+    "essay": false,
+    "stem": "",
+    "section": "B – Commercial Manufacture",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 2,
+      "text": "State two specific forms of anthropometric data used in the development of a step ladder. 1 2 Turn over for Section B Answer all questions in this section. State the two types of nutrient associated with the circular economy."
+     }
+    ],
+    "page": 8,
+    "pages": [
+     8
+    ],
+    "img": "2-NOV21-06.png",
+    "size": [
+     738,
+     213
+    ],
+    "ms_page": 10,
+    "ms_img": "2-NOV21-06-ms.png",
+    "ms_size": [
+     703,
+     322
+    ]
+   },
+   {
+    "id": "2-NOV21-07",
+    "q": 7,
+    "marks": 6,
+    "essay": false,
+    "stem": "",
+    "section": "B – Commercial Manufacture",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 6,
+      "text": "1 2 Outline how a manufacturer could personalise a mass-produced product to an individual customer’s requirements."
+     }
+    ],
+    "page": 8,
+    "pages": [
+     8
+    ],
+    "img": "2-NOV21-07.png",
+    "size": [
+     738,
+     573
+    ],
+    "ms_page": 11,
+    "ms_img": "2-NOV21-07-ms.png",
+    "ms_size": [
+     703,
+     991
+    ]
+   },
+   {
+    "id": "2-NOV21-08",
+    "q": 8,
+    "marks": 6,
+    "essay": false,
+    "stem": "",
+    "section": "B – Commercial Manufacture",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 6,
+      "text": "Explain the benefits of using laser scanning for quality control in mass production."
+     }
+    ],
+    "page": 9,
+    "pages": [
+     9
+    ],
+    "img": "2-NOV21-08.png",
+    "size": [
+     738,
+     516
+    ],
+    "ms_page": 12,
+    "ms_img": "2-NOV21-08-ms.png",
+    "ms_size": [
+     703,
+     758
+    ]
+   },
+   {
+    "id": "2-NOV21-09",
+    "q": 9,
+    "marks": 12,
+    "essay": false,
+    "stem": "",
+    "section": "B – Commercial Manufacture",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 12,
+      "text": "Turn over for the next question Figure 5 shows some packaging for biscuits. Figure 5 Component Material Box Carton board Polymer wrapper Low density polyethylene (LDPE) film Biscuit tray Polyethylene terephthalate (PET) Analyse and evaluate the environmental impact of the three packaging components shown. In your answer you should refer to:  raw materials   product manufacture   disposal/end of life. "
+     }
+    ],
+    "page": 10,
+    "pages": [
+     10,
+     11
+    ],
+    "img": "2-NOV21-09.png",
+    "size": [
+     738,
+     1728
+    ],
+    "ms_page": 13,
+    "ms_img": "2-NOV21-09-ms.png",
+    "ms_size": [
+     703,
+     1387
+    ]
+   },
+   {
+    "id": "2-NOV21-10",
+    "q": 10,
+    "marks": 2,
+    "essay": false,
+    "stem": "",
+    "section": "B – Commercial Manufacture",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 2,
+      "text": "State two reasons why a barcode is used on packaging."
+     }
+    ],
+    "page": 11,
+    "pages": [
+     11
+    ],
+    "img": "2-NOV21-10.png",
+    "size": [
+     738,
+     214
+    ],
+    "ms_page": 14,
+    "ms_img": "2-NOV21-10-ms.png",
+    "ms_size": [
+     703,
+     467
+    ]
+   },
+   {
+    "id": "2-NOV21-11",
+    "q": 11,
+    "marks": 6,
+    "essay": false,
+    "stem": "",
+    "section": "B – Commercial Manufacture",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 6,
+      "text": "1 2 Figure 6 represents the coverage of different printing ink colours on some packaging. Figure 6 Black Cyan Yellow 60° 30° 135° 135° Magenta Table 1 shows the cost of different cartridges and the ink areas each cartridge can cover. Table 1 Surface coverage Colour Cartridge cost (£) per cartridge (m 2 ) Black 10.50 8 m 2 Cyan 16.00 12 m 2 Magenta 16.00 12 m 2 Yellow 16.00 12 m 2 The packaging has a surface area of 0.6 m 2 . 1 Show that five yellow cartridges will be needed for 1000 packages."
+     }
+    ],
+    "page": 12,
+    "pages": [
+     12,
+     13
+    ],
+    "img": "2-NOV21-11.png",
+    "size": [
+     738,
+     1855
+    ],
+    "ms_page": 15,
+    "ms_img": "2-NOV21-11-ms.png",
+    "ms_size": [
+     703,
+     2375
+    ]
+   },
+   {
+    "id": "2-NOV21-12",
+    "q": 12,
+    "marks": 4,
+    "essay": false,
+    "stem": "",
+    "section": "B – Commercial Manufacture",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 4,
+      "text": ". 2 Calculate the total cost of full cartridges needed for 1000 packages. Answer £ Turn over for the next question . 1 Define the purpose of the RoHS directive."
+     }
+    ],
+    "page": 14,
+    "pages": [
+     14
+    ],
+    "img": "2-NOV21-12.png",
+    "size": [
+     738,
+     480
+    ],
+    "ms_page": 18,
+    "ms_img": "2-NOV21-12-ms.png",
+    "ms_size": [
+     703,
+     598
+    ]
+   },
+   {
+    "id": "2-NOV21-13",
+    "q": 13,
+    "marks": 4,
+    "essay": false,
+    "stem": "",
+    "section": "B – Commercial Manufacture",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 4,
+      "text": ". 2 State two specific materials that are restricted under the RoHS directive. 1 2 Identify the following labels and state what they mean."
+     }
+    ],
+    "page": 15,
+    "pages": [
+     15
+    ],
+    "img": "2-NOV21-13.png",
+    "size": [
+     738,
+     578
+    ],
+    "ms_page": 19,
+    "ms_img": "2-NOV21-13-ms.png",
+    "ms_size": [
+     703,
+     630
+    ]
+   },
+   {
+    "id": "2-NOV21-14",
+    "q": 14,
+    "marks": 6,
+    "essay": false,
+    "stem": "",
+    "section": "B – Commercial Manufacture",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 6,
+      "text": "Figure 7 Figure 8 Figure 7 Figure 8 Turn over for the next question Outline the impact of the work of Charles and Ray Eames on furniture design. You should refer to specific examples in your answer."
+     }
+    ],
+    "page": 16,
+    "pages": [
+     16
+    ],
+    "img": "2-NOV21-14.png",
+    "size": [
+     738,
+     592
+    ],
+    "ms_page": 20,
+    "ms_img": "2-NOV21-14-ms.png",
+    "ms_size": [
+     703,
+     847
+    ]
+   },
+   {
+    "id": "2-NOV21-15",
+    "q": 15,
+    "marks": 2,
+    "essay": false,
+    "stem": "",
+    "section": "B – Commercial Manufacture",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 2,
+      "text": "Figure 9 shows steel beam supports for a wooden floor. Give two reasons why an I -beam cross-section is ideal for the main support. Figure 9 Steel I -beam cross-section 1 2"
+     }
+    ],
+    "page": 17,
+    "pages": [
+     17
+    ],
+    "img": "2-NOV21-15.png",
+    "size": [
+     738,
+     558
+    ],
+    "ms_page": 21,
+    "ms_img": "2-NOV21-15-ms.png",
+    "ms_size": [
+     703,
+     415
+    ]
+   }
+  ]
+ },
+ {
+  "paper": "2",
+  "series": "JUN22",
+  "label": "June 2022",
+  "qp": "AQA-7552-2-QP-JUN22.pdf",
+  "ms": "AQA-7552-2-MS-JUN22.pdf",
+  "er": "AQA-7552-2-ER-JUN22.pdf",
+  "total": 80,
+  "items": [
+   {
+    "id": "2-JUN22-01",
+    "q": 1,
+    "marks": 12,
+    "essay": false,
+    "stem": "",
+    "section": "A – Product Analysis",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 12,
+      "text": "Figures 1 and 2 show two screwdrivers. Figure 1 Figure 2 Jeweller’s screwdriver General purpose screwdriver Figure 1 Figure 2 Handle material(s) Aluminium Thermoplastic and elastomer Handle formed by Casting Injection moulding Screwdriver tip Fixed tip Interchangeable magnetic attachment Compare the two screwdrivers shown. In your answer you should refer to: ergonomics  material suitability  product function. "
+     }
+    ],
+    "page": 2,
+    "pages": [
+     2,
+     3
+    ],
+    "img": "2-JUN22-01.png",
+    "size": [
+     738,
+     1710
+    ],
+    "ms_page": 5,
+    "ms_img": "2-JUN22-01-ms.png",
+    "ms_size": [
+     703,
+     1675
+    ]
+   },
+   {
+    "id": "2-JUN22-02",
+    "q": 2,
+    "marks": 4,
+    "essay": false,
+    "stem": "",
+    "section": "A – Product Analysis",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 4,
+      "text": "Explain how different prototyping methods may be used in the development of a screwdriver handle."
+     }
+    ],
+    "page": 4,
+    "pages": [
+     4
+    ],
+    "img": "2-JUN22-02.png",
+    "size": [
+     738,
+     381
+    ],
+    "ms_page": 7,
+    "ms_img": "2-JUN22-02-ms.png",
+    "ms_size": [
+     703,
+     707
+    ]
+   },
+   {
+    "id": "2-JUN22-03",
+    "q": 3,
+    "marks": 4,
+    "essay": false,
+    "stem": "",
+    "section": "A – Product Analysis",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 4,
+      "text": "A screwdriver handle has a volume of 55 000 mm 3 The handle is formed from two materials: Material Density Percentage of handle A 1.4 g/cm 3 85% B 1.1 g/cm 3 15% Calculate the mass of the handle in grams."
+     }
+    ],
+    "page": 4,
+    "pages": [
+     4
+    ],
+    "img": "2-JUN22-03.png",
+    "size": [
+     738,
+     580
+    ],
+    "ms_page": 8,
+    "ms_img": "2-JUN22-03-ms.png",
+    "ms_size": [
+     703,
+     2584
+    ]
+   },
+   {
+    "id": "2-JUN22-04",
+    "q": 4,
+    "marks": 6,
+    "essay": false,
+    "stem": "",
+    "section": "A – Product Analysis",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 6,
+      "text": "Explain how the Art Deco design style was influenced by: historical design styles  socio-economic factors. "
+     }
+    ],
+    "page": 5,
+    "pages": [
+     5
+    ],
+    "img": "2-JUN22-04.png",
+    "size": [
+     738,
+     578
+    ],
+    "ms_page": 11,
+    "ms_img": "2-JUN22-04-ms.png",
+    "ms_size": [
+     703,
+     983
+    ]
+   },
+   {
+    "id": "2-JUN22-05",
+    "q": 5,
+    "marks": 4,
+    "essay": false,
+    "stem": "",
+    "section": "A – Product Analysis",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 4,
+      "text": "Turn over for the next question Outline the concept of eco-labelling and the impact on customer buying preferences."
+     }
+    ],
+    "page": 6,
+    "pages": [
+     6,
+     7,
+     8
+    ],
+    "img": "2-JUN22-05.png",
+    "size": [
+     738,
+     1627
+    ],
+    "ms_page": 12,
+    "ms_img": "2-JUN22-05-ms.png",
+    "ms_size": [
+     703,
+     822
+    ]
+   },
+   {
+    "id": "2-JUN22-06",
+    "q": 6,
+    "marks": 4,
+    "essay": false,
+    "stem": "",
+    "section": "B – Commercial Manufacture",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 4,
+      "text": "Turn over for Section B DO NOT WRITE ON THIS PAGE ANSWER IN THE SPACES PROVIDED Answer all questions in this section. Table 1 shows sales of new vehicles from 2016–2019 Plot the data shown in the table to compare % sales of each fuel type from 2016–2019"
+     }
+    ],
+    "page": 8,
+    "pages": [
+     8
+    ],
+    "img": "2-JUN22-06.png",
+    "size": [
+     738,
+     896
+    ],
+    "ms_page": 13,
+    "ms_img": "2-JUN22-06-ms.png",
+    "ms_size": [
+     703,
+     2925
+    ]
+   },
+   {
+    "id": "2-JUN22-07",
+    "q": 7,
+    "marks": 6,
+    "essay": false,
+    "stem": "",
+    "section": "B – Commercial Manufacture",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 6,
+      "text": "Table 1 Year Petrol Diesel Electric Vehicles (all types) Total Sales 2016 1 319 423 1 292 496 80 781 2 692 700 2017 1 371 924 1 067 052 101 624 2 540 600 2018 1 491 273 733 801 142 026 2 367 100 2019 1 502 215 623 997 184 888 2 311 100 100 90 80 70 60 50 40 30 20 10 0 Discuss the issues associated with the development of electric vehicles."
+     }
+    ],
+    "page": 9,
+    "pages": [
+     9
+    ],
+    "img": "2-JUN22-07.png",
+    "size": [
+     738,
+     513
+    ],
+    "ms_page": 16,
+    "ms_img": "2-JUN22-07-ms.png",
+    "ms_size": [
+     703,
+     986
+    ]
+   },
+   {
+    "id": "2-JUN22-08",
+    "q": 8,
+    "marks": 4,
+    "essay": false,
+    "stem": "",
+    "section": "B – Commercial Manufacture",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 4,
+      "text": "Turn over for the next question Fully dimension the drawing shown in Figure 3 to minimise dimensional inaccuracies. Use the 5 mm grid and the datum labelled in red for your task."
+     }
+    ],
+    "page": 10,
+    "pages": [
+     10
+    ],
+    "img": "2-JUN22-08.png",
+    "size": [
+     738,
+     512
+    ],
+    "ms_page": 17,
+    "ms_img": "2-JUN22-08-ms.png",
+    "ms_size": [
+     703,
+     885
+    ]
+   },
+   {
+    "id": "2-JUN22-09",
+    "q": 9,
+    "marks": 6,
+    "essay": false,
+    "stem": "",
+    "section": "B – Commercial Manufacture",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 6,
+      "text": "Figure 3 Datum Outline the ways a design team can reduce the time from idea conception to product release."
+     }
+    ],
+    "page": 11,
+    "pages": [
+     11
+    ],
+    "img": "2-JUN22-09.png",
+    "size": [
+     738,
+     533
+    ],
+    "ms_page": 18,
+    "ms_img": "2-JUN22-09-ms.png",
+    "ms_size": [
+     703,
+     989
+    ]
+   },
+   {
+    "id": "2-JUN22-10",
+    "q": 10,
+    "marks": 4,
+    "essay": false,
+    "stem": "",
+    "section": "B – Commercial Manufacture",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 4,
+      "text": "State four of Dieter Rams’ principles of good design."
+     }
+    ],
+    "page": 11,
+    "pages": [
+     11
+    ],
+    "img": "2-JUN22-10.png",
+    "size": [
+     738,
+     394
+    ],
+    "ms_page": 19,
+    "ms_img": "2-JUN22-10-ms.png",
+    "ms_size": [
+     703,
+     360
+    ]
+   },
+   {
+    "id": "2-JUN22-11",
+    "q": 11,
+    "marks": 4,
+    "essay": false,
+    "stem": "",
+    "section": "B – Commercial Manufacture",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 4,
+      "text": "1 2 3 4 Explain why utility furniture was introduced after the Second World War."
+     }
+    ],
+    "page": 12,
+    "pages": [
+     12
+    ],
+    "img": "2-JUN22-11.png",
+    "size": [
+     738,
+     361
+    ],
+    "ms_page": 19,
+    "ms_img": "2-JUN22-11-ms.png",
+    "ms_size": [
+     703,
+     630
+    ]
+   },
+   {
+    "id": "2-JUN22-12",
+    "q": 12,
+    "marks": 2,
+    "essay": false,
+    "stem": "",
+    "section": "B – Commercial Manufacture",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 2,
+      "text": "State two stages found on a product life cycle graph."
+     }
+    ],
+    "page": 12,
+    "pages": [
+     12
+    ],
+    "img": "2-JUN22-12.png",
+    "size": [
+     738,
+     247
+    ],
+    "ms_page": 20,
+    "ms_img": "2-JUN22-12-ms.png",
+    "ms_size": [
+     703,
+     320
+    ]
+   },
+   {
+    "id": "2-JUN22-13",
+    "q": 13,
+    "marks": 2,
+    "essay": false,
+    "stem": "",
+    "section": "B – Commercial Manufacture",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 2,
+      "text": "1 2 Figures 4 and 5 show two different drawing types. State the drawing type used in each figure."
+     }
+    ],
+    "page": 13,
+    "pages": [
+     13
+    ],
+    "img": "2-JUN22-13.png",
+    "size": [
+     738,
+     640
+    ],
+    "ms_page": 20,
+    "ms_img": "2-JUN22-13-ms.png",
+    "ms_size": [
+     703,
+     223
+    ]
+   },
+   {
+    "id": "2-JUN22-14",
+    "q": 14,
+    "marks": 2,
+    "essay": false,
+    "stem": "",
+    "section": "B – Commercial Manufacture",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 2,
+      "text": "Figure 4 Figure 5 Plan view Front view Side view Figure 4 Figure 5 Name two primary research methods."
+     }
+    ],
+    "page": 13,
+    "pages": [
+     13
+    ],
+    "img": "2-JUN22-14.png",
+    "size": [
+     738,
+     240
+    ],
+    "ms_page": 20,
+    "ms_img": "2-JUN22-14-ms.png",
+    "ms_size": [
+     703,
+     456
+    ]
+   },
+   {
+    "id": "2-JUN22-15",
+    "q": 15,
+    "marks": 6,
+    "essay": false,
+    "stem": "",
+    "section": "B – Commercial Manufacture",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 6,
+      "text": "1 2 Figures 6 and 7 show two mobility aids used to increase stability when standing and walking. Figure 6 Figure 7 Figure 6 Figure 7 Frame material Aluminium tube Aluminium casting Braking None Cable brakes with lever Height adjustment Telescopic tube and press button None Compare the suitability of the mobility aids for use around the home and garden."
+     }
+    ],
+    "page": 14,
+    "pages": [
+     14
+    ],
+    "img": "2-JUN22-15.png",
+    "size": [
+     738,
+     1006
+    ],
+    "ms_page": 21,
+    "ms_img": "2-JUN22-15-ms.png",
+    "ms_size": [
+     703,
+     1388
+    ]
+   },
+   {
+    "id": "2-JUN22-16",
+    "q": 16,
+    "marks": 6,
+    "essay": false,
+    "stem": "",
+    "section": "B – Commercial Manufacture",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 6,
+      "text": "Figure 8 shows a water pump used in an isolated village. Figure 8 Feature Description Power Hand-operated mechanical pump Fabrication Standardised nuts and bolts Material Low-carbon steel sheet Design Open-sourced Finish Galvanising Analyse and evaluate the suitability of the water pump design for this isolated village."
+     }
+    ],
+    "page": 15,
+    "pages": [
+     15,
+     16
+    ],
+    "img": "2-JUN22-16.png",
+    "size": [
+     738,
+     1193
+    ],
+    "ms_page": 23,
+    "ms_img": "2-JUN22-16-ms.png",
+    "ms_size": [
+     703,
+     1110
+    ]
+   },
+   {
+    "id": "2-JUN22-17",
+    "q": 17,
+    "marks": 4,
+    "essay": false,
+    "stem": "",
+    "section": "B – Commercial Manufacture",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 4,
+      "text": "Explain the impact of a product recall on a manufacturer of electrical goods."
+     }
+    ],
+    "page": 16,
+    "pages": [
+     16
+    ],
+    "img": "2-JUN22-17.png",
+    "size": [
+     738,
+     361
+    ],
+    "ms_page": 24,
+    "ms_img": "2-JUN22-17-ms.png",
+    "ms_size": [
+     703,
+     616
+    ]
+   }
+  ]
+ },
+ {
+  "paper": "2",
+  "series": "JUN23",
+  "label": "June 2023",
+  "qp": "AQA-7552-2-QP-JUN23.pdf",
+  "ms": "AQA-7552-2-MS-JUN23.pdf",
+  "er": "AQA-7552-2-ER-JUN23.pdf",
+  "total": 80,
+  "items": [
+   {
+    "id": "2-JUN23-01",
+    "q": 1,
+    "marks": 6,
+    "essay": false,
+    "stem": "",
+    "section": "A – Product Analysis",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 6,
+      "text": "Figures 1 and 2 show two wheelbarrows. Figure 1 Figure 2 Figure 1 Figure 2 Rotationally moulded hollow Low carbon steel hub with Wheel spherical HDPE tyre rubber tyre Press formed powder coated Bucket Injection moulded HDPE low carbon steel Frame Powder coated low carbon steel Powder coated low carbon steel Compare the suitability of the two wheelbarrows shown for use on a building site."
+     }
+    ],
+    "page": 2,
+    "pages": [
+     2
+    ],
+    "img": "2-JUN23-01.png",
+    "size": [
+     738,
+     882
+    ],
+    "ms_page": 5,
+    "ms_img": "2-JUN23-01-ms.png",
+    "ms_size": [
+     703,
+     1298
+    ]
+   },
+   {
+    "id": "2-JUN23-02",
+    "q": 2,
+    "marks": 4,
+    "essay": false,
+    "stem": "",
+    "section": "A – Product Analysis",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 4,
+      "text": "Figure 3 shows a ramp for a wheelbarrow. Figure 3 A 225 x B All dimensions in mm The maximum angle ( x ) that a wheelbarrow can be safely pushed up is 20 degrees. Calculate the length, AB , required to allow the wheelbarrow to be safely pushed up the ramp. Give your answer to the nearest mm. Show your working."
+     }
+    ],
+    "page": 3,
+    "pages": [
+     3
+    ],
+    "img": "2-JUN23-02.png",
+    "size": [
+     738,
+     795
+    ],
+    "ms_page": 7,
+    "ms_img": "2-JUN23-02-ms.png",
+    "ms_size": [
+     703,
+     1279
+    ]
+   },
+   {
+    "id": "2-JUN23-03",
+    "q": 3,
+    "marks": 4,
+    "essay": false,
+    "stem": "",
+    "section": "A – Product Analysis",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 4,
+      "text": "Answer mm Table 1 shows the main stages involved in manufacturing a wheelbarrow. The stages are listed in alphabetical order. Table 1 Time required Stage Description (hours) A Attach wheel assembly 1 B Attach wheel support brackets to frame 1 C Bend tubular steel frame 2 D Cut stock steel tube to length for tubular steel frame 1 E Drill bucket using template 1 F Drill securing holes in tubular steel frame 1 G Form bucket from steel sheet 2 H Produce bucket former 3 I Send bucket for galvanising 6 J Send frame for powder coating 15 Using the information from Table 1 , complete the Critical Path Network (CPN) diagram in Figure 4 to show the correct order for completing the manufacture in the most time-efficient manner. Figure 4 0 1 D"
+     }
+    ],
+    "page": 4,
+    "pages": [
+     4
+    ],
+    "img": "2-JUN23-03.png",
+    "size": [
+     738,
+     1010
+    ],
+    "ms_page": 9,
+    "ms_img": "2-JUN23-03-ms.png",
+    "ms_size": [
+     703,
+     980
+    ]
+   },
+   {
+    "id": "2-JUN23-04",
+    "q": 4,
+    "marks": 4,
+    "essay": false,
+    "stem": "",
+    "section": "A – Product Analysis",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 4,
+      "text": "Figure 5 shows a powder coated low carbon steel frame for a wheelbarrow. Figure 5 Explain how jigs and templates may have been used to accurately produce multiple copies of the frame shown in Figure 5 ."
+     }
+    ],
+    "page": 5,
+    "pages": [
+     5
+    ],
+    "img": "2-JUN23-04.png",
+    "size": [
+     738,
+     765
+    ],
+    "ms_page": 10,
+    "ms_img": "2-JUN23-04-ms.png",
+    "ms_size": [
+     703,
+     690
+    ]
+   },
+   {
+    "id": "2-JUN23-05",
+    "q": 5,
+    "marks": 6,
+    "essay": false,
+    "stem": "",
+    "section": "A – Product Analysis",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 6,
+      "text": "Turn over for the next question Figure 6 shows a CAD model of a component for a piece of flat pack furniture. The component could be produced on a CNC router or by using wood machine wasting processes. Figure 6 Feature A : Rebate Feature B : Blind hole Feature C : Counterbored hole Compare and evaluate both manufacturing methods for the three features labelled."
+     }
+    ],
+    "page": 6,
+    "pages": [
+     6,
+     7
+    ],
+    "img": "2-JUN23-05.png",
+    "size": [
+     738,
+     1449
+    ],
+    "ms_page": 11,
+    "ms_img": "2-JUN23-05-ms.png",
+    "ms_size": [
+     703,
+     1533
+    ]
+   },
+   {
+    "id": "2-JUN23-06",
+    "q": 6,
+    "marks": 6,
+    "essay": false,
+    "stem": "",
+    "section": "A – Product Analysis",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 6,
+      "text": "Feature A Feature B Feature C Turn over for the next question Figures 7 and 8 show two welding masks. Figure 7 Hand held mask Figure 8 Head mounted mask Figure 7 Figure 8 Mounted over head with Method of use Held to face with hand adjustable strap Screen Translucent green polymer Light-reactive SMART material Compare the suitability of both masks for use when welding."
+     }
+    ],
+    "page": 8,
+    "pages": [
+     8,
+     9,
+     10
+    ],
+    "img": "2-JUN23-06.png",
+    "size": [
+     738,
+     1816
+    ],
+    "ms_page": 13,
+    "ms_img": "2-JUN23-06-ms.png",
+    "ms_size": [
+     703,
+     1197
+    ]
+   },
+   {
+    "id": "2-JUN23-07",
+    "q": 7,
+    "marks": 4,
+    "essay": false,
+    "stem": "",
+    "section": "B – Commercial Manufacture",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 4,
+      "text": "Turn over for Section B Answer all questions in this section. Outline how designers make use of market research strategies when developing design concepts."
+     }
+    ],
+    "page": 10,
+    "pages": [
+     10
+    ],
+    "img": "2-JUN23-07.png",
+    "size": [
+     738,
+     380
+    ],
+    "ms_page": 15,
+    "ms_img": "2-JUN23-07-ms.png",
+    "ms_size": [
+     703,
+     774
+    ]
+   },
+   {
+    "id": "2-JUN23-08",
+    "q": 8,
+    "marks": 4,
+    "essay": false,
+    "stem": "",
+    "section": "B – Commercial Manufacture",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 4,
+      "text": "State four safety precautions to be taken by the user when turning a wooden bowl on a wood lathe."
+     }
+    ],
+    "page": 10,
+    "pages": [
+     10
+    ],
+    "img": "2-JUN23-08.png",
+    "size": [
+     738,
+     423
+    ],
+    "ms_page": 16,
+    "ms_img": "2-JUN23-08-ms.png",
+    "ms_size": [
+     703,
+     647
+    ]
+   },
+   {
+    "id": "2-JUN23-09",
+    "q": 9,
+    "marks": 6,
+    "essay": false,
+    "stem": "",
+    "section": "B – Commercial Manufacture",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 6,
+      "text": "1 2 3 4 A turned metal component is to be manufactured on a manual lathe. Outline the information required to ensure it is accurately produced."
+     }
+    ],
+    "page": 11,
+    "pages": [
+     11
+    ],
+    "img": "2-JUN23-09.png",
+    "size": [
+     738,
+     552
+    ],
+    "ms_page": 17,
+    "ms_img": "2-JUN23-09-ms.png",
+    "ms_size": [
+     703,
+     958
+    ]
+   },
+   {
+    "id": "2-JUN23-10",
+    "q": 10,
+    "marks": 3,
+    "essay": false,
+    "stem": "",
+    "section": "B – Commercial Manufacture",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 3,
+      "text": "A bracelet is made from resin where powder, liquid and pigment are mixed in the ratio of 2.5 : 4 : 1 The bracelet uses 28 grams less powder than liquid. Calculate the total mass of the bracelet in grams. Show your working."
+     }
+    ],
+    "page": 11,
+    "pages": [
+     11
+    ],
+    "img": "2-JUN23-10.png",
+    "size": [
+     738,
+     423
+    ],
+    "ms_page": 18,
+    "ms_img": "2-JUN23-10-ms.png",
+    "ms_size": [
+     703,
+     1007
+    ]
+   },
+   {
+    "id": "2-JUN23-11",
+    "q": 11,
+    "marks": 12,
+    "essay": false,
+    "stem": "",
+    "section": "B – Commercial Manufacture",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 12,
+      "text": "Figures 9 , 10 and 11 show three coffee cups. Figure 9 Figure 10 Figure 11 Figure 9 Figure 10 Figure 11 Disposable coffee Reusable Reusable cup thermoplastic cup stainless steel cup Cup material Laminated card Polypropylene (PP) Stainless steel Cup production Die cutting and Polymer forming Metal forming method fabrication techniques techniques Transparent High Impact Lid material Silicone thermoplastic with Polystyrene (HIPS) rubber seal Lid production Vacuum forming Injection moulding Injection moulding method Insulation Corrugated Silicone No sleeve sleeve material cardboard Analyse and evaluate the environmental impact of all three cups. In your answer you should refer to: raw materials  product manufacture  disposal. "
+     }
+    ],
+    "page": 12,
+    "pages": [
+     12,
+     13
+    ],
+    "img": "2-JUN23-11.png",
+    "size": [
+     738,
+     1920
+    ],
+    "ms_page": 19,
+    "ms_img": "2-JUN23-11-ms.png",
+    "ms_size": [
+     703,
+     1912
+    ]
+   },
+   {
+    "id": "2-JUN23-12",
+    "q": 12,
+    "marks": 3,
+    "essay": false,
+    "stem": "",
+    "section": "B – Commercial Manufacture",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 3,
+      "text": "Describe three key characteristics of an effective design specification."
+     }
+    ],
+    "page": 14,
+    "pages": [
+     14
+    ],
+    "img": "2-JUN23-12.png",
+    "size": [
+     738,
+     325
+    ],
+    "ms_page": 21,
+    "ms_img": "2-JUN23-12-ms.png",
+    "ms_size": [
+     703,
+     563
+    ]
+   },
+   {
+    "id": "2-JUN23-13",
+    "q": 13,
+    "marks": 4,
+    "essay": false,
+    "stem": "",
+    "section": "B – Commercial Manufacture",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 4,
+      "text": "1 2 3 Turn over for the next question DO NOT WRITE ON THIS PAGE ANSWER IN THE SPACES PROVIDED . Figure 12 shows a packaging net. 1 Figure 12 A D B C The digital printing process means areas A , B , C and D can have a range of different designs applied independently. Area A : Five different designs Area B : Seven different designs Area C : Five different designs Area D : Two different designs Calculate the number of different design combinations possible. Show your working."
+     }
+    ],
+    "page": 16,
+    "pages": [
+     16,
+     17
+    ],
+    "img": "2-JUN23-13.png",
+    "size": [
+     738,
+     1490
+    ],
+    "ms_page": 22,
+    "ms_img": "2-JUN23-13-ms.png",
+    "ms_size": [
+     703,
+     1650
+    ]
+   },
+   {
+    "id": "2-JUN23-14",
+    "q": 14,
+    "marks": 2,
+    "essay": false,
+    "stem": "",
+    "section": "B – Commercial Manufacture",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 2,
+      "text": "Answer . A customer is collecting copies of each different package design and needs three 2 more to complete the set. Assume the design of Area B is known. Calculate the probability that the package they receive will be one of the specific design combinations they require. Show your working. Answer Name two specific measuring devices that can be used to ensure components conform to acceptable tolerances."
+     }
+    ],
+    "page": 17,
+    "pages": [
+     17
+    ],
+    "img": "2-JUN23-14.png",
+    "size": [
+     738,
+     231
+    ],
+    "ms_page": 24,
+    "ms_img": "2-JUN23-14-ms.png",
+    "ms_size": [
+     703,
+     480
+    ]
+   },
+   {
+    "id": "2-JUN23-15",
+    "q": 15,
+    "marks": 6,
+    "essay": false,
+    "stem": "",
+    "section": "B – Commercial Manufacture",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 6,
+      "text": "1 2 Turn over for the next question Figure 13 shows a carbonated drinks bottle. Figure 13 Identify and explain three specific dimensional quality control checks needed to ensure the carbonated drinks bottle can be filled and sealed correctly."
+     }
+    ],
+    "page": 18,
+    "pages": [
+     18
+    ],
+    "img": "2-JUN23-15.png",
+    "size": [
+     738,
+     1016
+    ],
+    "ms_page": 25,
+    "ms_img": "2-JUN23-15-ms.png",
+    "ms_size": [
+     703,
+     746
+    ]
+   },
+   {
+    "id": "2-JUN23-16",
+    "q": 16,
+    "marks": 3,
+    "essay": false,
+    "stem": "",
+    "section": "B – Commercial Manufacture",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 3,
+      "text": "1 2 3 . Define the terms ‘ergonomics’ and ‘anthropometrics’. 1"
+     }
+    ],
+    "page": 19,
+    "pages": [
+     19
+    ],
+    "img": "2-JUN23-16.png",
+    "size": [
+     738,
+     362
+    ],
+    "ms_page": 26,
+    "ms_img": "2-JUN23-16-ms.png",
+    "ms_size": [
+     703,
+     604
+    ]
+   },
+   {
+    "id": "2-JUN23-17",
+    "q": 17,
+    "marks": 3,
+    "essay": false,
+    "stem": "",
+    "section": "B – Commercial Manufacture",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 3,
+      "text": ". State one way that a product with good ergonomics can benefit the product user. 2 Turn over for the next question Figures 14 and 15 show two products designed by Dieter Rams. Figure 14 Figure 15 Describe how the products shown in Figures 14 and 15 conform to the principles of modernist design."
+     }
+    ],
+    "page": 20,
+    "pages": [
+     20
+    ],
+    "img": "2-JUN23-17.png",
+    "size": [
+     738,
+     666
+    ],
+    "ms_page": 27,
+    "ms_img": "2-JUN23-17-ms.png",
+    "ms_size": [
+     703,
+     599
+    ]
+   }
+  ]
+ },
+ {
+  "paper": "2",
+  "series": "JUN24",
+  "label": "June 2024",
+  "qp": "AQA-7552-2-QP-JUN24.pdf",
+  "ms": "AQA-7552-2-MS-JUN24.pdf",
+  "er": "AQA-7552-2-ER-JUN24.pdf",
+  "total": 80,
+  "items": [
+   {
+    "id": "2-JUN24-01",
+    "q": 1,
+    "marks": 12,
+    "essay": false,
+    "stem": "",
+    "section": "A – Product Analysis",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 12,
+      "text": "Figures 1 and 2 show two chairs. Figure 1 Figure 2 Figure 1 Figure 2 Polypropylene, powder-coated Materials Beech low carbon steel, beech Joining Allen key bolts and locking nuts Traditional wood joints methods Self-finishing thermoplastics, Applied powder-coated steel and clear Acrylic paint finish varnished timber Analyse and evaluate the suitability of each of the two chairs shown for large-scale production."
+     }
+    ],
+    "page": 2,
+    "pages": [
+     2,
+     3
+    ],
+    "img": "2-JUN24-01.png",
+    "size": [
+     738,
+     1696
+    ],
+    "ms_page": 5,
+    "ms_img": "2-JUN24-01-ms.png",
+    "ms_size": [
+     703,
+     1490
+    ]
+   },
+   {
+    "id": "2-JUN24-02",
+    "q": 2,
+    "marks": 6,
+    "essay": false,
+    "stem": "",
+    "section": "A – Product Analysis",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 6,
+      "text": "Turn over for the next question Explain how reliance on global supply chains can affect the development of a product. In your answer you should refer to: materials  energy  product cost. "
+     }
+    ],
+    "page": 4,
+    "pages": [
+     4
+    ],
+    "img": "2-JUN24-02.png",
+    "size": [
+     738,
+     694
+    ],
+    "ms_page": 7,
+    "ms_img": "2-JUN24-02-ms.png",
+    "ms_size": [
+     703,
+     1398
+    ]
+   },
+   {
+    "id": "2-JUN24-03",
+    "q": 3,
+    "marks": 6,
+    "essay": false,
+    "stem": "",
+    "section": "A – Product Analysis",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 6,
+      "text": "Outline the key features required in an instruction booklet for self-assembly furniture."
+     }
+    ],
+    "page": 5,
+    "pages": [
+     5
+    ],
+    "img": "2-JUN24-03.png",
+    "size": [
+     738,
+     513
+    ],
+    "ms_page": 9,
+    "ms_img": "2-JUN24-03-ms.png",
+    "ms_size": [
+     703,
+     928
+    ]
+   },
+   {
+    "id": "2-JUN24-04",
+    "q": 4,
+    "marks": 3,
+    "essay": false,
+    "stem": "",
+    "section": "A – Product Analysis",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 3,
+      "text": "Turn over for the next question A shipping container measures 12 m  2.5 m  2.5 m and costs £3000 to transport from manufacturer to retail store. A flat-packed chair is packaged in a single box measuring 600 mm  600 mm  600 mm A full container of flat-packed chairs is shipped. Calculate in pounds and pence the shipping cost of a single, flat-packed chair. Show your working."
+     }
+    ],
+    "page": 6,
+    "pages": [
+     6
+    ],
+    "img": "2-JUN24-04.png",
+    "size": [
+     738,
+     713
+    ],
+    "ms_page": 10,
+    "ms_img": "2-JUN24-04-ms.png",
+    "ms_size": [
+     703,
+     910
+    ]
+   },
+   {
+    "id": "2-JUN24-05",
+    "q": 5,
+    "marks": 3,
+    "essay": false,
+    "stem": "",
+    "section": "A – Product Analysis",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 3,
+      "text": "Answer £ State three ways manufacturers can reduce the environmental impact of the packaging they use."
+     }
+    ],
+    "page": 7,
+    "pages": [
+     7,
+     8
+    ],
+    "img": "2-JUN24-05.png",
+    "size": [
+     738,
+     406
+    ],
+    "ms_page": 11,
+    "ms_img": "2-JUN24-05-ms.png",
+    "ms_size": [
+     703,
+     479
+    ]
+   },
+   {
+    "id": "2-JUN24-06",
+    "q": 6,
+    "marks": 12,
+    "essay": false,
+    "stem": "",
+    "section": "B – Commercial Manufacture",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 12,
+      "text": "1 2 3 Turn over for Section B Answer all questions in this section. Figure 3 shows an initial Styrofoam prototype model of a hairdryer. Figure 3 Analyse and evaluate the suitability of different prototyping methods for further development of the hairdryer prototype model shown in Figure 3 for production. In your answer you should refer to: modelling materials  virtual prototyping  physical prototyping. "
+     }
+    ],
+    "page": 8,
+    "pages": [
+     8,
+     9
+    ],
+    "img": "2-JUN24-06.png",
+    "size": [
+     738,
+     1501
+    ],
+    "ms_page": 12,
+    "ms_img": "2-JUN24-06-ms.png",
+    "ms_size": [
+     703,
+     1641
+    ]
+   },
+   {
+    "id": "2-JUN24-07",
+    "q": 7,
+    "marks": 6,
+    "essay": false,
+    "stem": "",
+    "section": "B – Commercial Manufacture",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 6,
+      "text": "Turn over for the next question Describe how a 3D component would be designed and produced using the 3D printing process shown in Figure 4 ."
+     }
+    ],
+    "page": 10,
+    "pages": [
+     10
+    ],
+    "img": "2-JUN24-07.png",
+    "size": [
+     738,
+     912
+    ],
+    "ms_page": 14,
+    "ms_img": "2-JUN24-07-ms.png",
+    "ms_size": [
+     703,
+     806
+    ]
+   },
+   {
+    "id": "2-JUN24-08",
+    "q": 8,
+    "marks": 3,
+    "essay": false,
+    "stem": "",
+    "section": "B – Commercial Manufacture",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 3,
+      "text": "Figure 4 Describe the term ‘acceptable tolerance’."
+     }
+    ],
+    "page": 11,
+    "pages": [
+     11
+    ],
+    "img": "2-JUN24-08.png",
+    "size": [
+     738,
+     285
+    ],
+    "ms_page": 15,
+    "ms_img": "2-JUN24-08-ms.png",
+    "ms_size": [
+     703,
+     622
+    ]
+   },
+   {
+    "id": "2-JUN24-09",
+    "q": 9,
+    "marks": 2,
+    "essay": false,
+    "stem": "",
+    "section": "B – Commercial Manufacture",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 2,
+      "text": "Describe a quality control check that may be performed on a production line to ensure all products conform to acceptable tolerances."
+     }
+    ],
+    "page": 11,
+    "pages": [
+     11
+    ],
+    "img": "2-JUN24-09.png",
+    "size": [
+     738,
+     229
+    ],
+    "ms_page": 16,
+    "ms_img": "2-JUN24-09-ms.png",
+    "ms_size": [
+     703,
+     490
+    ]
+   },
+   {
+    "id": "2-JUN24-10",
+    "q": 10,
+    "marks": 6,
+    "essay": false,
+    "stem": "",
+    "section": "B – Commercial Manufacture",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 6,
+      "text": "Turn over for the next question Describe how a designer could apply a user-centred design approach when developing a toaster for a family home."
+     }
+    ],
+    "page": 12,
+    "pages": [
+     12
+    ],
+    "img": "2-JUN24-10.png",
+    "size": [
+     738,
+     570
+    ],
+    "ms_page": 17,
+    "ms_img": "2-JUN24-10-ms.png",
+    "ms_size": [
+     703,
+     993
+    ]
+   },
+   {
+    "id": "2-JUN24-11",
+    "q": 11,
+    "marks": 6,
+    "essay": false,
+    "stem": "",
+    "section": "B – Commercial Manufacture",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 6,
+      "text": "Consumers increasingly want to repair electronic products rather than replace them. Discuss what designers and manufacturers are doing to enable consumers to repair their electronic products."
+     }
+    ],
+    "page": 13,
+    "pages": [
+     13
+    ],
+    "img": "2-JUN24-11.png",
+    "size": [
+     738,
+     572
+    ],
+    "ms_page": 18,
+    "ms_img": "2-JUN24-11-ms.png",
+    "ms_size": [
+     703,
+     921
+    ]
+   },
+   {
+    "id": "2-JUN24-12",
+    "q": 12,
+    "marks": 2,
+    "essay": false,
+    "stem": "",
+    "section": "B – Commercial Manufacture",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 2,
+      "text": "Turn over for the next question State two methods used when evaluating a prototype product."
+     }
+    ],
+    "page": 14,
+    "pages": [
+     14
+    ],
+    "img": "2-JUN24-12.png",
+    "size": [
+     738,
+     135
+    ],
+    "ms_page": 19,
+    "ms_img": "2-JUN24-12-ms.png",
+    "ms_size": [
+     703,
+     393
+    ]
+   },
+   {
+    "id": "2-JUN24-13",
+    "q": 13,
+    "marks": 3,
+    "essay": false,
+    "stem": "",
+    "section": "B – Commercial Manufacture",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 3,
+      "text": "1 2 Screws are supplied in bags of 200 g (+/−2%) Each screw has a mass of exactly 3 g Calculate the maximum and minimum number of whole screws in a bag. Show your working."
+     }
+    ],
+    "page": 14,
+    "pages": [
+     14
+    ],
+    "img": "2-JUN24-13.png",
+    "size": [
+     738,
+     516
+    ],
+    "ms_page": 20,
+    "ms_img": "2-JUN24-13-ms.png",
+    "ms_size": [
+     703,
+     628
+    ]
+   },
+   {
+    "id": "2-JUN24-14",
+    "q": 14,
+    "marks": 6,
+    "essay": false,
+    "stem": "",
+    "section": "B – Commercial Manufacture",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 6,
+      "text": "Maximum number of screws = Minimum number of screws = Name two specific eco labels relating to energy use and describe their use."
+     }
+    ],
+    "page": 15,
+    "pages": [
+     15
+    ],
+    "img": "2-JUN24-14.png",
+    "size": [
+     738,
+     455
+    ],
+    "ms_page": 21,
+    "ms_img": "2-JUN24-14-ms.png",
+    "ms_size": [
+     703,
+     744
+    ]
+   },
+   {
+    "id": "2-JUN24-15",
+    "q": 15,
+    "marks": 4,
+    "essay": false,
+    "stem": "",
+    "section": "B – Commercial Manufacture",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 4,
+      "text": "Eco label 1 Description of use Eco label 2 Description of use Turn over for the next question Figure 5 shows a Styrofoam block. Figure 5 E D C 18° A B The Styrofoam block is cut from a cuboid. The length ( AE ) is 25 cm ( AE ) makes an angle of 18 degrees with the base of the cuboid ( ABCD ) The area of the base of the cuboid is 215 cm 2 1 The volume of the Styrofoam block model is of the cuboid volume. 3 Calculate the volume of the Styrofoam block model. Show your working. 3 4 Answer = cm"
+     }
+    ],
+    "page": 16,
+    "pages": [
+     16
+    ],
+    "img": "2-JUN24-15.png",
+    "size": [
+     738,
+     1006
+    ],
+    "ms_page": 22,
+    "ms_img": "2-JUN24-15-ms.png",
+    "ms_size": [
+     703,
+     818
+    ]
+   }
+  ]
+ },
+ {
+  "paper": "2",
+  "series": "JUN25",
+  "label": "June 2025",
+  "qp": "AQA-7552-2-QP-JUN25.pdf",
+  "ms": "AQA-7552-2-MS-JUN25.pdf",
+  "er": "AQA-7552-2-ER-JUN25.pdf",
+  "total": 80,
+  "items": [
+   {
+    "id": "2-JUN25-01",
+    "q": 1,
+    "marks": 12,
+    "essay": false,
+    "stem": "",
+    "section": "A – Product Analysis",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 12,
+      "text": "_ Figures 1 and 2 show two pens. Figure 1 Figure 2 Disposable polymer pen Refillable stainless steel pen Figure 1 Figure 2 Material(s) used Thermoplastics Stainless Steel Manufacturing processes used Polymer deformation Metal deformation _ Compare and evaluate the two pens shown. In your answer you should refer to material and design suitability for large-scale production."
+     }
+    ],
+    "page": 2,
+    "pages": [
+     2,
+     3
+    ],
+    "img": "2-JUN25-01.png",
+    "size": [
+     738,
+     1589
+    ],
+    "ms_page": 5,
+    "ms_img": "2-JUN25-01-ms.png",
+    "ms_size": [
+     703,
+     1749
+    ]
+   },
+   {
+    "id": "2-JUN25-02",
+    "q": 2,
+    "marks": 6,
+    "essay": false,
+    "stem": "",
+    "section": "A – Product Analysis",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 6,
+      "text": "_ \b \b \b \b \b \b \b \b \b \b \b \b \b \b \b \b \b \b \b \b \b \b _ Turn over for the next question _ Explain how testing would be used by a manufacturer to ensure all pens meet quality control requirements."
+     }
+    ],
+    "page": 4,
+    "pages": [
+     4
+    ],
+    "img": "2-JUN25-02.png",
+    "size": [
+     738,
+     688
+    ],
+    "ms_page": 7,
+    "ms_img": "2-JUN25-02-ms.png",
+    "ms_size": [
+     703,
+     993
+    ]
+   },
+   {
+    "id": "2-JUN25-03",
+    "q": 3,
+    "marks": 2,
+    "essay": false,
+    "stem": "",
+    "section": "A – Product Analysis",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 2,
+      "text": "_ \b \b \b \b \b \b \b \b \b \b \b \b \b \b _ _ State two sustainability issues resulting from the use of oil-based inks."
+     }
+    ],
+    "page": 4,
+    "pages": [
+     4
+    ],
+    "img": "2-JUN25-03.png",
+    "size": [
+     738,
+     250
+    ],
+    "ms_page": 8,
+    "ms_img": "2-JUN25-03-ms.png",
+    "ms_size": [
+     703,
+     428
+    ]
+   },
+   {
+    "id": "2-JUN25-04",
+    "q": 4,
+    "marks": 4,
+    "essay": false,
+    "stem": "",
+    "section": "A – Product Analysis",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 4,
+      "text": "Issue 1 \b \b Issue 2 \b \b _ The spherical ball in a ball point pen has a volume of 7.24 mm 3 The ball is held in a circular hole with a radius 0.1 mm smaller than that of the ball. Calculate the diameter of the hole. Give your answer to the nearest 0.1 mm Show your working out. 4 Volume of a sphere = πr 3 3"
+     }
+    ],
+    "page": 5,
+    "pages": [
+     5
+    ],
+    "img": "2-JUN25-04.png",
+    "size": [
+     738,
+     580
+    ],
+    "ms_page": 9,
+    "ms_img": "2-JUN25-04-ms.png",
+    "ms_size": [
+     703,
+     849
+    ]
+   },
+   {
+    "id": "2-JUN25-05",
+    "q": 5,
+    "marks": 6,
+    "essay": false,
+    "stem": "",
+    "section": "A – Product Analysis",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 6,
+      "text": "_ \b \b \b \b \b \b Answer: mm Turn over for the next question _ Disposable pens are manufactured in and shipped to different parts of the world. Explain how the concept of a ‘circular economy’ applies to disposable pens."
+     }
+    ],
+    "page": 6,
+    "pages": [
+     6,
+     7
+    ],
+    "img": "2-JUN25-05.png",
+    "size": [
+     738,
+     880
+    ],
+    "ms_page": 10,
+    "ms_img": "2-JUN25-05-ms.png",
+    "ms_size": [
+     703,
+     865
+    ]
+   },
+   {
+    "id": "2-JUN25-06",
+    "q": 6,
+    "marks": 4,
+    "essay": false,
+    "stem": "",
+    "section": "B – Commercial Manufacture",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 4,
+      "text": "\b \b \b \b \b \b \b \b \b \b \b \b \b \b \b \b Answer all questions in this section. _ Identify two health and safety hazards and appropriate control measures when using machinery within a school workshop."
+     }
+    ],
+    "page": 7,
+    "pages": [
+     7
+    ],
+    "img": "2-JUN25-06.png",
+    "size": [
+     738,
+     541
+    ],
+    "ms_page": 11,
+    "ms_img": "2-JUN25-06-ms.png",
+    "ms_size": [
+     703,
+     656
+    ]
+   },
+   {
+    "id": "2-JUN25-07",
+    "q": 7,
+    "marks": 6,
+    "essay": false,
+    "stem": "",
+    "section": "B – Commercial Manufacture",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 6,
+      "text": "Hazard 1 \b \b \b Control measure 1 \b \b \b Hazard 2 \b \b \b Control measure 2 \b \b \b Turn over for the next question _ Figures 3 and 4 show lights designed by Marianne Brandt. Figure 3 Figure 4 _ Outline how the lights conform to the principles of the modernist design movement."
+     }
+    ],
+    "page": 8,
+    "pages": [
+     8,
+     9
+    ],
+    "img": "2-JUN25-07.png",
+    "size": [
+     738,
+     1264
+    ],
+    "ms_page": 12,
+    "ms_img": "2-JUN25-07-ms.png",
+    "ms_size": [
+     703,
+     989
+    ]
+   },
+   {
+    "id": "2-JUN25-08",
+    "q": 8,
+    "marks": 3,
+    "essay": false,
+    "stem": "",
+    "section": "B – Commercial Manufacture",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 3,
+      "text": "\b \b \b \b \b \b \b \b \b \b \b \b \b \b \b \b _ Explain how designers use specific types of labelling to encourage effective recycling of products."
+     }
+    ],
+    "page": 9,
+    "pages": [
+     9
+    ],
+    "img": "2-JUN25-08.png",
+    "size": [
+     738,
+     383
+    ],
+    "ms_page": 13,
+    "ms_img": "2-JUN25-08-ms.png",
+    "ms_size": [
+     703,
+     711
+    ]
+   },
+   {
+    "id": "2-JUN25-09",
+    "q": 9,
+    "marks": 6,
+    "essay": false,
+    "stem": "",
+    "section": "B – Commercial Manufacture",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 6,
+      "text": "\b \b \b \b \b \b \b \b Turn over for the next question _ Figure 5 shows a car dashboard display. Figure 5 _ Analyse and evaluate how the dashboard display has been designed for ease of use."
+     }
+    ],
+    "page": 10,
+    "pages": [
+     10,
+     11
+    ],
+    "img": "2-JUN25-09.png",
+    "size": [
+     738,
+     1169
+    ],
+    "ms_page": 14,
+    "ms_img": "2-JUN25-09-ms.png",
+    "ms_size": [
+     703,
+     993
+    ]
+   },
+   {
+    "id": "2-JUN25-10",
+    "q": 10,
+    "marks": 2,
+    "essay": false,
+    "stem": "",
+    "section": "B – Commercial Manufacture",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 2,
+      "text": "\b \b \b \b \b \b \b \b \b \b \b \b \b \b \b \b _ Define the purpose of ‘Six Sigma’."
+     }
+    ],
+    "page": 11,
+    "pages": [
+     11
+    ],
+    "img": "2-JUN25-10.png",
+    "size": [
+     738,
+     135
+    ],
+    "ms_page": 15,
+    "ms_img": "2-JUN25-10-ms.png",
+    "ms_size": [
+     703,
+     453
+    ]
+   },
+   {
+    "id": "2-JUN25-11",
+    "q": 11,
+    "marks": 4,
+    "essay": false,
+    "stem": "",
+    "section": "B – Commercial Manufacture",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 4,
+      "text": "\b \b _ An injection moulding cavity has a volume of 36 mm 3 The cavity is filled using an injector with a circular cross section. The diameter of the circular cross section is 0.5 mm and the injector has a feed rate of 250 mm per second. Calculate the time taken to fill the cavity. Give your answer to two decimal places. Show your working out."
+     }
+    ],
+    "page": 11,
+    "pages": [
+     11
+    ],
+    "img": "2-JUN25-11.png",
+    "size": [
+     738,
+     545
+    ],
+    "ms_page": 16,
+    "ms_img": "2-JUN25-11-ms.png",
+    "ms_size": [
+     703,
+     1417
+    ]
+   },
+   {
+    "id": "2-JUN25-12",
+    "q": 12,
+    "marks": 6,
+    "essay": false,
+    "stem": "",
+    "section": "B – Commercial Manufacture",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 6,
+      "text": "\b \b \b \b \b \b Answer seconds Turn over for the next question _ Outline how designers may refine or redevelop electronic products to reduce a decline in sales and encourage consumers to upgrade."
+     }
+    ],
+    "page": 12,
+    "pages": [
+     12
+    ],
+    "img": "2-JUN25-12.png",
+    "size": [
+     738,
+     725
+    ],
+    "ms_page": 18,
+    "ms_img": "2-JUN25-12-ms.png",
+    "ms_size": [
+     703,
+     825
+    ]
+   },
+   {
+    "id": "2-JUN25-13",
+    "q": 13,
+    "marks": 12,
+    "essay": false,
+    "stem": "",
+    "section": "B – Commercial Manufacture",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 12,
+      "text": "\b \b \b \b \b \b \b \b \b \b \b _ \b \b \b \b Turn over for the next question DO NOT WRITE ON THIS PAGE ANSWER IN THE SPACES PROVIDED _ Figures 6 and 7 show two room fans. Figure 6 Figure 7 1930s fan 2020s fan 1930s fan 2020s fan (Figure 6) (Figure 7) Air movement Bladed Bladeless Main material Aluminium ABS Main manufacturing process Die casting Injection moulding Speed One speed Multiple speed Manual or Operation Manual on/off Auto mode based on air quality and temperature _ Discuss the developments that have enabled the product evolution from the 1930s fan to the 2020s fan. _ In your answer you should refer to: _ technological developments l _ improvements in product development techniques l _ developments in materials and manufacturing processes. l"
+     }
+    ],
+    "page": 14,
+    "pages": [
+     14,
+     15
+    ],
+    "img": "2-JUN25-13.png",
+    "size": [
+     738,
+     1926
+    ],
+    "ms_page": 19,
+    "ms_img": "2-JUN25-13-ms.png",
+    "ms_size": [
+     703,
+     1473
+    ]
+   },
+   {
+    "id": "2-JUN25-14",
+    "q": 14,
+    "marks": 4,
+    "essay": false,
+    "stem": "",
+    "section": "B – Commercial Manufacture",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 4,
+      "text": "\b \b \b \b \b \b \b \b \b \b \b \b \b \b \b \b \b \b \b \b \b \b \b \b Turn over for the next question _ Figure 8 shows six identical holes, with centre points evenly spaced around a large circle. Figure 8 B C Ø100 A (0,0) _ The centre of hole A is (0,0) Calculate the co-ordinates of the centre of hole C Show your working out."
+     }
+    ],
+    "page": 16,
+    "pages": [
+     16
+    ],
+    "img": "2-JUN25-14.png",
+    "size": [
+     738,
+     889
+    ],
+    "ms_page": 21,
+    "ms_img": "2-JUN25-14-ms.png",
+    "ms_size": [
+     703,
+     993
+    ]
+   },
+   {
+    "id": "2-JUN25-15",
+    "q": 15,
+    "marks": 3,
+    "essay": false,
+    "stem": "",
+    "section": "B – Commercial Manufacture",
+    "option": null,
+    "subs": [
+     {
+      "part": null,
+      "marks": 3,
+      "text": "\b \b \b \b \b \b Answer _ Outline how Fairtrade is improving the ethical extraction of gold. \b \b \b \b \b \b \b \b \b \b"
+     }
+    ],
+    "page": 17,
+    "pages": [
+     17
+    ],
+    "img": "2-JUN25-15.png",
+    "size": [
+     738,
+     440
+    ],
+    "ms_page": 22,
+    "ms_img": "2-JUN25-15-ms.png",
+    "ms_size": [
+     703,
+     538
+    ]
+   }
+  ]
+ }
+]
