@@ -63,5 +63,5 @@ UNITS = {
 }
 OFFSPEC = [
     r"design (and make )?task|coursework|preparation sheet|candidate's own|your (own )?(coursework|project|design folder)",
-    r"electronic (circuit|component)|transistor|resistor|capacitor|pic|microcontroller",
+    r"electronic (circuit|component)|transistor|resistor|capacitor|\bpic\b|microcontroller",
 ]
