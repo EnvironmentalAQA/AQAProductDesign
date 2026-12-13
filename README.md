@@ -35,3 +35,10 @@ python tools/fetch_legacy.py
 python tools/legacy.py --crops --pdfdata
 python build.py
 ```
+
+## A* deep dives
+
+`deep/*.py` holds the A* deep dives: step-by-step breakdowns, SVG diagrams, step-through animations, full-marks model answers
+and self-tests (the block types are listed at the top of `tools/deepdive.py`; `deep/_svg.py` has the drawing helpers).
+`python tools/deepdive.py` injects them into the built notes and topic pages and adds `site/deep.css` and `site/deep.js`;
+`build.py` runs it at the end, and running it again replaces what it added.
