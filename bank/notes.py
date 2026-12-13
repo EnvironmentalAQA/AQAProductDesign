@@ -18,7 +18,7 @@ NOTES = [
       ["Writing 'plastic' or 'metal' instead of a named material.", "Listing properties without linking them to the product."]),
     N("testing-materials", [("Tests", ["Workshop tests are simple comparisons on identical samples (bend, hammer, file, scratch, corrosion in salt water).",
                                        "Industrial tests: tensile test (stress–strain graph), Izod / Charpy impact (toughness), Brinell / Vickers / Rockwell (hardness).",
-                                       "Stress = force ÷ area (N/mm²); strain = extension ÷ original length (no units); Young's modulus = stress ÷ strain."])],
+                                       "Not required by AQA 7552 (stretch only): stress = force ÷ area; strain = extension ÷ original length; Young's modulus = stress ÷ strain."])],
       [("Stress", "σ = F / A"), ("Strain", "ε = ΔL / L")], ["Forgetting a fair test: same size samples and conditions."]),
     N("papers-boards", [("Papers, boards, sheet and film", ["Layout (sketching), cartridge (printing, drawing), tracing, bleed-proof (markers), corrugated card (transit packaging), duplex (food packaging), bleached card (greeting cards), mount board (models), foil-lined (drinks cartons), moulded pulp (eco packaging).",
                                                            "Foam board (models), fluted polypropylene (signs), LDPE film (bags), cellulose acetate (windows in packaging), plastazote (protective inserts), PLA film (biodegradable packaging).",

@@ -58,7 +58,7 @@ _T = [
      [(r"classif|ferrous|non-ferrous|hardwood|softwood|thermoplastic|thermoset", 3), (r"suitab|justify|select.*material|material.*(used|chosen)", 2), (r"material", 1)]),
     ("3.1.1b", "testing-materials", "Investigating and testing materials", 0,
      "Workshop and industrial tests for tensile strength, toughness (Izod/Charpy), hardness (Brinell, Rockwell, Vickers), malleability, corrosion and "
-     "conductivity; analysing test data, stress, strain and Young's modulus.",
+     "conductivity; how tests are set up, what they measure and compare, and analysing test data.",
      [(r"\btest(s|ing)?\b.*(strength|hardness|tough)|tensile test|izod|charpy|brinell|vickers|rockwell", 7), (r"stress|strain|young'?s modulus", 6), (r"workshop test|industrial test", 6)]),
     # ---------------------------------------------------------------- 3.1.2
     ("3.1.2a", "papers-boards", "Papers, boards and polymer sheet", 1,

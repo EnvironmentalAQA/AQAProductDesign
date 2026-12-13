@@ -35,7 +35,7 @@ QUESTIONS = [
       d=2, title="Comparing toughness"),
     S("TS-02", "testing-materials", "Explain how an industrial tensile test is carried out and what data it produces.", 4,
       ["A standard-shaped test piece (dog-bone) is gripped in a tensile testing machine", "It is pulled with steadily increasing force until it breaks",
-       "Extension is measured against load (an extensometer)", "Produces a stress–strain / load–extension graph giving tensile strength, yield point, elastic limit, Young's modulus, elongation"],
+       "Extension is measured against load (an extensometer)", "Produces a stress–strain / load–extension graph giving tensile strength, yield point, elastic limit, elongation"],
       d=2, title="Tensile testing"),
     S("TS-03", "testing-materials", r"An aluminium alloy bar of cross-sectional area $50\ \text{mm}^2$ carries a tensile force of 6 kN. Calculate the stress in the bar in N/mm².", 2,
       [r"$\sigma = F / A = 6000 / 50$", "= 120 N/mm²"], d=2, answer="120 N/mm²", unit="N/mm²", title="Calculating stress"),
