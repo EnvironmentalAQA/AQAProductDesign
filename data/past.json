@@ -4862,7 +4862,7 @@
    {
     "id": "2-NOV21-04",
     "q": 4,
-    "marks": 0,
+    "marks": 6,
     "essay": false,
     "stem": "",
     "section": "A – Product Analysis",
@@ -4870,18 +4870,19 @@
     "subs": [
      {
       "part": null,
-      "marks": 0,
-      "text": "Figure 4 shows a range of safety instructions used on a loft ladder. Figure 4 1 2 Use in accordance with the manufacturer’s instructions. Ensure installation is in Never use damaged accordance with the equipment. manufacturer’s instructions. 3 4 WARNING! ENSURE ALL LOCKS ARE ENGAGED PRIOR TO USE. Ensure both feet of ladder TOP STOPS MUST BE DOWN are firm and level. AGAINST LOFT GUIDES."
+      "marks": 6,
+      "text": "Figure 4 shows a range of safety instructions used on a loft ladder. Figure 4 1 2 Use in accordance with the manufacturer’s instructions. Ensure installation is in Never use damaged accordance with the equipment. manufacturer’s instructions. 3 4 WARNING! ENSURE ALL LOCKS ARE ENGAGED PRIOR TO USE. Ensure both feet of ladder TOP STOPS MUST BE DOWN are firm and level. AGAINST LOFT GUIDES. 5 6 VERTICAL CLEARANCE HORIZONTAL CLEARANCE Check clearance at top and Keep a secure grip at all access to the loft. times. 7 8 Never have more than one person on a ladder at a time. Avoid electrical hazards. Analyse and evaluate how the images shown in Figure 4 effectively communicate the safety instructions to the user."
      }
     ],
     "page": 6,
     "pages": [
-     6
+     6,
+     7
     ],
     "img": "2-NOV21-04.png",
     "size": [
      738,
-     354
+     1467
     ],
     "ms_page": 9,
     "ms_img": "2-NOV21-04-ms.png",
@@ -4893,7 +4894,7 @@
    {
     "id": "2-NOV21-05",
     "q": 5,
-    "marks": 8,
+    "marks": 2,
     "essay": false,
     "stem": "",
     "section": "A – Product Analysis",
@@ -4901,20 +4902,19 @@
     "subs": [
      {
       "part": null,
-      "marks": 8,
-      "text": "6 VERTICAL CLEARANCE HORIZONTAL CLEARANCE Check clearance at top and Keep a secure grip at all access to the loft. times. 7 8 Never have more than one person on a ladder at a time. Avoid electrical hazards. Analyse and evaluate how the images shown in Figure 4 effectively communicate the safety instructions to the user."
+      "marks": 2,
+      "text": "State two specific forms of anthropometric data used in the development of a step ladder."
      }
     ],
-    "page": 6,
+    "page": 7,
     "pages": [
-     6,
      7,
      8
     ],
     "img": "2-NOV21-05.png",
     "size": [
      738,
-     1549
+     417
     ],
     "ms_page": 10,
     "ms_img": "2-NOV21-05-ms.png",
@@ -4935,7 +4935,7 @@
      {
       "part": null,
       "marks": 2,
-      "text": "State two specific forms of anthropometric data used in the development of a step ladder. 1 2 Turn over for Section B Answer all questions in this section. State the two types of nutrient associated with the circular economy."
+      "text": "1 2 Turn over for Section B Answer all questions in this section. State the two types of nutrient associated with the circular economy."
      }
     ],
     "page": 8,

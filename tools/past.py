@@ -93,6 +93,7 @@ def parse_qp(path, paper):
     texts = []            # (page, y, x, text)
     end = None
     q = 0
+    boxed = any(re.match(r"^0\s*1(?=\s|$)", l["t"]) for page in list(doc)[1:3] for l in lines_of(page))   # numbers printed "0 1", so a lone "5" is part of a figure
     for pn, page in enumerate(doc):
         if pn == 0:
             continue
@@ -121,7 +122,7 @@ def parse_qp(path, paper):
                 if m:
                     mq, mp = int(m.group(1) + m.group(2)), m.group(3)
                 else:
-                    m2 = LAB_SPEC.match(l["t"])
+                    m2 = None if boxed else LAB_SPEC.match(l["t"])
                     if m2:
                         mq, mp = int(m2.group(1)), None
                 if mq is not None and mq in (q, q + 1) and mq > 0:
