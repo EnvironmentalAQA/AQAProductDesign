@@ -55,7 +55,7 @@ QUESTIONS = [
       d=2, title="Efficient nets"),
     # ================================================================== woods
     S("WD-01", "woods", "Explain the difference between PAR and PSE timber stock forms, and why a joiner may buy PAR timber.", 3,
-      ["PAR: planed all round (all four faces planed)", "PSE: planed square edge (one or two edges planed square, faces may be rough)", "PAR saves preparation time / gives an accurate square section ready to use"],
+      ["PAR: planed all round (all four faces planed)", "PSE: planed square edge (one edge planed accurately and square, the rest left rough sawn)", "PAR saves preparation time / gives an accurate square section ready to use"],
       d=2, title="Timber stock forms"),
     S("WD-02", "woods", "Explain why manufactured boards such as MDF are widely used for mass-produced flat-pack furniture.", 4,
       ["Available in large, flat, stable sheets that do not warp / no grain so no splitting", "Consistent thickness and quality – suitable for CNC machining",
@@ -163,7 +163,7 @@ QUESTIONS = [
       d=1, title="Knock-down fittings"),
     # ================================================================== finishes
     S("FN-01", "finishes", "Explain how powder coating is applied to a steel garden chair, and give two advantages of this finish.", 4,
-      ["The chair is cleaned / degreased and given an electrostatic charge", "Polymer powder is sprayed and attracted evenly to the metal; baked in an oven so it melts and fuses",
+      ["The chair is cleaned / degreased and earthed", "Electrostatically charged polymer powder is sprayed on and attracted evenly to the metal; baked in an oven so it melts and fuses",
        "Tough, thick, durable coating that resists corrosion and chipping", "Even coverage, wide range of colours, little waste / no solvents"], d=2, title="Powder coating"),
     S("FN-02", "finishes", "Describe how aluminium is anodised and explain why it is anodised.", 4,
       ["The aluminium is the anode in an electrolytic bath of (sulphuric) acid", "Current thickens the natural oxide layer on the surface", "The porous layer can be dyed then sealed",

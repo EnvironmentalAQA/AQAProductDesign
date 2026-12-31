@@ -40,7 +40,7 @@ NOTES = [
         "**Sustainability.** Card and paper are recyclable and biodegradable unless laminated with foil or plastic; FSC and PEFC marks show responsibly sourced fibre; recycled board has shorter fibres and is weaker, so it may need to be thicker."],
       keys=[("Die cutting", "Using a shaped steel-rule die to cut and crease a net in one press stroke"), ("Microns", "Thousandths of a millimetre; used for board thickness")]),
     D("woods", [
-        "**Stock forms.** Timber is sold rough sawn (straight off the saw, cheaper, for hidden work), planed square edge (PSE: two faces planed), or planed all round (PAR: all four faces smooth). Mouldings, dowel and strips are also standard forms. Manufactured boards come in 2440 × 1220 mm sheets.",
+        "**Stock forms.** Timber is sold rough sawn (straight off the saw, cheaper, for hidden work), planed square edge (PSE: one edge planed square, the rest rough), or planed all round (PAR: all four faces smooth). Mouldings, dowel and strips are also standard forms. Manufactured boards come in 2440 × 1220 mm sheets.",
         "**Seasoning** dries timber to around 10–20 % moisture content so it does not shrink, warp or rot in use. Air seasoning is slow and cheap; kiln seasoning is quick and controlled.",
         "**Hardwoods:** oak (strong, durable, prominent grain; furniture, flooring), ash (tough and flexible; tool handles, sports equipment, steam-bent parts), beech (hard, close grain, does not taint food; chairs, toys, kitchen utensils), mahogany (rich colour, easy to work; quality furniture), teak (oily, weather-resistant; outdoor furniture), birch (pale, fine; plywood).",
         "**Softwoods:** Scots pine/redwood (knotty, easy to work; construction, cheap furniture), spruce (light, pale; musical instruments, construction), larch (durable, resinous; cladding and boats), cedar (naturally rot-resistant, aromatic; sheds, cladding).",
@@ -95,7 +95,7 @@ NOTES = [
         "**Paper and board processes:** offset lithography for high-volume print, die cutting and creasing nets, embossing and debossing, foil blocking, and lamination with film."],
       keys=[("Parison", "A tube of hot polymer that is inflated in blow moulding"), ("Draft angle", "A slight taper on mould walls so the part can be removed")]),
     D("metal-processes", [
-        "**Sand casting.** A pattern is packed in sand in a two-part flask (cope and drag); the pattern is removed, molten metal is poured through the sprue and risers, and the casting is broken out when cool. Cheap moulds, rough finish; one-off or batch (engine blocks, vices).",
+        "**Sand casting.** A pattern is packed in sand in a two-part flask (cope and drag); the pattern is removed, molten metal is poured in through the sprue until it fills the riser, and the casting is broken out when cool. Cheap moulds, rough finish; one-off or batch (engine blocks, vices).",
         "**Die casting.** Molten metal (zinc, aluminium) is forced into a steel die under pressure. High tooling cost but fast, precise, good finish; mass production (toy cars, housings). Investment (lost wax) casting gives very fine detail (jewellery, turbine blades).",
         "**Forging.** Hot metal is hammered or pressed into shape; grain follows the shape so parts are very strong (spanners, crankshafts). Drop forging uses shaped dies.",
         "**Sheet metal forming.** Press forming and deep drawing shape sheet with a punch and die (car panels, sinks). Bending uses a folder or press brake. Spinning forms sheet over a rotating former (lamp shades). Punching and blanking cut holes and shapes.",
@@ -232,7 +232,7 @@ NOTES = [
         "**Avoiding design fixation:** deliberately generating many varied ideas before converging."],
       keys=[("Iterative design", "A cyclical process of prototyping, testing and refining"), ("Biomimicry", "Taking design inspiration from nature")]),
     D("design-theory", [
-        "**Arts and Crafts (1850–1914):** William Morris; reaction against industrial mass production; hand craftsmanship, natural motifs, honest construction.",
+        "**Arts and Crafts (about 1880–1910):** William Morris; reaction against industrial mass production; hand craftsmanship, natural motifs, honest construction.",
         "**Art Nouveau (1890–1910):** flowing organic lines and natural forms; Charles Rennie Mackintosh (Glasgow, geometric variant), Hector Guimard (Paris Métro), Louis Comfort Tiffany.",
         "**Art Deco (1920s–30s):** geometric, symmetrical, luxurious materials, streamlining; Clarice Cliff ceramics, the Chrysler Building.",
         "**Bauhaus (1919–33):** Walter Gropius; ‘form follows function’, unify art and industry, simple geometric forms for mass production; Marcel Breuer’s tubular steel Wassily chair, Marianne Brandt.",

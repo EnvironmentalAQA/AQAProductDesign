@@ -30,7 +30,7 @@ NOTES = [
       ["Name the specific paper or board and give its weight (gsm) or thickness (microns) when you can.",
        "Link properties to use: corrugated card – rigid and cushioning for transit; foil-lined board – keeps liquids in and light out; mount board – thick and rigid for model bases.",
        "For printing and packaging questions mention the finish (varnish, lamination, embossing) and why it is used."],
-      ["Paper is usually under 170 gsm; card and board are heavier. Layout paper is thin and translucent; cartridge paper is thick with a textured surface for drawing.",
+      ["Paper is usually under 200 gsm; card and board are heavier. Layout paper is thin and translucent; cartridge paper is thick with a textured surface for drawing.",
        "Polymer sheets (acrylic, HIPS, polypropylene) are used for packaging, signs and models; foamboard is light and rigid for modelling.",
        "Recycled and FSC-certified boards improve sustainability; laminated boards are harder to recycle."],
       [("gsm", "Grams per square metre – the weight of paper or board"), ("Duplex / triplex board", "Board made from two or three layers bonded together")],
